@@ -8,6 +8,7 @@ import JsonLd from "@/components/JsonLd";
 import ProjectCard from "@/components/ProjectCard";
 import { FaqBlock } from "@/components/SeoBlocks";
 import { PhoneStrip } from "@/components/AppShowcase";
+import { getAllPosts } from "@/lib/blog";
 import { allServices, getService } from "@/lib/services";
 import { getProject } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
@@ -42,6 +43,25 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     { title: "Build in short sprints", text: "Each sprint ends in a working demo, with a shared board to see progress at any time." },
     { title: "Launch and support", text: "Release, monitoring and support, with documentation so you are never locked in." },
   ];
+  const guideClusters: Record<string, string[]> = {
+    "whatsapp-chatbot-development": ["WhatsApp", "AI chatbots"],
+    "ai-intelligent-automation": ["AI chatbots"],
+    "ai-agent-development": ["AI chatbots", "AI coding"],
+    "crm-development": ["CRM"],
+    "web-development": ["Website development"],
+    "website-redesign": ["Website development"],
+    "website-maintenance": ["Website development"],
+    "workflow-automation": ["Workflow automation"],
+    "seo-services": ["Search Console"],
+    "custom-software-development": ["Software development"],
+    "mvp-development": ["Software development", "No-code"],
+  };
+  const allPosts = await getAllPosts();
+  const isApp = s.slug === "mobile-app-development";
+  const guides = allPosts
+    .filter((x) => x.service === s.slug || (guideClusters[s.slug] ?? []).includes(x.cluster) || (isApp && /flutter|mobile app/i.test(`${x.title} ${x.tags.join(" ")}`)))
+    .sort((x, y) => Number(y.service === s.slug) - Number(x.service === s.slug) || Number(y.pillar) - Number(x.pillar) || y.date.localeCompare(x.date))
+    .slice(0, 6);
   const industries = (s.industries ?? []).map((i) => getIndustry(i)).filter((i): i is NonNullable<typeof i> => !!i);
 
   const schema = {
@@ -62,6 +82,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         url: `${SITE_URL}/services/${s.slug}`,
         provider: { "@id": `${SITE_URL}/#organization` },
         areaServed: { "@type": "Country", name: "India" },
+        ...(s.slug === "mobile-app-development" ? { serviceType: ["Mobile app development", "Flutter app development", "Android app development", "iOS app development"], areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }] } : {}),
+        ...(s.slug === "whatsapp-chatbot-development" || s.slug === "ai-intelligent-automation" ? { serviceType: ["Chatbot development", "WhatsApp chatbot development", "AI chatbot development", "WhatsApp Business API integration"], areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }] } : {}),
         ...(s.slug === "seo-services" ? { serviceType: ["Search engine optimization", "Generative engine optimization", "Answer engine optimization", "Technical SEO", "Local SEO"] } : {}),
         ...(s.points.length ? { hasOfferCatalog: { "@type": "OfferCatalog", name: s.title, itemListElement: s.points.map((x) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: x.title, description: x.text } })) } } : {}),
       },
@@ -166,6 +188,18 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <p className="section-sub head-center-sub">We do not publish a single price, because it would mislead. These are the things that move it. We agree scope and cost in writing before any build starts.</p>
               <ul className="svc-list">{s.costFactors.map((d) => <li key={d}>{d}</li>)}</ul>
               <div className="hero-cta center-cta mt"><Link className="btn btn-red" href={cta}>Get a scoped estimate</Link></div>
+            </div>
+          </section>
+        )}
+
+        {guides.length > 0 && (
+          <section className="section pt0">
+            <div className="container narrow">
+              <h2 className="head-center">Guides on {s.title.toLowerCase()}</h2>
+              <ul className="svc-list">
+                {guides.map((g) => <li key={g.slug}><Link href={`/blog/${g.slug}`}><b>{g.title}</b></Link> <span style={{ opacity: .75 }}>{g.description}</span></li>)}
+              </ul>
+              <div className="hero-cta center-cta mt"><Link className="link-arrow" href="/blog">All guides</Link></div>
             </div>
           </section>
         )}
