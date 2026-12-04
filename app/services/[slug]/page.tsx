@@ -13,7 +13,7 @@ import { Crumbs } from "@/components/SeoBlocks";
 import { allServices, getService } from "@/lib/services";
 import { getProject } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
-import { cities, contactHref, getIndustry, hasCityPage, hasIndustryHub } from "@/lib/seo";
+import { cityPagesFor, contactHref, getIndustry, hasCityPage, hasIndustryHub } from "@/lib/seo";
 import { CtaBand } from "@/components/SeoBlocks";
 
 export function generateStaticParams() {
@@ -202,10 +202,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         {hasCityPage(s.slug) && (
         <section className="section pt0">
           <div className="container head-center">
-            <h2>{s.title} across India</h2>
+            <h2>{cityPagesFor(s.slug).length > 1 ? `${s.title} across India` : `${s.title} in ${cityPagesFor(s.slug)[0].name}`}</h2>
             <p className="section-sub">Built in Bengaluru, delivered remotely to clients across India and worldwide.</p>
             <ul className="chips center-chips">
-              {cities.map((c) => <li key={c.slug}><Link href={`/services/${s.slug}/${c.slug}`}>{c.name}</Link></li>)}
+              {cityPagesFor(s.slug).map((c) => <li key={c.slug}><Link href={`/services/${s.slug}/${c.slug}`}>{c.name}</Link></li>)}
             </ul>
           </div>
         </section>

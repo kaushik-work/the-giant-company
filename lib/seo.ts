@@ -331,7 +331,12 @@ export { services };
 // ---------- What we publish pages for (kept to combinations with real search demand) ----------
 export const cityServiceSlugs: string[] = allow.cityServices;
 export const industryPairs: { service: string; industry: string }[] = allow.industryPairs;
-export const hasCityPage = (serviceSlug: string) => cityServiceSlugs.includes(serviceSlug);
+// Core services get a page for every city; promoted specialities (apps, chatbots) only for the cities listed in cityOnly, to avoid thin near-duplicate pages.
+const cityOnly: Record<string, string[]> = (allow as { cityOnly?: Record<string, string[]> }).cityOnly ?? {};
+export const cityPagesFor = (serviceSlug: string): City[] =>
+  cityServiceSlugs.includes(serviceSlug) ? cities : (cityOnly[serviceSlug] ?? []).map((c) => getCity(c)).filter((c): c is City => !!c);
+export const hasCityPage = (serviceSlug: string, citySlug?: string) =>
+  citySlug ? cityPagesFor(serviceSlug).some((c) => c.slug === citySlug) : cityPagesFor(serviceSlug).length > 0;
 export const hasIndustryPage = (industrySlug: string, serviceSlug: string) => industryPairs.some((p) => p.industry === industrySlug && p.service === serviceSlug);
 export const industryHubs = [...new Set(industryPairs.map((p) => p.industry))];
 export const hasIndustryHub = (industrySlug: string) => industryHubs.includes(industrySlug);

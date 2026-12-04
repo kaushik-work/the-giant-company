@@ -4,12 +4,12 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
 import { CtaBand, FaqBlock, LinkChips, Proof, SeoHero, Tiles } from "@/components/SeoBlocks";
-import { cities, cityFaqs, cityServiceSlugs, contactHref, getCity, getIndustry, hasCityPage, hasIndustryPage, useCase } from "@/lib/seo";
-import { getService, services } from "@/lib/services";
+import { cityFaqs, cityPagesFor, contactHref, getCity, getIndustry, hasCityPage, hasIndustryPage, useCase } from "@/lib/seo";
+import { allServices, getService } from "@/lib/services";
 import { SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
-  return services.filter((s) => hasCityPage(s.slug)).flatMap((s) => cities.map((c) => ({ slug: s.slug, city: c.slug })));
+  return allServices.flatMap((s) => cityPagesFor(s.slug).map((c) => ({ slug: s.slug, city: c.slug })));
 }
 
 export const dynamicParams = false;
@@ -19,9 +19,9 @@ type P = { params: Promise<{ slug: string; city: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { slug, city } = await params;
   const s = getService(slug), c = getCity(city);
-  if (!s || !c || !hasCityPage(s.slug)) return {};
+  if (!s || !c || !hasCityPage(s.slug, c.slug)) return {};
   const path = `/services/${s.slug}/${c.slug}`;
-  const title = `${s.title} in ${c.name}`;
+  const title = `${s.title} in ${c.name}${c.slug === "bengaluru" ? " (Bangalore)" : ""}`;
   const description = `${s.title} for ${c.name} businesses. ${s.text} Built by a Bengaluru studio working with clients across India and worldwide.`;
   return { title, description, alternates: { canonical: path }, openGraph: { url: path, title: `${title} | The Gaint Company`, description } };
 }
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function ServiceCityPage({ params }: P) {
   const { slug, city } = await params;
   const s = getService(slug), c = getCity(city);
-  if (!s || !c || !hasCityPage(s.slug)) notFound();
+  if (!s || !c || !hasCityPage(s.slug, c.slug)) notFound();
   const path = `/services/${s.slug}/${c.slug}`;
   const cta = contactHref(s.slug, path);
   const sectors = c.sectors.map((id) => getIndustry(id)!);
@@ -91,8 +91,10 @@ export default async function ServiceCityPage({ params }: P) {
         <Proof slugs={proof} heading="Work that applies" />
         <FaqBlock items={cityFaqs(s, c)} />
 
-        <LinkChips heading={`${s.title} in other cities`} links={[...c.nearby, ...cities.map((x) => x.slug).filter((x) => x !== c.slug && !c.nearby.includes(x)).slice(0, 4)].map((x) => ({ label: getCity(x)!.name, href: `/services/${s.slug}/${x}` }))} />
-        <LinkChips heading={`More services for ${c.name} businesses`} links={services.filter((x) => x.slug !== s.slug).map((x) => ({ label: x.title, href: cityServiceSlugs.includes(x.slug) ? `/services/${x.slug}/${c.slug}` : `/services/${x.slug}` }))} />
+        {cityPagesFor(s.slug).length > 1 && (
+          <LinkChips heading={`${s.title} in other cities`} links={cityPagesFor(s.slug).filter((x) => x.slug !== c.slug).map((x) => ({ label: x.name, href: `/services/${s.slug}/${x.slug}` }))} />
+        )}
+        <LinkChips heading={`More services for ${c.name} businesses`} links={allServices.filter((x) => x.slug !== s.slug && x.slug !== "seo-services").slice(0, 8).map((x) => ({ label: x.title, href: hasCityPage(x.slug, c.slug) ? `/services/${x.slug}/${c.slug}` : `/services/${x.slug}` }))} />
         <CtaBand href={cta} title={`Planning ${s.title.toLowerCase()} in ${c.name}?`} />
       </main>
     </>

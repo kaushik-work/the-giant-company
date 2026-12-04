@@ -48,5 +48,13 @@
     "logistics",
     "finance-services",
     "startups-it"
-  ]
+  ],
+  "cityOnly": {
+    "mobile-app-development": [
+      "bengaluru"
+    ],
+    "whatsapp-chatbot-development": [
+      "bengaluru"
+    ]
+  }
 }
