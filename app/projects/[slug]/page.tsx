@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
 import ProjectCard from "@/components/ProjectCard";
+import { PhoneStrip } from "@/components/AppShowcase";
 import { getProject, projects } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
 
@@ -74,6 +75,16 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             </div>
           </div>
         </section>
+
+        {p.slug === "trripah-mobile-app" && (
+          <section className="section app-gallery-sec">
+            <div className="container">
+              <h2>Inside the app</h2>
+              <p className="lead-c">From first-launch onboarding to destination discovery, every screen is built in Flutter and runs on live data.</p>
+              <PhoneStrip />
+            </div>
+          </section>
+        )}
 
         <section className="section">
           <div className="container narrow">

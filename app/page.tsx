@@ -6,6 +6,7 @@ import Icon from "@/components/Icon";
 import TrustedStrip from "@/components/TrustedStrip";
 import HeroChat from "@/components/home/HeroChat";
 import Reveal from "@/components/home/Reveal";
+import AppShowcase from "@/components/AppShowcase";
 import { contact, steps } from "@/lib/data";
 import { projects } from "@/lib/projects";
 import { allServices, services } from "@/lib/services";
@@ -157,6 +158,8 @@ export default function Home() {
             <div className="hx-cta c"><Link className="hx-btn red" href="/projects/trripah-crm">See the CRM in detail ↗</Link></div>
           </div>
         </section>
+
+        <AppShowcase />
 
         {/* WORK */}
         <section id="work" className="hx-sec">
