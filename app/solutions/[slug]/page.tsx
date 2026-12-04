@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES, fitDesc } from "@/lib/site";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import { CtaBand, FaqBlock, LinkChips, Proof, SeoHero, Tiles } from "@/components/SeoBlocks";
@@ -13,7 +14,7 @@ type P = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const p = getProblem((await params).slug);
   if (!p) return {};
-  return { title: p.title, description: `${p.problem} ${p.cost}`.slice(0, 300), alternates: { canonical: `/solutions/${p.slug}` }, openGraph: { url: `/solutions/${p.slug}`, title: `${p.title} | The Gaint Company`, description: p.problem } };
+  return { title: p.title, description: fitDesc(`${p.problem} ${p.cost}`), alternates: { canonical: `/solutions/${p.slug}` }, openGraph: { images: OG_IMAGES, url: `/solutions/${p.slug}`, title: `${p.title} | The Gaint Company`, description: p.problem } };
 }
 
 export default async function SolutionPage({ params }: P) {

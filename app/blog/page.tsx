@@ -6,7 +6,7 @@ import { getAllPosts } from "@/lib/blog";
 import { accentFor } from "@/lib/blog-theme";
 
 export const metadata: Metadata = {
-  title: "Blog: AI chatbots, WhatsApp, lead generation, websites and AI coding",
+  title: "Blog: AI Chatbots, WhatsApp, CRM, Websites and SEO Guides",
   description: "Practical guides on AI chatbots, WhatsApp chatbots, lead generation, website development, no-code tools, AI coding and workflow automation, from a Bangalore software company.",
   alternates: { canonical: "/blog" },
 };

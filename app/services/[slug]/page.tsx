@@ -12,7 +12,7 @@ import { getAllPosts } from "@/lib/blog";
 import { Crumbs } from "@/components/SeoBlocks";
 import { allServices, getService } from "@/lib/services";
 import { getProject } from "@/lib/projects";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
 import { cityPagesFor, contactHref, getIndustry, hasCityPage, hasIndustryHub } from "@/lib/seo";
 import { CtaBand } from "@/components/SeoBlocks";
 
@@ -24,10 +24,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const s = getService((await params).slug);
   if (!s) return {};
   return {
-    title: s.seoTitle ?? `${s.title} in Bengaluru`,
-    description: `${s.text} ${s.intro}`.slice(0, 300),
+    title: { absolute: s.seoTitle ?? `${s.title} in Bengaluru | The Gaint Company` }, // seoTitle is written to fit ~60 chars, so skip the brand suffix
+    description: fitDesc(`${s.text} ${s.intro}`),
     alternates: { canonical: `/services/${s.slug}` },
-    openGraph: { url: `/services/${s.slug}`, title: `${s.title} | The Gaint Company`, description: s.text },
+    openGraph: { images: OG_IMAGES, url: `/services/${s.slug}`, title: `${s.title} | The Gaint Company`, description: s.text },
   };
 }
 

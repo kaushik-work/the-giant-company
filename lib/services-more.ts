@@ -7,7 +7,7 @@ export const moreServices: Service[] = [
     slug: "whatsapp-chatbot-development",
     icon: "chat",
     title: "WhatsApp Chatbot Development",
-    seoTitle: "WhatsApp Chatbot Development Company in India | AI and Business API",
+    seoTitle: "WhatsApp Chatbot Development Company in India",
     text: "WhatsApp chatbots on the official Business Platform that answer customers, capture leads and hand off to your team.",
     intro: "WhatsApp is where many Indian customers want to talk to you. We build WhatsApp chatbots that answer questions, qualify enquiries and save every lead to your CRM, with a person one tap away.",
     body: [
@@ -43,7 +43,7 @@ export const moreServices: Service[] = [
     slug: "ai-agent-development",
     icon: "brain",
     title: "AI Agent Development",
-    seoTitle: "AI Agent Development and AI Automation Company in India",
+    seoTitle: "AI Agent Development Company in India | AI Automation",
     text: "AI agents and assistants wired into your systems: they read documents, take actions and hand work to people.",
     intro: "An AI agent does more than chat. It reads an email or PDF, decides what it is, updates your system and asks a person only when it is unsure. We build agents with guardrails, review steps and monitoring.",
     body: [
@@ -74,7 +74,7 @@ export const moreServices: Service[] = [
     slug: "mobile-app-development",
     icon: "phone",
     title: "Mobile App Development",
-    seoTitle: "Mobile App Development Company in Bangalore | Flutter Apps for Android and iOS",
+    seoTitle: "Mobile App Development Company in Bangalore | Flutter",
     text: "Flutter apps for Android and iOS connected to your CRM, payments and AI, built from one codebase.",
     intro: "We build mobile apps in Flutter for Android and iOS from one codebase, connected to your backend, CRM, payments and AI features.",
     body: [
@@ -114,7 +114,7 @@ export const moreServices: Service[] = [
     slug: "mvp-development",
     icon: "rocket",
     title: "MVP Development",
-    seoTitle: "MVP Development Company in India for Startups and Founders",
+    seoTitle: "MVP Development Company in India for Startups",
     text: "A usable first version of your product in weeks, built to be extended instead of thrown away.",
     intro: "We help founders and teams turn an idea into a usable first version quickly: one core workflow, built properly, that you can put in front of real users.",
     body: [
@@ -145,7 +145,7 @@ export const moreServices: Service[] = [
     slug: "nextjs-development",
     icon: "code",
     title: "Next.js Development",
-    seoTitle: "Next.js Development Company in India | Fast, SEO-Ready Web Apps",
+    seoTitle: "Next.js Development Company in India | SEO-Ready Web Apps",
     text: "Fast, search-ready websites and web apps built with Next.js and React.",
     intro: "Next.js is what we build with. It gives fast pages, clean URLs, server rendering for search engines and room to grow from a website into a web application.",
     body: [
@@ -238,7 +238,7 @@ export const moreServices: Service[] = [
     slug: "website-maintenance",
     icon: "workflow",
     title: "Website Maintenance",
-    seoTitle: "Website Maintenance Services in India | Support, Updates and Monitoring",
+    seoTitle: "Website Maintenance Services in India | Support & Updates",
     text: "Ongoing updates, monitoring, backups and small changes so your website stays fast, secure and working.",
     intro: "A website needs care after launch: updates, backups, monitoring, small content changes and quick fixes. We offer ongoing support for sites we build and for existing ones.",
     body: [
@@ -269,7 +269,7 @@ export const moreServices: Service[] = [
     slug: "seo-services",
     icon: "megaphone",
     title: "SEO and AI Search Optimization",
-    seoTitle: "SEO Company in Bangalore | AI Search (GEO) and Technical SEO Services",
+    seoTitle: "SEO Company in Bangalore | GEO, AEO and Technical SEO",
     text: "Technical SEO, content, local SEO and visibility in AI search such as ChatGPT, Perplexity and Google AI Overviews.",
     intro: "We help your business get found on Google and in AI answers. That means fixing the technical foundations, publishing content people search for, and making your brand easy for AI search tools to understand and cite.",
     body: [
@@ -317,7 +317,7 @@ export const moreServices: Service[] = [
     slug: "travel-software-development",
     icon: "globe",
     title: "Travel Software Development",
-    seoTitle: "Travel Software Development Company in India | CRM, Booking and AI",
+    seoTitle: "Travel Software Development Company in India",
     text: "Software for travel agencies and tour operators: CRM, quote and itinerary builders, partner email automation, AI trip planning and apps.",
     intro: "We build software for travel businesses because we run one ourselves through the Trripah products: a CRM, a booking-ready website, an AI trip planner and a mobile app.",
     body: [
@@ -348,7 +348,7 @@ export const moreServices: Service[] = [
     slug: "education-software-development",
     icon: "chart",
     title: "Education Software Development",
-    seoTitle: "Education Software Development Company in India | Placement and Campus Systems",
+    seoTitle: "Education Software Development Company in India",
     text: "Platforms for colleges and training institutes: placement management, student and recruiter portals, analytics.",
     intro: "We build software for education, from placement management to student and recruiter portals. CampusGo, our own multi-tenant placement platform, is the reference.",
     body: [

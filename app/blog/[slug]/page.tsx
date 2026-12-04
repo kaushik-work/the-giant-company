@@ -46,6 +46,7 @@ export default async function PostPage({ params }: P) {
     headline: post.title,
     description: post.description,
     mainEntityOfPage: `${SITE_URL}${path}`,
+    image: `${SITE_URL}${path}/opengraph-image`,
     datePublished: post.date,
     dateModified: post.updated,
     keywords: [post.keyword, ...post.tags].join(", "),

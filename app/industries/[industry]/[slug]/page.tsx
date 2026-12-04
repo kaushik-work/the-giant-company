@@ -5,7 +5,7 @@ import JsonLd from "@/components/JsonLd";
 import { CtaBand, FaqBlock, LinkChips, Proof, SeoHero, Tiles } from "@/components/SeoBlocks";
 import { contactHref, getIndustry, hasIndustryPage, industries, industryFaqs, industryPairs, useCase } from "@/lib/seo";
 import { getService, services } from "@/lib/services";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
 
 export function generateStaticParams() {
   return industryPairs.map((p) => ({ industry: p.industry, slug: p.service }));
@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const path = `/industries/${i.slug}/${s.slug}`;
   const title = `${s.title} for ${i.name}`;
   const description = `${useCase(s, i)} Built by a Bengaluru studio working with ${i.who} across India and worldwide.`;
-  return { title, description, alternates: { canonical: path }, openGraph: { url: path, title: `${title} | The Gaint Company`, description } };
+  return { title, description: fitDesc(description), alternates: { canonical: path }, openGraph: { images: OG_IMAGES, url: path, title: `${title} | The Gaint Company`, description } };
 }
 
 export default async function IndustryServicePage({ params }: P) {

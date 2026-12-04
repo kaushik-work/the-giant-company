@@ -12,7 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const blogPages: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     ...posts.map((p) => ({ url: `${SITE_URL}/blog/${p.slug}`, lastModified: new Date(p.updated), changeFrequency: "monthly" as const, priority: p.pillar ? 0.8 : 0.6 })),
-    ...tags.map((t) => ({ url: `${SITE_URL}/blog/tag/${t.slug}`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.4 })),
+    ...tags.filter((t) => t.count >= 3).map((t) => ({ url: `${SITE_URL}/blog/tag/${t.slug}`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.4 })),
   ];
   const seoPages: MetadataRoute.Sitemap = [
     ...["/industries", "/solutions", "/compare", "/locations"].map((p) => ({ url: `${SITE_URL}${p}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.7 })),

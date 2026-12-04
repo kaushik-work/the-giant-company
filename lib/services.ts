@@ -20,7 +20,7 @@ export type Service = {
 const baseServices: Service[] = [
   {
     slug: "custom-software-development",
-    seoTitle: "Custom Software Development Company in India and Bangalore",
+    seoTitle: "Custom Software Development Company in Bangalore, India",
     icon: "code",
     title: "Custom Software Development",
     text: "Tailor-made software built around how your business actually operates.",
@@ -107,7 +107,7 @@ const baseServices: Service[] = [
   },
   {
     slug: "ai-intelligent-automation",
-    seoTitle: "AI Chatbot Development Company in India | Website and WhatsApp Bots",
+    seoTitle: "AI Chatbot Development Company in India | Web & WhatsApp",
     icon: "bot",
     title: "AI & Intelligent Automation",
     text: "Chatbots, document processing and AI assistants wired into your operations.",

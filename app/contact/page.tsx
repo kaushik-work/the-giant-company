@@ -5,13 +5,13 @@ import ContactFlow from "@/components/ContactFlow";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import { contact } from "@/lib/data";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact — Start a software project",
   description: "Talk to The Gaint Company in Bengaluru about custom software, CRMs, AI chatbots and automation. Call, WhatsApp or send an enquiry — we reply within one business day.",
   alternates: { canonical: "/contact" },
-  openGraph: { url: "/contact", title: "Contact The Gaint Company", description: "Call, WhatsApp or send an enquiry about your software project." },
+  openGraph: { images: OG_IMAGES, url: "/contact", title: "Contact The Gaint Company", description: "Call, WhatsApp or send an enquiry about your software project." },
 };
 
 const schema = {

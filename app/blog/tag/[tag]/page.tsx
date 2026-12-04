@@ -15,7 +15,13 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { tag } = await params;
   const t = (await getAllTags()).find((x) => x.slug === tag);
   if (!t) return {};
-  return { title: `${t.label}: guides and articles`, description: `All our articles on ${t.label.toLowerCase()}.`, alternates: { canonical: `/blog/tag/${tag}` } };
+  return {
+    title: `${t.label}: guides and articles`,
+    description: `${t.count} practical ${t.count === 1 ? "guide" : "guides"} on ${t.label.toLowerCase()} from The Gaint Company: plain-English advice for growing businesses in India, with real examples.`,
+    alternates: { canonical: `/blog/tag/${tag}` },
+    // Thin topic pages stay out of the index until they have enough posts to be useful.
+    robots: t.count < 3 ? { index: false, follow: true } : undefined,
+  };
 }
 
 export default async function TagPage({ params }: P) {

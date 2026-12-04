@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES, fitDesc } from "@/lib/site";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import { CtaBand, Proof, SeoHero, Tiles } from "@/components/SeoBlocks";
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const i = getIndustry((await params).industry);
   if (!i || !hasIndustryHub(i.slug)) return {};
   const description = `Custom software, CRMs, websites and automation for ${i.who}. Built by a Bengaluru studio working with clients across India and worldwide.`;
-  return { title: `Software for ${i.name}`, description, alternates: { canonical: `/industries/${i.slug}` }, openGraph: { url: `/industries/${i.slug}`, title: `Software for ${i.name} | The Gaint Company`, description } };
+  return { title: `Software for ${i.name}`, description: fitDesc(description), alternates: { canonical: `/industries/${i.slug}` }, openGraph: { images: OG_IMAGES, url: `/industries/${i.slug}`, title: `Software for ${i.name} | The Gaint Company`, description } };
 }
 
 export default async function IndustryPage({ params }: P) {

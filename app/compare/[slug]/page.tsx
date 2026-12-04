@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES, fitDesc } from "@/lib/site";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import { CtaBand, FaqBlock, LinkChips, SeoHero } from "@/components/SeoBlocks";
@@ -13,7 +14,7 @@ type P = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const c = getComparison((await params).slug);
   if (!c) return {};
-  return { title: c.title, description: c.intro, alternates: { canonical: `/compare/${c.slug}` }, openGraph: { url: `/compare/${c.slug}`, title: `${c.title} | The Gaint Company`, description: c.intro } };
+  return { title: c.title, description: fitDesc(c.intro), alternates: { canonical: `/compare/${c.slug}` }, openGraph: { images: OG_IMAGES, url: `/compare/${c.slug}`, title: `${c.title} | The Gaint Company`, description: c.intro } };
 }
 
 export default async function ComparePage({ params }: P) {

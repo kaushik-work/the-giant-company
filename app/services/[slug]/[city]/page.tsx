@@ -6,7 +6,7 @@ import JsonLd from "@/components/JsonLd";
 import { CtaBand, FaqBlock, LinkChips, Proof, SeoHero, Tiles } from "@/components/SeoBlocks";
 import { cityFaqs, cityPagesFor, contactHref, getCity, getIndustry, hasCityPage, hasIndustryPage, useCase } from "@/lib/seo";
 import { allServices, getService } from "@/lib/services";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
 
 export function generateStaticParams() {
   return allServices.flatMap((s) => cityPagesFor(s.slug).map((c) => ({ slug: s.slug, city: c.slug })));
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const path = `/services/${s.slug}/${c.slug}`;
   const title = `${s.title} in ${c.name}${c.slug === "bengaluru" ? " (Bangalore)" : ""}`;
   const description = `${s.title} for ${c.name} businesses. ${s.text} Built by a Bengaluru studio working with clients across India and worldwide.`;
-  return { title, description, alternates: { canonical: path }, openGraph: { url: path, title: `${title} | The Gaint Company`, description } };
+  return { title: { absolute: title }, description: fitDesc(description), alternates: { canonical: path }, openGraph: { images: OG_IMAGES, url: path, title: `${title} | The Gaint Company`, description } };
 }
 
 export default async function ServiceCityPage({ params }: P) {

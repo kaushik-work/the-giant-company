@@ -92,3 +92,16 @@ export const faqs = [
     a: `Call or WhatsApp us on ${contact.phone}, or send the enquiry form. We reply within one business day.`,
   },
 ];
+
+/** Default social image for pages that override openGraph (Next drops the file-based image otherwise). */
+export const OG_IMAGES = [{ url: "/opengraph-image", width: 1200, height: 630, alt: "The Gaint Company — Software that automates your business" }];
+
+/** Trim a meta description to ~158 characters on a sentence or word boundary so Google doesn't cut it mid-thought. */
+export function fitDesc(text: string, max = 158) {
+  const s = text.replace(/\s+/g, " ").trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max);
+  const dot = cut.lastIndexOf(". ");
+  if (dot > 90) return cut.slice(0, dot + 1);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,:;—-]+$/, "") + "…";
+}

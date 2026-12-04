@@ -10,7 +10,7 @@ import ProjectCard from "@/components/ProjectCard";
 import { AppBanner, PhoneStrip } from "@/components/AppShowcase";
 import { getProject, projects } from "@/lib/projects";
 import { caseStudyFor } from "@/lib/case-studies";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
 
 export function generateStaticParams() {
   return projects.filter((p) => p.slug !== "moonlight-ai").map((p) => ({ slug: p.slug }));
@@ -22,9 +22,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const url = `/projects/${p.slug}`;
   return {
     title: `${p.name} — ${p.industry} case study`,
-    description: `${p.tagline} ${p.summary}`.slice(0, 300),
+    description: fitDesc(`${p.tagline} ${p.summary}`),
     alternates: { canonical: url },
-    openGraph: { type: "article", url, title: `${p.name} | The Gaint Company`, description: p.tagline },
+    openGraph: { images: OG_IMAGES, type: "article", url, title: `${p.name} | The Gaint Company`, description: p.tagline },
     twitter: { card: "summary_large_image", title: p.name, description: p.tagline },
   };
 }
