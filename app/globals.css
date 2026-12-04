@@ -187,7 +187,7 @@ input.invalid, textarea.invalid { border-color: #ff6b6b; }
 .project-hero { padding: 56px 0 48px; }
 .project-banner { margin-top: 40px; height: 260px; border-radius: 28px; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 2rem; overflow: hidden; }
 .project-banner.thumb-logo { padding: 28px; border: 1px solid var(--border); }
-.project-banner img { max-height: 100%; max-width: 55%; object-fit: contain; }
+.project-banner img { max-height: 212px; max-width: 55%; object-fit: contain; }
 .prose { font-size: 1.1rem; margin-top: 12px; }
 
 /* Mobile bar */
@@ -217,6 +217,7 @@ input.invalid, textarea.invalid { border-color: #ff6b6b; }
   .section-sub { margin-bottom: 28px; }
     .thumb { height: 160px; }
   .project-banner { height: 180px; border-radius: 20px; }
+  .project-banner img { max-height: 132px; }
   .card, .steps li { padding: 22px; }
   .trusted ul { gap: 14px 26px; }
   .trusted img { height: 36px; }
