@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import ProjectCard from "@/components/ProjectCard";
+import { Crumbs } from "@/components/SeoBlocks";
 import { getProject } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
 
@@ -42,13 +43,6 @@ export default function MoonlightPage() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-          { "@type": "ListItem", position: 2, name: "Moonlight", item: `${SITE_URL}/moonlight` },
-        ],
-      },
-      {
         "@type": "SoftwareApplication",
         name: "Moonlight AI Trip Planner",
         applicationCategory: "TravelApplication",
@@ -66,6 +60,7 @@ export default function MoonlightPage() {
       <main>
         <section className="section pt0 moon-hero">
           <div className="container">
+            <Crumbs items={[{ name: "Projects", href: "/projects" }, { name: "Moonlight AI", href: "/moonlight" }]} />
             <div className="moon-panel center">
               <h1 className="page-title">Meet Moonlight.<br /><em>Trripah&apos;s AI trip planner.</em></h1>
               <p className="section-sub">

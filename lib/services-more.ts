@@ -32,6 +32,11 @@ export const moreServices: Service[] = [
       { q: "How much does a WhatsApp chatbot cost?", a: "It depends on the number of flows, integrations and conversation volume, plus WhatsApp's own message charges, which change. We scope it in writing and check current pricing with you." },
       { q: "Can leads go straight into our CRM?", a: "Yes. Each conversation creates a lead with its source and a summary, assigned to an owner and tracked." },
       { q: "Is it allowed to message customers on WhatsApp?", a: "Within WhatsApp's policies: customer-initiated chats, approved templates and consent. We design flows to respect those rules." },
+      { q: "Are you a chatbot development company in Bangalore?", a: "Yes. We are based in Rajajinagar, Bangalore and build website and WhatsApp chatbots for clients across India and worldwide. Our Moonlight AI trip planner is a live example you can try." },
+      { q: "How long does it take to build a chatbot?", a: "It depends on the number of flows and integrations, which we agree in writing first. We aim for a first version in weeks, then improve it from real conversations." },
+      { q: "Should we start with a website chatbot or a WhatsApp chatbot?", a: "Start where your customers already talk to you. Many Indian businesses start with WhatsApp, others with the website. The rules and the CRM hand-off can be shared, so adding the second channel later is straightforward." },
+      { q: "Can the chatbot hand over to a human?", a: "Yes. When the bot is unsure or the customer asks, the chat goes to a named person with the full conversation history so nobody has to repeat themselves." },
+      { q: "Who owns the chatbot and the conversation data?", a: "You do. We agree ownership in writing, build in your accounts where possible and document the setup so you are never locked in." },
     ],
   },
   {
@@ -100,6 +105,9 @@ export const moreServices: Service[] = [
       { q: "How much does mobile app development cost in India?", a: "It depends on the number of screens and features, the backend and admin work, payments, offline use and design. We agree a written scope and estimate before the build starts." },
       { q: "Are you a Flutter app development company in Bangalore?", a: "Yes. We are based in Rajajinagar, Bangalore, build Flutter apps for Android and iOS, and work with clients across India and worldwide." },
       { q: "How long does it take to build an app?", a: "It depends on scope. We favour a first version real users can try within weeks, then add features from what they actually use." },
+      { q: "Can you build an app like Trripah for my business?", a: "Yes. Trripah is our own Flutter app with live data, an AI concierge and a CRM behind it. We scope your version in writing, with the features and backend it actually needs." },
+      { q: "Who owns the app code and the store accounts?", a: "You do. The app is published under your own Play Store and App Store developer accounts, and we agree code ownership in writing before the build starts." },
+      { q: "Can the app work offline?", a: "Where it makes sense. Offline use is one of the main cost drivers, so we decide during scoping which screens really need it, such as field-staff apps." },
     ],
   },
   {

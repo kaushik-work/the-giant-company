@@ -9,6 +9,7 @@ import ProjectCard from "@/components/ProjectCard";
 import { FaqBlock } from "@/components/SeoBlocks";
 import { PhoneStrip } from "@/components/AppShowcase";
 import { getAllPosts } from "@/lib/blog";
+import { Crumbs } from "@/components/SeoBlocks";
 import { allServices, getService } from "@/lib/services";
 import { getProject } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
@@ -68,14 +69,6 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-          { "@type": "ListItem", position: 2, name: "Services", item: `${SITE_URL}/services` },
-          { "@type": "ListItem", position: 3, name: s.title, item: `${SITE_URL}/services/${s.slug}` },
-        ],
-      },
-      {
         "@type": "Service",
         name: s.title,
         description: s.intro,
@@ -98,7 +91,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <main>
         <section className="page-hero">
           <div className="container narrow head-center">
-            <Link href="/services" className="back">← All services</Link>
+            <Crumbs items={[{ name: "Services", href: "/services" }, { name: s.title, href: `/services/${s.slug}` }]} />
             <div className="icon-chip hero-chip"><Icon name={s.icon} size={30} /></div>
             <h1 className="page-title">{s.title}</h1>
             <p className="section-sub">{s.intro}</p>

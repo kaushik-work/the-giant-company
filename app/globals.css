@@ -1726,3 +1726,7 @@ html body .faq.faq.faq p { margin: 0; padding: 0 20px 22px 64px; color: #d4d4d8;
 .feat-cta { font-weight: 800; margin-top: 6px; }
 .feat-img { position: absolute; right: -10px; bottom: -70px; width: 190px; border: 3px solid #0e0e12; border-radius: 28px; transform: rotate(6deg); box-shadow: 0 14px 30px -10px rgba(0,0,0,.4); }
 @media (max-width: 800px) { .feat-grid { grid-template-columns: 1fr; } .feat-card { min-height: 0; padding: 26px; } .feat-img { display: none; } }
+
+/* breadcrumbs: keep long post titles on one line, give hero crumbs room */
+.seo-crumbs > span:last-child { max-width: 34ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.moon-hero > .container > .seo-crumbs { margin: 8px 0 16px; }

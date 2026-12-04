@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
+import { Crumbs } from "@/components/SeoBlocks";
 import ProjectCard from "@/components/ProjectCard";
 import { AppBanner, PhoneStrip } from "@/components/AppShowcase";
 import { getProject, projects } from "@/lib/projects";
@@ -36,14 +37,6 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
-          { "@type": "ListItem", position: 2, name: "Projects", item: `${SITE_URL}/projects` },
-          { "@type": "ListItem", position: 3, name: p.name, item: `${SITE_URL}/projects/${p.slug}` },
-        ],
-      },
-      {
         "@type": "CreativeWork",
         name: p.name,
         description: p.overview,
@@ -63,7 +56,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
       <main>
         <section className="hero project-hero">
           <div className="container">
-            <Link href="/projects" className="back">← All projects</Link>
+            <Crumbs items={[{ name: "Projects", href: "/projects" }, { name: p.name, href: `/projects/${p.slug}` }]} />
             <h1 className="page-title">{p.name}</h1>
             <p className="lead">{p.tagline}</p>
             <div className="hero-cta">

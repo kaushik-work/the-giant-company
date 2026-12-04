@@ -61,7 +61,7 @@ export default async function PostPage({ params }: P) {
       <main>
         <section className="post-hero">
           <div className="container post-hero-in">
-            <Crumbs items={[{ name: "Blog", href: "/blog" }, { name: post.title, href: path }]} />
+            <Crumbs items={[{ name: "Blog", href: "/blog" }, ...(post.tags[0] ? [{ name: post.tags[0], href: `/blog/tag/${tagSlug(post.tags[0])}` }] : []), { name: post.title, href: path }]} />
             <span className="bl-pill" style={{ "--bl-accent": accentFor(post.cluster) } as React.CSSProperties}>{post.cluster}</span>
             <h1 className="post-title">{post.title}</h1>
             <p className="post-lead">{post.description}</p>
