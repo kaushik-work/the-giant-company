@@ -269,7 +269,7 @@ export const comparisons: Comparison[] = [
     chooseA: ["Your sales process is fairly standard", "You need to start this week", "Your team is small"],
     chooseB: ["Your workflow has steps no tool supports", "Per-user pricing is becoming painful", "You want automation tied closely to your operations"],
     verdict: "Start with a ready-made CRM if it fits. Move to custom when you are bending your process around the tool or paying for workarounds.",
-    faqs: [{ q: "Can you integrate with an existing CRM instead?", a: "Yes. Sometimes the right answer is to keep your CRM and automate the gaps around it." }] },
+    faqs: [{ q: "How do custom AI-built CRMs compare to off-the-shelf CRM software?", a: "Off-the-shelf CRMs start in days on a per-user subscription, while custom CRMs take weeks to months, are built around your process and leave you owning the code and data. Building one with AI coding tools can speed up the first version, but it still needs human review of security, data design and maintenance." }, { q: "Can you integrate with an existing CRM instead?", a: "Yes. Sometimes the right answer is to keep your CRM and automate the gaps around it." }] },
   { slug: "build-vs-buy-software", title: "Build vs buy software", h1: "Build vs buy: how to decide for your business", service: "custom-software-development",
     intro: "The question is rarely 'can we build it' but 'is this a part of the business that makes us different'.",
     a: "Buy", b: "Build",

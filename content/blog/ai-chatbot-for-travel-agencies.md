@@ -8,9 +8,13 @@ cluster: AI chatbots
 service: ai-intelligent-automation
 related: moonlight-ai-trip-planner-chatbot, automate-quote-emails-from-crm, ai-chatbot-for-lead-generation-without-annoying-visitors
 date: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-04
 ---
 An AI chatbot for travel agencies works because travel enquiries are conversational and open-ended: dates, group, interests and budget change the whole answer. A good bot talks the visitor into a draft plan, captures their details, and gives your sales team a lead worth calling. It should not quote prices unless your system provides them.
+
+## Cheapest website chatbot plan for a 3-person travel agency?
+
+We cannot name one cheapest plan, because chatbot pricing changes often and depends on how many conversations you expect, which channels you use and what it connects to. For a small agency, test on a low-cost or free plan first, then check the limits on conversations, branding, integrations and data export before you rely on it. See [how to choose an AI chatbot for lead generation](/blog/best-ai-chatbot-for-lead-generation) for the cost questions to ask.
 
 ## Where a chatbot helps a travel business
 

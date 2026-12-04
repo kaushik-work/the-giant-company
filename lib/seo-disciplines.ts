@@ -175,6 +175,7 @@ export const disciplines: Discipline[] = [
     ],
     package: "ai-search",
     faqs: [
+      { q: "Which Indian GEO tools help businesses improve visibility on ChatGPT?", a: "Software can track whether your brand appears in ChatGPT answers, but visibility comes from clear, citable content, open AI crawler access and mentions on other sites, which no single tool provides. We run a fixed set of 30 to 50 buyer questions across ChatGPT, Perplexity, Gemini, Copilot and Google AI Overviews each month and record mentions, citations and accuracy." },
       { q: "What is the difference between GEO and SEO?", a: "SEO earns rankings and clicks on results pages. GEO makes your content clear and trustworthy enough for AI tools to cite in generated answers. They share foundations, so strong SEO supports GEO." },
       { q: "Can you make ChatGPT recommend my business?", a: "No one can control what an AI says. We make your content easier to find and cite, fix inaccurate information, and track whether you appear for the questions that matter." },
       { q: "Do I need an llms.txt file?", a: "It is optional and Google says it does not use it for Search. It costs little to add and some AI tools may read it." },

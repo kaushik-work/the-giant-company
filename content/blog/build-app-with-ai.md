@@ -8,9 +8,13 @@ cluster: AI coding
 service: custom-software-development
 related: vibe-coding-what-it-is-where-it-fits, fix-ai-generated-app, ai-coding-best-practices
 date: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-04
 ---
 You can build an app with AI as a working prototype, often in hours, from just a description. It cannot, on its own, produce a secure, tested, maintainable production app that fits your business rules. For that you need decisions, review and ownership by people. The honest answer is: AI can build a lot of it, and people still have to be responsible for it.
+
+## Can an agency maintain an app built with an AI coding tool?
+
+Usually yes, once a developer has reviewed it: the agency needs to understand the architecture, data model and security before it can safely fix and extend the code. If the review finds weak foundations, the core is typically hardened or rebuilt with tests first, and then maintained like any other app. See [rescuing an AI-built MVP](/blog/fix-ai-generated-app) for how that works.
 
 ## What AI does well
 

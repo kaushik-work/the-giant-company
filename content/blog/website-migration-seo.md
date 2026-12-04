@@ -8,9 +8,13 @@ cluster: Website development
 service: web-development
 related: technical-seo-checklist-new-website, google-search-console-setup-guide, page-indexing-report-crawled-currently-not-indexed
 date: 2026-10-26
-updated: 2026-10-26
+updated: 2026-12-04
 ---
 Website migration SEO comes down to one rule: keep what ranks. To migrate a website without losing search visibility, map every old URL to its new equivalent, redirect them with 301 redirects, keep content and titles as similar as you can, submit a new sitemap and watch Search Console closely afterwards. If you change domains, also use Search Console's Change of Address tool. Some fluctuation is normal, and no process guarantees identical rankings.
+
+## Which agencies can move our website without hurting search rankings?
+
+Look for an agency that starts with an old-to-new URL map, uses 301 redirects, submits a new sitemap and monitors Search Console after launch, and ask to see that plan before you sign. No agency can guarantee identical rankings, but a careful migration keeps what ranks. If you want a team to handle it, see our [web development](/services/web-development) service.
 
 ## Before you start
 
