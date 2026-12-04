@@ -19,7 +19,11 @@ export default function Footer() {
         </div>
         <nav aria-label="Services">
           <h4>Services</h4>
-          <ul>{services.map((s) => <li key={s.title}><Link href={`/services/${s.slug}`}>{s.title}</Link></li>)}</ul>
+          <ul>
+            <li><Link href="/services/mobile-app-development"><b>Mobile App Development</b></Link></li>
+            <li><Link href="/services/whatsapp-chatbot-development"><b>Chatbot &amp; WhatsApp Bots</b></Link></li>
+            {services.map((s) => <li key={s.title}><Link href={`/services/${s.slug}`}>{s.title}</Link></li>)}
+          </ul>
         </nav>
         <nav aria-label="Projects">
           <h4>Projects</h4>

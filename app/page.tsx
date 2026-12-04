@@ -7,6 +7,7 @@ import TrustedStrip from "@/components/TrustedStrip";
 import HeroChat from "@/components/home/HeroChat";
 import Reveal from "@/components/home/Reveal";
 import AppShowcase from "@/components/AppShowcase";
+import BotShowcase from "@/components/BotShowcase";
 import { contact, steps } from "@/lib/data";
 import { projects } from "@/lib/projects";
 import { allServices, services } from "@/lib/services";
@@ -49,7 +50,7 @@ export default function Home() {
             <div className="hx-hero-copy">
               <div className="hx-stickers" aria-hidden="true">
                 <span className="hx-sticker lime">Built in Bangalore</span>
-                <span className="hx-sticker pink">CRM · AI · WhatsApp</span>
+                <span className="hx-sticker pink">Apps · Bots · CRM</span>
                 <span className="hx-sticker sun">First version in weeks</span>
               </div>
               <h1>
@@ -160,6 +161,7 @@ export default function Home() {
         </section>
 
         <AppShowcase />
+        <BotShowcase />
 
         {/* WORK */}
         <section id="work" className="hx-sec">

@@ -4,6 +4,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import PageHero from "@/components/PageHero";
 import ServicesBento from "@/components/ServicesBento";
+import FeaturedOfferings from "@/components/FeaturedOfferings";
 import JsonLd from "@/components/JsonLd";
 import { allServices, services } from "@/lib/services";
 import { SITE_URL } from "@/lib/site";
@@ -38,6 +39,7 @@ export default function ServicesPage() {
         </PageHero>
         <section className="section pt0">
           <div className="container">
+            <FeaturedOfferings />
             <ServicesBento />
             <h2 className="mt center-text">Specialities</h2>
             <ul className="chips center-chips">

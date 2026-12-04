@@ -8,8 +8,9 @@ import { contact } from "@/lib/data";
 
 const links = [
   { href: "/services", label: "Services", icon: "code" },
+  { href: "/services/mobile-app-development", label: "App Development", icon: "phone" },
+  { href: "/services/whatsapp-chatbot-development", label: "Chatbots", icon: "bot" },
   { href: "/projects", label: "Projects", icon: "rocket" },
-  { href: "/process", label: "Process", icon: "workflow" },
   { href: "/blog", label: "Blog", icon: "doc" },
   { href: "/faq", label: "FAQ", icon: "chat" },
 ];

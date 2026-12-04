@@ -7,6 +7,7 @@ import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import ProjectCard from "@/components/ProjectCard";
 import { FaqBlock } from "@/components/SeoBlocks";
+import { PhoneStrip } from "@/components/AppShowcase";
 import { allServices, getService } from "@/lib/services";
 import { getProject } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
@@ -85,6 +86,16 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           </div>
         </section>
+
+        {s.slug === "mobile-app-development" && (
+          <section className="section pt0 app-gallery-sec">
+            <div className="container">
+              <h2>Apps we&apos;ve built</h2>
+              <p className="lead-c">Screens from Trripah, our Flutter travel app, running on live data.</p>
+              <PhoneStrip />
+            </div>
+          </section>
+        )}
 
         {s.body && (
           <section className="section pt0">
