@@ -1730,3 +1730,21 @@ html body .faq.faq.faq p { margin: 0; padding: 0 20px 22px 64px; color: #d4d4d8;
 /* breadcrumbs: keep long post titles on one line, give hero crumbs room */
 .seo-crumbs > span:last-child { max-width: 34ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .moon-hero > .container > .seo-crumbs { margin: 8px 0 16px; }
+
+/* case-study screenshot rows inside blog posts */
+.prose-shots { display: flex; gap: 18px; overflow-x: auto; padding: 8px 4px 18px; margin: 24px 0; scroll-snap-type: x mandatory; }
+.prose-shots figure { flex: 0 0 auto; margin: 0; scroll-snap-align: start; text-align: center; }
+.prose-shots img { height: 420px; width: auto; border-radius: 22px; border: 1px solid var(--border); box-shadow: 0 14px 30px -18px rgba(0,0,0,.35); display: block; }
+.prose-shots figcaption { margin-top: 8px; font-size: .8rem; color: var(--muted); max-width: 240px; }
+@media (max-width: 640px) { .prose-shots img { height: 340px; } }
+
+/* case studies band on /projects */
+.cs-band { margin-top: 72px; }
+.cs-band h2 { text-align: center; }
+.cs-band .section-sub { text-align: center; margin: 8px auto 28px; }
+.cs-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 0; }
+.cs-list a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 22px 24px; border: 1px solid var(--border); border-radius: 20px; background: #fff; color: inherit; transition: transform .15s, border-color .15s; }
+.cs-list a:hover { transform: translateY(-2px); border-color: var(--accent); }
+.cs-list b { font-size: 1.05rem; letter-spacing: -.01em; }
+.cs-list span { font-size: .9rem; color: var(--muted); }
+@media (max-width: 720px) { .cs-list { grid-template-columns: 1fr; } }

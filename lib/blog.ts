@@ -125,6 +125,10 @@ export function renderMarkdown(md: string) {
       out.push(`<h2 id="${id}">${inline(text)}</h2>`);
     } else if (b.startsWith("### ")) {
       out.push(`<h3>${inline(b.slice(4).trim())}</h3>`);
+    } else if (b.split("\n").every((l) => /^!\[[^\]]*\]\(\/[^)\s]+\)$/.test(l.trim()))) {
+      // Local images only: one per line; several lines become a sideways screenshot row.
+      const imgs = b.split("\n").map((l) => l.trim().match(/^!\[([^\]]*)\]\((\/[^)\s]+)\)$/)!);
+      out.push(`<div class="prose-shots">${imgs.map((m) => `<figure><img src="${esc(m[2])}" alt="${esc(m[1]).replace(/"/g, "&quot;")}" loading="lazy" /><figcaption>${esc(m[1])}</figcaption></figure>`).join("")}</div>`);
     } else if (b.startsWith("> ")) {
       out.push(`<blockquote>${inline(b.split("\n").map((l) => l.replace(/^> ?/, "")).join(" "))}</blockquote>`);
     } else if (/^\|/.test(b)) {

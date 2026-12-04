@@ -9,6 +9,7 @@ import { Crumbs } from "@/components/SeoBlocks";
 import ProjectCard from "@/components/ProjectCard";
 import { AppBanner, PhoneStrip } from "@/components/AppShowcase";
 import { getProject, projects } from "@/lib/projects";
+import { caseStudyFor } from "@/lib/case-studies";
 import { SITE_URL } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -61,6 +62,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
             <p className="lead">{p.tagline}</p>
             <div className="hero-cta">
               {p.url && <a className="btn" href={p.url} target="_blank" rel="noopener">Visit {p.url.replace("https://", "")} ↗</a>}
+              {caseStudyFor(p.slug) && <Link className="btn btn-ghost" href={`/blog/${caseStudyFor(p.slug)}`}>Read the case study</Link>}
               <Link className="btn btn-ghost" href="/contact">Build something similar</Link>
             </div>
             {p.slug === "trripah-mobile-app" ? (

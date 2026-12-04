@@ -6,6 +6,7 @@ import JsonLd from "@/components/JsonLd";
 import ProjectCard from "@/components/ProjectCard";
 import { Crumbs } from "@/components/SeoBlocks";
 import { getProject } from "@/lib/projects";
+import { caseStudyFor } from "@/lib/case-studies";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -70,6 +71,7 @@ export default function MoonlightPage() {
               </p>
               <div className="hero-cta">
                 <Link className="btn btn-red" href="/contact">Build something like this</Link>
+                <Link className="link-arrow" href={`/blog/${caseStudyFor("moonlight-ai")}`}>Read how we built it</Link>
                 <Link className="link-arrow" href="/projects/trripah-crm">See the CRM it feeds</Link>
               </div>
               <div className="chat" aria-hidden="true">
