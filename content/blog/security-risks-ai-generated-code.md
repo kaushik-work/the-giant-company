@@ -1,7 +1,7 @@
 ---
 slug: security-risks-ai-generated-code
-title: Security Risks of AI-Generated Code
-description: The common security problems in AI-written code, such as injection, weak authentication, leaked secrets and unsafe dependencies, and how to review for them.
+title: AI-Generated Code Security: Risks and How to Review
+description: AI-generated code security risks: injection, weak authentication, leaked secrets and unsafe dependencies, and how to review for them.
 keyword: ai generated code security
 tags: AI coding, Security
 cluster: AI coding
@@ -16,7 +16,7 @@ AI-generated code can contain the same security flaws as human code, and it ofte
 
 AI writes code that resembles code it has seen, including insecure patterns. It does not know your threat model, your data sensitivity or your compliance duties unless you say so, and even then it can miss things. Because the output looks tidy, people review it less carefully than they should.
 
-## Common problems
+## Common AI-generated code security problems
 
 | Risk | What it looks like |
 |---|---|

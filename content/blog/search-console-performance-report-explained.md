@@ -1,7 +1,7 @@
 ---
 slug: search-console-performance-report-explained
-title: Search Console Performance Report Explained: Impressions, Clicks, CTR and Position
-description: How Google counts impressions, clicks, average position and CTR in Search Console, with the rules and edge cases that confuse people, and how to use the report.
+title: Search Console Performance Report Explained
+description: Search Console performance report explained: how Google counts impressions, clicks, CTR and average position, the edge cases that confuse people and how to use it.
 keyword: search console performance report
 tags: SEO, Google Search Console, Analytics
 cluster: Search Console
@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 The Search Console Performance report shows how your site performs in Google Search using four metrics: impressions (how often your site appeared), clicks (how often people clicked through), CTR (clicks divided by impressions) and average position (where you appeared, with 1 at the top). Understanding exactly how Google counts them stops you misreading the data.
 
-## The four metrics
+## The four Search Console performance report metrics
 
 | Metric | Meaning |
 |---|---|
@@ -58,6 +58,13 @@ You can break results down by Queries, Pages, Countries, Devices, Search appeara
 4. **Track trends, not days.** Use weekly or monthly views.
 
 New to Search Console? Start with our [setup guide](/blog/google-search-console-setup-guide).
+
+## Related reading
+
+- [Web Development](/services/web-development)
+- [Google Search Console Setup: Add and Verify Your Site](/blog/google-search-console-setup-guide)
+- [Crawled, Currently Not Indexed: What It Means and Fixes](/blog/page-indexing-report-crawled-currently-not-indexed)
+- [Technical SEO Checklist for a New Website](/blog/technical-seo-checklist-new-website)
 
 ## FAQ
 

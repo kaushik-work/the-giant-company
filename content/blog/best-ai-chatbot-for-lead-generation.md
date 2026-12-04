@@ -1,7 +1,7 @@
 ---
 slug: best-ai-chatbot-for-lead-generation
-title: Best AI Chatbot for Lead Generation: What to Look For and When to Build Your Own
-description: How to choose an AI chatbot for lead generation: qualification, hand-off, accuracy, channels, cost and the questions that separate good tools from demos.
+title: Best AI Chatbot for Lead Generation: What to Look For
+description: Best AI chatbot for lead generation: how to choose on qualification, hand-off, accuracy, channels and cost, and when to build your own instead.
 keyword: best ai chatbot for lead generation
 tags: AI chatbot, Lead generation, Comparison
 cluster: AI chatbots

@@ -1,7 +1,7 @@
 ---
 slug: reviewing-ai-written-code-checklist
-title: Reviewing AI-Written Code: A Checklist
-description: A practical checklist for reviewing code written by AI: correctness, security, tests, dependencies, performance and maintainability, with questions to ask.
+title: Review AI-Generated Code: A Practical Checklist
+description: Review AI-generated code with this checklist: correctness, security, tests, dependencies, performance and maintainability, plus questions to ask.
 keyword: review ai generated code
 tags: AI coding, Code review, Best practices
 cluster: AI coding
@@ -10,7 +10,7 @@ related: ai-coding-dos-and-donts, security-risks-ai-generated-code, technical-de
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Review AI-written code as you would a new colleague's first pull request: assume it is plausible but unproven. Check that it does what was asked, handles edge cases, is secure, has meaningful tests, uses real dependencies and is simple enough for someone else to maintain. Never merge what you cannot explain.
+Review AI-generated code as you would a new colleague's first pull request: assume it is plausible but unproven. Check that it does what was asked, handles edge cases, is secure, has meaningful tests, uses real dependencies and is simple enough for someone else to maintain. Never merge what you cannot explain.
 
 ## Before you read the code
 
@@ -18,7 +18,7 @@ Review AI-written code as you would a new colleague's first pull request: assume
 - **Do you know what it should do?** Write the expected behaviour first.
 - **Does it touch sensitive areas?** Authentication, payments, permissions and data storage need extra care.
 
-## The checklist
+## The checklist for reviewing AI-generated code
 
 ### Correctness
 - [ ] Does it do what the task said, and nothing unrelated?

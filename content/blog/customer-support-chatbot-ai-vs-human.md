@@ -1,7 +1,7 @@
 ---
 slug: customer-support-chatbot-ai-vs-human
-title: Customer Support Chatbot: When AI Helps and When a Human Should Answer
-description: A practical guide to AI customer support chatbots: which questions to automate, which to hand to a person, and how to keep customers from feeling stuck with a bot.
+title: Customer Support Chatbot: When AI Helps vs a Human
+description: Customer support chatbot guide: which questions to automate, which to hand to a person, and how to stop customers feeling stuck with a bot.
 keyword: customer support chatbot
 tags: AI chatbot, Customer support
 cluster: AI chatbots
@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 A customer support chatbot works best on repeat, factual questions with a clear answer, such as order status, opening hours, how a process works or where to find a document. Anything involving money disputes, complaints, emotion or unusual cases should go to a person, quickly and with context.
 
-## What to automate first
+## What a customer support chatbot should automate first
 
 Start by reading a month of real support messages and sorting them. You will usually find that a small number of questions make up most of the volume.
 
@@ -44,6 +44,13 @@ See also our guide on [what an AI chatbot should never say](/blog/chatbot-guardr
 - **Resolution without a human**, but only counting cases where the customer did not come back.
 - **Hand-off rate and reason**, to find gaps in your content.
 - **Customer feedback** on the conversation, even a simple thumbs up or down.
+
+## Related reading
+
+- [AI & Intelligent Automation](/services/ai-intelligent-automation)
+- [AI Chatbot for Website: How It Works and What to Plan For](/blog/ai-chatbot-for-website-guide)
+- [Rule-Based Bot vs AI Chatbot: Which Should You Use?](/blog/rule-based-bot-vs-ai-chatbot)
+- [Chatbot Guardrails: What an AI Bot Should Never Say](/blog/chatbot-guardrails-what-ai-should-never-say)
 
 ## FAQ
 

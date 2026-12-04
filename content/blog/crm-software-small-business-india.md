@@ -1,7 +1,7 @@
 ---
 slug: crm-software-small-business-india
 title: CRM Software for Small Business in India: How to Choose
-description: How to choose CRM software for a small business in India: what a CRM should do, features that matter, questions to ask, costs to compare and when a custom CRM is worth it.
+description: CRM software for small business in India: what it should do, features that matter, questions to ask, costs to compare and when custom is worth it.
 keyword: crm software for small business
 tags: CRM, Small business, Sales
 cluster: CRM
@@ -11,7 +11,7 @@ pillar: true
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Choose a CRM by starting from your sales process, not from a feature list. A small business needs a CRM that captures every lead, gives each one an owner and a next step, and shows what is working. Pick the simplest tool your team will actually use, and consider a custom CRM only when your process has steps no tool supports.
+Choose CRM software for small business by starting from your sales process, not from a feature list. A small business needs a CRM that captures every lead, gives each one an owner and a next step, and shows what is working. Pick the simplest tool your team will actually use, and consider a custom CRM only when your process has steps no tool supports.
 
 ## What a CRM is for
 

@@ -49,6 +49,13 @@ A canonical tells Google which version of duplicate or near-duplicate pages you 
 
 Test with the [URL Inspection tool](/blog/url-inspection-tool-request-indexing), and read the [technical SEO checklist](/blog/technical-seo-checklist-new-website).
 
+## Related reading
+
+- [Web Development](/services/web-development)
+- [Crawled, Currently Not Indexed: What It Means and Fixes](/blog/page-indexing-report-crawled-currently-not-indexed)
+- [Technical SEO Checklist for a New Website](/blog/technical-seo-checklist-new-website)
+- [How Google Search Works: Crawling, Indexing, Serving](/blog/how-google-search-works-crawling-indexing-serving)
+
 ## FAQ
 
 ### Does robots.txt remove a page from Google?

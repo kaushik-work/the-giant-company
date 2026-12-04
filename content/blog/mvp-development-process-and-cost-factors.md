@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 MVP development means building the smallest version of your product that lets real users get value and teaches you what to build next. The process is: define the one workflow that matters, scope what is in and out, build in short sprints with demos, launch to a small group and learn. Cost depends on scope, so cutting scope is the best way to control it.
 
-## The process
+## The MVP development process
 
 1. **Define the problem and the user.** Who is it for and what do they struggle with today?
 2. **Pick the one workflow.** The single path that creates value.

@@ -1,8 +1,8 @@
 ---
 slug: claude-for-coding-real-projects
 title: Claude for Coding: How We Use It on Real Projects
-description: How a software studio uses Claude for coding: where it helps, where we do not trust it, our review habits and the products we built on Claude.
-keyword: claude coding ai
+description: Claude for coding on real projects: where it helps, where we don't trust it, our review habits and the products we built on Claude.
+keyword: claude for coding
 tags: AI coding, Claude, Software
 cluster: AI coding
 service: ai-intelligent-automation
@@ -30,7 +30,7 @@ This is a description of our own practice, not a ranking of tools.
 - **Anything involving secrets.** Keys and customer data are kept out of prompts. See [never paste secrets into an AI assistant](/blog/never-paste-secrets-into-ai-assistant).
 - **Unreviewable big-bang changes.** We prefer small, steady steps.
 
-## How we work with it
+## How we work with Claude for coding
 
 1. **Give it context,** such as the relevant files, conventions and the rules in plain language.
 2. **Ask for small changes,** one at a time.

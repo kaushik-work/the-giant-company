@@ -1,8 +1,8 @@
 ---
 slug: nextjs-vs-wordpress-business-websites
-title: Next.js vs WordPress for Business Websites: An Honest Comparison
-description: How Next.js and WordPress compare for business websites on speed, flexibility, editing, cost, security and SEO, and which to choose for your situation.
-keyword: nextjs vs wordpress
+title: Next.js vs WordPress for Business Websites Compared
+description: Next.js vs WordPress for business websites: speed, flexibility, editing, cost, security and SEO compared, and which to choose for your situation.
+keyword: next.js vs wordpress
 tags: Website, Comparison, Next.js
 cluster: Website development
 service: web-development
@@ -18,7 +18,7 @@ Choose WordPress when your site is mostly pages and posts that non-technical sta
 
 **Next.js** is a framework for building websites and web apps with React. You write code, which gives you control but means a developer is involved in changes unless you build an admin panel.
 
-## Comparison
+## Next.js vs WordPress: comparison
 
 | | WordPress | Next.js |
 |---|---|---|

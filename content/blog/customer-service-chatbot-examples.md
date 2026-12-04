@@ -10,7 +10,11 @@ related: customer-support-chatbot-ai-vs-human, chatbot-guardrails-what-ai-should
 date: 2026-10-26
 updated: 2026-10-26
 ---
-The customer service chatbot flows that work are narrow and honest: order or booking status, appointment changes, answers to frequent questions, return requests and a triage for complaints that hands off to a person. Each has one goal, asks few questions and always offers a human.
+The customer service chatbot examples that work are narrow and honest: order or booking status, appointment changes, answers to frequent questions, return requests and a triage for complaints that hands off to a person. Each has one goal, asks few questions and always offers a human.
+
+## Customer service chatbot examples worth building first
+
+These are the flows we would build first, each with one goal.
 
 ## 1. Order or booking status
 

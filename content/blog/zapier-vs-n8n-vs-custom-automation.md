@@ -1,8 +1,8 @@
 ---
 slug: zapier-vs-n8n-vs-custom-automation
 title: Zapier vs n8n vs Custom Automation: How to Choose
-description: Compare Zapier, n8n and custom-coded automation on cost, flexibility, ownership and reliability, with guidance on which suits your workflows.
-keyword: zapier workflow automation
+description: Zapier vs n8n vs custom-coded automation compared on cost, flexibility, ownership and reliability, with guidance on which suits your workflows.
+keyword: zapier vs n8n
 tags: No-code, Workflow automation, Comparison
 cluster: No-code
 service: workflow-automation
@@ -20,7 +20,7 @@ Zapier is the easiest way to connect common apps without code. n8n is a flexible
 
 **Custom automation** is code written for your workflow, such as scheduled jobs, webhooks and integrations running on your own infrastructure.
 
-## Comparison
+## Zapier vs n8n: comparison
 
 | | Zapier | n8n | Custom code |
 |---|---|---|---|
@@ -56,6 +56,13 @@ Pricing for these products changes, so check current plans before deciding.
 ## What we built
 
 In our Trripah CRM, quote-request emails, AI parsing of supplier quotes and payment tracking are custom-coded because they are central to how the business operates. For smaller connections around the edge, a tool like Zapier or n8n can be the right call. See [workflow automation tools: how to choose](/blog/workflow-automation-tools-how-to-choose) and our [workflow automation service](/services/workflow-automation).
+
+## Related reading
+
+- [Workflow Automation](/services/workflow-automation)
+- [Workflow Automation Tools: How to Choose](/blog/workflow-automation-tools-how-to-choose)
+- [No-Code Limitations: 7 Signs It Stops Working](/blog/when-no-code-stops-working)
+- [What Is Workflow Automation? Examples for Indian SMEs](/blog/what-is-workflow-automation-examples-indian-sme)
 
 ## FAQ
 

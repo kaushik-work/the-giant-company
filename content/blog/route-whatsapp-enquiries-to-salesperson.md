@@ -1,7 +1,7 @@
 ---
 slug: route-whatsapp-enquiries-to-salesperson
-title: How to Route WhatsApp Enquiries to the Right Salesperson
-description: Stop WhatsApp leads from getting lost. Set up capture, simple assignment rules, alerts and follow-up reminders so every enquiry has an owner.
+title: WhatsApp Lead Routing: Send Enquiries to the Right Person
+description: WhatsApp lead routing stops enquiries getting lost. Set up capture, simple assignment rules, alerts and follow-up reminders so every lead has an owner.
 keyword: whatsapp lead routing
 tags: WhatsApp, CRM, Lead capture
 cluster: WhatsApp
@@ -10,13 +10,13 @@ related: whatsapp-chatbot-for-business-guide, chatbot-leads-to-crm-handoff, how-
 date: 2026-10-26
 updated: 2026-10-26
 ---
-To route WhatsApp enquiries well, capture each one as a record, assign it by a simple rule (round-robin, product or region), alert the owner immediately, and set a follow-up reminder. The goal is that no enquiry sits in one person's phone with no owner and no deadline.
+Good WhatsApp lead routing means you capture each enquiry as a record, assign it by a simple rule (round-robin, product or region), alert the owner immediately, and set a follow-up reminder. The goal is that no enquiry sits in one person's phone with no owner and no deadline.
 
 ## The problem
 
 WhatsApp is where many Indian customers want to talk, so enquiries arrive there. But they land in whoever's phone received them, with no assignment, status or reminder. Leads get missed when someone is busy, on leave or leaves the company, and nobody can tell which channel brings real customers.
 
-## Step by step
+## WhatsApp lead routing, step by step
 
 1. **Capture every enquiry as a record.** Use a chatbot or an inbox connected to your CRM so each chat creates a lead with name, number and a short summary.
 2. **Tag the source.** Which page, ad or QR code did the customer come from? A pre-filled message in the [chat link](/blog/whatsapp-click-to-chat-link) can carry this.

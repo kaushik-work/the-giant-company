@@ -1,7 +1,7 @@
 ---
 slug: ai-coding-dos-and-donts
-title: AI Coding Do's and Don'ts
-description: The practical rules for using AI to write code safely: review everything, keep secrets out, test, write small changes, own the result, and what to never do.
+title: AI Coding Best Practices: The Do's and Don'ts
+description: AI coding best practices for writing code safely: review everything, keep secrets out, test, make small changes, own the result and what never to do.
 keyword: ai coding best practices
 tags: AI coding, Best practices, Security
 cluster: AI coding
@@ -11,9 +11,9 @@ pillar: true
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Use AI for drafts, explanations and routine code, but review every line, run tests, keep secrets and customer data out of prompts, and stay the owner of what ships. Do not merge code you do not understand, and do not give AI tools access to production systems. These rules keep the speed and remove most of the risk.
+AI coding best practices are simple: use AI for drafts, explanations and routine code, but review every line, run tests, keep secrets and customer data out of prompts, and stay the owner of what ships. Do not merge code you do not understand, and do not give AI tools access to production systems. These rules keep the speed and remove most of the risk.
 
-## Do
+## AI coding best practices: what to do
 
 1. **Review everything it writes.** Read the diff as you would a colleague's pull request.
 2. **Ask for small changes.** One task at a time is easier to check than one huge rewrite.

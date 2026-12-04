@@ -1,7 +1,7 @@
 ---
 slug: how-fast-reply-to-a-lead
-title: How Fast Should You Reply to a Lead?
-description: Speed matters in lead follow-up. Set a response-time target, automate the first reply, assign owners and stop leads going cold, with a simple plan for small teams.
+title: Lead Response Time: How Fast Should You Reply?
+description: Lead response time matters. Set a target, automate the first reply, assign owners and stop leads going cold, with a simple plan for small teams.
 keyword: lead response time
 tags: Lead generation, Sales, CRM
 cluster: Lead generation
@@ -10,7 +10,7 @@ related: route-whatsapp-enquiries-to-salesperson, lead-qualification-without-com
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Reply to a new lead as fast as you can, ideally within minutes during working hours and with an automatic acknowledgement outside them. People who enquire are usually comparing several options at the same moment, and the first business to respond properly often gets the conversation.
+Keep your lead response time to minutes: reply to a new lead as fast as you can, ideally within minutes during working hours and with an automatic acknowledgement outside them. People who enquire are usually comparing several options at the same moment, and the first business to respond properly often gets the conversation.
 
 ## Why speed matters
 
@@ -18,7 +18,7 @@ A new enquiry is at its warmest right after it is sent. The visitor still has yo
 
 We will not quote a precise statistic here, since figures vary by industry and study. The principle is easy to test in your own numbers: compare conversion for leads answered quickly with those answered late.
 
-## Set a target
+## Set a lead response time target
 
 1. **During working hours:** a human reply within a few minutes to an hour, depending on your team.
 2. **Outside hours:** an automatic acknowledgement immediately, and a human reply first thing next day.

@@ -1,7 +1,7 @@
 ---
 slug: lead-capture-form-fields
-title: Lead Capture Forms: Which Fields to Ask For (and Which to Drop)
-description: Which fields a lead capture form needs, which cost you conversions, how to handle phone and email, and examples for different business types.
+title: Lead Capture Form Fields: What to Ask and What to Drop
+description: Lead capture form fields that convert: which to ask, which cost you conversions, how to handle phone and email, with examples by business type.
 keyword: lead capture form
 tags: Lead generation, Forms, Website
 cluster: Lead generation
@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 A lead capture form should ask only for what your team needs to make the first call: usually name, phone and a short description of what the person wants. Every extra required field gives some visitors a reason to leave, so add a field only when you can name how it changes your first conversation.
 
-## The core fields
+## The core lead capture form fields
 
 | Field | Keep? | Notes |
 |---|---|---|
@@ -49,6 +49,13 @@ Make a field required only if you cannot proceed without it. Mark the rest optio
 - Test on a phone first, since most visitors use one.
 
 If a longer form is necessary, consider a [multi-step form](/blog/multi-step-forms-vs-single-page-forms). For B2B, read [whether to block Gmail on lead forms](/blog/should-you-block-gmail-on-lead-forms).
+
+## Related reading
+
+- [Web Development](/services/web-development)
+- [Multi-Step Forms vs Single-Page Forms: What We Learned](/blog/multi-step-forms-vs-single-page-forms)
+- [Block Gmail on Lead Forms? Work Email vs Any Email](/blog/should-you-block-gmail-on-lead-forms)
+- [What Is Lead Generation? A Plain-English Guide](/blog/what-is-lead-generation)
 
 ## FAQ
 

@@ -13,7 +13,7 @@ updated: 2026-10-26
 ---
 Choose workflow automation tools by first mapping the process you want to automate, then matching it to the simplest option that handles it reliably: a no-code platform for simple connections, a low-code or self-hosted tool for complex logic, or custom code for core, high-volume or sensitive workflows. Do not buy a tool before you know the steps.
 
-## Step 1: Map the process
+## Step 1: Map the process before choosing workflow automation tools
 
 Write the steps from trigger to result:
 

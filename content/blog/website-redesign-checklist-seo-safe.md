@@ -1,8 +1,8 @@
 ---
 slug: website-redesign-checklist-seo-safe
-title: Website Redesign Checklist: How to Redesign Without Losing Your Google Rankings
-description: A step-by-step website redesign checklist covering audit, URL mapping, redirects, content, speed, launch QA and monitoring so you protect your search visibility.
-keyword: website redesign services
+title: Website Redesign Checklist: Keep Your Google Rankings
+description: Website redesign checklist covering audit, URL mapping, redirects, content, speed, launch QA and monitoring so you protect your search visibility.
+keyword: website redesign checklist
 tags: Website, SEO, Checklist
 cluster: Website development
 service: website-redesign
@@ -10,9 +10,9 @@ related: website-migration-without-losing-rankings, technical-seo-checklist-new-
 date: 2026-10-26
 updated: 2026-10-26
 ---
-To redesign a website without losing Google rankings, audit what you have, keep URLs and content that perform, map every old URL to its new one with permanent redirects, test speed and technical SEO before launch and monitor Search Console afterwards. Some movement is normal after a change, and no process can guarantee identical rankings.
+A website redesign checklist starts with one rule: don't lose what already ranks. To redesign a website without losing Google rankings, audit what you have, keep URLs and content that perform, map every old URL to its new one with permanent redirects, test speed and technical SEO before launch and monitor Search Console afterwards. Some movement is normal after a change, and no process can guarantee identical rankings.
 
-## Before you design
+## Website redesign checklist: before you design
 
 - [ ] Export all current URLs and the traffic and links each has.
 - [ ] Save a Search Console baseline: clicks, impressions, top pages and queries.

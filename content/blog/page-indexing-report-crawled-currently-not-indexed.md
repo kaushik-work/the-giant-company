@@ -1,7 +1,7 @@
 ---
 slug: page-indexing-report-crawled-currently-not-indexed
-title: Page Indexing Report: What "Crawled, Currently Not Indexed" Means and What to Do
-description: How to read Search Console's Page Indexing report, including Crawled/Discovered currently not indexed, duplicates, soft 404s and noindex, and which issues need action.
+title: Crawled, Currently Not Indexed: What It Means and Fixes
+description: Crawled, currently not indexed in Search Console's Page Indexing report: what it means, plus duplicates, soft 404s and noindex, and which need action.
 keyword: crawled currently not indexed
 tags: SEO, Google Search Console, Indexing
 cluster: Search Console
@@ -16,7 +16,7 @@ updated: 2026-10-26
 
 The report lists URLs Google knows about and whether each is indexed, with reasons for pages that are not. "Not indexed" is not always a problem. Each reason has a **source**, and generally only issues with the source "Website" are yours to fix. Google notes that sites under about 500 pages often do not need the report, and a `site:` search may be enough.
 
-## Common reasons and what to do
+## Crawled, currently not indexed: common reasons and what to do
 
 | Status | Meaning | Action |
 |---|---|---|

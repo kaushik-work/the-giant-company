@@ -1,7 +1,7 @@
 ---
 slug: whatsapp-business-api-pricing-india
-title: WhatsApp Business API Pricing in India: What You Actually Pay For
-description: How WhatsApp Business API costs work in India: message charges, provider fees, setup and what to ask before you sign, without outdated price tables.
+title: WhatsApp Business API Pricing in India: What You Pay
+description: WhatsApp Business API pricing in India: message charges, provider fees, setup and what to ask before you sign, without outdated price tables.
 keyword: whatsapp business api pricing
 tags: WhatsApp, Pricing
 cluster: WhatsApp
@@ -14,7 +14,7 @@ WhatsApp Business API pricing has three parts: the per-message charges set by Wh
 
 We deliberately do not print a price table here. Rates are revised and an outdated table is worse than none.
 
-## The three cost layers
+## WhatsApp Business API pricing: the three cost layers
 
 | Layer | What it is | Who sets it |
 |---|---|---|

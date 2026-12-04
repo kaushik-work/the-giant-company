@@ -1,7 +1,7 @@
 ---
 slug: google-search-console-setup-guide
-title: Google Search Console Setup Guide: Add and Verify Your Website
-description: How to set up Google Search Console: Domain vs URL-prefix property, DNS verification, submitting your sitemap and the first reports to check.
+title: Google Search Console Setup: Add and Verify Your Site
+description: Google Search Console setup guide: Domain vs URL-prefix property, DNS verification, submitting your sitemap and the first reports to check.
 keyword: google search console setup
 tags: SEO, Google Search Console
 cluster: Search Console
@@ -11,7 +11,7 @@ pillar: true
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Google Search Console is a free Google service that shows how your site appears in Google Search and helps you find and fix problems. To set it up you sign in with a Google account, add your site as a property, verify that you own it, and submit your sitemap. You do not need Search Console to appear in Google, but it shows how Google sees your site.
+Google Search Console setup is simple, and the tool is free. It is a Google service that shows how your site appears in Google Search and helps you find and fix problems. To set it up you sign in with a Google account, add your site as a property, verify that you own it, and submit your sitemap. You do not need Search Console to appear in Google, but it shows how Google sees your site.
 
 ## What Search Console does
 

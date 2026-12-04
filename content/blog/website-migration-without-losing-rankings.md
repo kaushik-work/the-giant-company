@@ -1,7 +1,7 @@
 ---
 slug: website-migration-without-losing-rankings
-title: Website Migration Without Losing Rankings
-description: How to move to a new website or domain while keeping search visibility: URL mapping, 301 redirects, sitemaps, Change of Address and monitoring in Search Console.
+title: Website Migration SEO: Move Without Losing Rankings
+description: Website migration SEO guide: URL mapping, 301 redirects, sitemaps, Change of Address and Search Console monitoring so you keep your search visibility.
 keyword: website migration seo
 tags: SEO, Website, Technical SEO
 cluster: Website development
@@ -10,7 +10,7 @@ related: technical-seo-checklist-new-website, google-search-console-setup-guide,
 date: 2026-10-26
 updated: 2026-10-26
 ---
-To migrate a website without losing search visibility, map every old URL to its new equivalent, redirect them with 301 redirects, keep content and titles as similar as you can, submit a new sitemap and watch Search Console closely afterwards. If you change domains, also use Search Console's Change of Address tool. Some fluctuation is normal, and no process guarantees identical rankings.
+Website migration SEO comes down to one rule: keep what ranks. To migrate a website without losing search visibility, map every old URL to its new equivalent, redirect them with 301 redirects, keep content and titles as similar as you can, submit a new sitemap and watch Search Console closely afterwards. If you change domains, also use Search Console's Change of Address tool. Some fluctuation is normal, and no process guarantees identical rankings.
 
 ## Before you start
 
@@ -19,7 +19,7 @@ To migrate a website without losing search visibility, map every old URL to its 
 3. **Decide what stays.** Do not remove pages that bring traffic without a replacement.
 4. **Keep your URL structure** if you can. Fewer changes mean less risk.
 
-## URL mapping and redirects
+## Website migration SEO: URL mapping and redirects
 
 - Build a table: old URL to new URL, one to one where possible.
 - Use **301 redirects** for permanent moves.
@@ -48,6 +48,13 @@ To migrate a website without losing search visibility, map every old URL to its 
 - Fix new errors quickly.
 - Expect temporary movement while Google reprocesses the site. Google recrawls pages automatically based on how often they change, so you do not need to request a recrawl for everything.
 - Keep the old redirects in place for a long time.
+
+## Related reading
+
+- [Web Development](/services/web-development)
+- [Technical SEO Checklist for a New Website](/blog/technical-seo-checklist-new-website)
+- [Google Search Console Setup: Add and Verify Your Site](/blog/google-search-console-setup-guide)
+- [Crawled, Currently Not Indexed: What It Means and Fixes](/blog/page-indexing-report-crawled-currently-not-indexed)
 
 ## FAQ
 

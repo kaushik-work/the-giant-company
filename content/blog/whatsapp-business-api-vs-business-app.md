@@ -18,7 +18,7 @@ The **WhatsApp Business app** is a free app on your phone built for small busine
 
 The **WhatsApp Business Platform**, often just called the API, lets software send and receive WhatsApp messages. You use it through an official provider or Meta's own cloud service, with your own backend or a provider's inbox.
 
-## Comparison
+## WhatsApp Business API vs app: comparison
 
 | | Business app | Business Platform (API) |
 |---|---|---|
@@ -46,6 +46,13 @@ The **WhatsApp Business Platform**, often just called the API, lets software sen
 ## Our view
 
 Start with the Business app and a [chat link](/blog/whatsapp-click-to-chat-link). Move to the API when the pain is clear. Then design the flows around your leads, as covered in the [complete WhatsApp chatbot guide](/blog/whatsapp-chatbot-for-business-guide).
+
+## Related reading
+
+- [AI & Intelligent Automation](/services/ai-intelligent-automation)
+- [WhatsApp Chatbot for Business: The Complete Guide](/blog/whatsapp-chatbot-for-business-guide)
+- [WhatsApp Chat Link vs a Real Chatbot: Which Do You Need?](/blog/whatsapp-chat-link-vs-chatbot)
+- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/route-whatsapp-enquiries-to-salesperson)
 
 ## FAQ
 

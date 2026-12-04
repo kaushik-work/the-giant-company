@@ -1,7 +1,7 @@
 ---
 slug: custom-crm-vs-off-the-shelf-decision
 title: Custom CRM vs Off-the-Shelf: A Decision Framework
-description: When to buy a ready-made CRM and when to build a custom one, with a scoring framework covering process fit, automation, cost, ownership and risk.
+description: Custom CRM vs off-the-shelf: when to buy a ready-made CRM and when to build, with a scoring framework for process fit, automation, cost and risk.
 keyword: custom crm vs off the shelf
 tags: CRM, Comparison, Custom software
 cluster: CRM

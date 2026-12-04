@@ -1,7 +1,7 @@
 ---
 slug: do-you-need-an-seo-expert-how-to-hire
-title: Do You Need an SEO Expert? How to Hire One and Spot Red Flags
-description: Google's advice on whether you need an SEO professional, what questions to ask, red flags to avoid and how to check any promise about rankings or AI search.
+title: Hire an SEO Expert? When You Need One and Red Flags
+description: Hire an SEO expert only if it pays: Google's advice, questions to ask, red flags to avoid and how to check any promise about rankings or AI search.
 keyword: hire seo expert
 tags: SEO, Hiring
 cluster: Search Console
@@ -18,7 +18,7 @@ This post summarises Google's own guidance, which we agree with.
 
 Many basics need no specialist: a clear site, unique titles and descriptions, useful content, mobile-friendly pages, a sitemap and a [Search Console](/blog/google-search-console-setup-guide) property. Learning the basics also helps you spot bad advice. Ads, Google notes, have no effect on organic rankings.
 
-## When to hire
+## When to hire an SEO expert
 
 The best time is during a redesign or before launching a new site, because the earlier an SEO is involved, the better. A good SEO can also improve an existing site.
 

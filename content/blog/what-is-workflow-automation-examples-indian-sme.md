@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 Workflow automation means using software to perform the repetitive steps of a business process, such as sending an email, updating a record or reminding someone, so people spend their time on work that needs judgment. If your team copies data between emails, spreadsheets and chats, that is a workflow waiting to be automated.
 
-## What it looks like
+## What workflow automation looks like
 
 A workflow has a trigger (something happens), steps (what should follow) and an outcome. Automation connects them without someone remembering to do each one.
 

@@ -1,8 +1,8 @@
 ---
 slug: never-paste-secrets-into-ai-assistant
-title: Never Paste Secrets Into an AI Assistant: What to Do Instead
-description: Why API keys, passwords and customer data should stay out of AI prompts, how leaks happen, and safer habits for developers and business owners.
-keyword: ai coding secrets
+title: Never Paste Secrets Into an AI Assistant: Do This Instead
+description: Why API keys, passwords and customer data stay out of AI assistant prompts, how secrets leak, and safer habits for developers and business owners.
+keyword: ai assistant secrets
 tags: AI coding, Security, Best practices
 cluster: AI coding
 service: custom-software-development
@@ -10,9 +10,9 @@ related: ai-coding-dos-and-donts, security-risks-ai-generated-code, reviewing-ai
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Never paste API keys, passwords, access tokens, private keys or real customer data into an AI assistant. Once data leaves your systems you may not control how it is stored or used, and a leaked key can be abused within minutes. Use placeholders, test data and environment variables instead.
+Never paste secrets into an AI assistant: API keys, passwords, access tokens, private keys or real customer data. Once data leaves your systems you may not control how it is stored or used, and a leaked key can be abused within minutes. Use placeholders, test data and environment variables instead.
 
-## What counts as a secret
+## What counts as a secret in an AI assistant
 
 - API keys and tokens for payment, email, database and cloud services.
 - Passwords and private keys.
@@ -55,6 +55,13 @@ Before you adopt an AI tool, check what it does with your code and prompts, whet
 Assume it is compromised. Revoke and replace it, check usage logs for unusual activity and update your process.
 
 We follow these habits ourselves: secrets and customer data stay out of prompts, and AI tools never get production access. See [how we use Claude for coding](/blog/claude-for-coding-real-projects) and [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts).
+
+## Related reading
+
+- [Custom Software Development](/services/custom-software-development)
+- [AI Coding Best Practices: The Do's and Don'ts](/blog/ai-coding-dos-and-donts)
+- [AI-Generated Code Security: Risks and How to Review](/blog/security-risks-ai-generated-code)
+- [Review AI-Generated Code: A Practical Checklist](/blog/reviewing-ai-written-code-checklist)
 
 ## FAQ
 

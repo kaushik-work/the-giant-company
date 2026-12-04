@@ -1,7 +1,7 @@
 ---
 slug: how-to-outsource-software-development-to-india
-title: How to Outsource Software Development to India: A Buyer's Guide
-description: A practical guide to outsourcing software development to India: engagement models, how to choose a partner, contracts, communication and the mistakes that cost the most.
+title: Outsource Software Development to India: Buyer's Guide
+description: Outsource software development to India: engagement models, choosing a partner, contracts, communication and the mistakes that cost the most.
 keyword: outsource software development india
 tags: Outsourcing, Software development
 cluster: Software development
@@ -21,7 +21,7 @@ To outsource software development to India well, define the outcome first, choos
 | **Dedicated team** | Long-term, continuous work | You must direct the work well |
 | **Phased (MVP then growth)** | The idea is unproven | Needs discipline on what is in the first phase |
 
-## How to choose a partner
+## Outsource software development to India: choosing a partner
 
 1. **Look at similar work** you can try: live products and a client you can speak to.
 2. **Ask how they work**: discovery, sprints, demos, testing, hand-over.

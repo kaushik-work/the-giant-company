@@ -1,8 +1,8 @@
 ---
 slug: ai-chatbot-for-travel-agencies
 title: AI Chatbot for Travel Agencies: Lessons From Building One
-description: What an AI chatbot can and cannot do for a travel agency, drawn from building Moonlight for Trripah: itineraries, lead capture, partner quotes and pricing limits.
-keyword: ai chatbot for travel agency
+description: An AI chatbot for travel agencies: what it can and cannot do, from building Moonlight for Trripah. Itineraries, lead capture, quotes and pricing limits.
+keyword: ai chatbot for travel agencies
 tags: AI chatbot, Travel, Case study
 cluster: AI chatbots
 service: ai-intelligent-automation
@@ -10,7 +10,7 @@ related: how-we-built-moonlight-ai-trip-planner, automate-quote-emails-from-crm,
 date: 2026-10-26
 updated: 2026-10-26
 ---
-An AI chatbot suits a travel agency because travel enquiries are conversational and open-ended: dates, group, interests and budget change the whole answer. A good bot talks the visitor into a draft plan, captures their details, and gives your sales team a lead worth calling. It should not quote prices unless your system provides them.
+An AI chatbot for travel agencies works because travel enquiries are conversational and open-ended: dates, group, interests and budget change the whole answer. A good bot talks the visitor into a draft plan, captures their details, and gives your sales team a lead worth calling. It should not quote prices unless your system provides them.
 
 ## Where a chatbot helps a travel business
 

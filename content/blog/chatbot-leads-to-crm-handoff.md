@@ -1,7 +1,7 @@
 ---
 slug: chatbot-leads-to-crm-handoff
-title: How to Hand Chatbot Leads to Your CRM Properly
-description: How to move chatbot leads into your CRM with the context sales needs: fields to capture, source tracking, assignment, follow-up reminders and common mistakes.
+title: Chatbot Lead Capture to CRM: How to Hand Off Properly
+description: Chatbot lead capture to CRM done right: fields to capture, source tracking, assignment, follow-up reminders and the mistakes sales teams hit.
 keyword: chatbot lead capture to crm
 tags: AI chatbot, CRM, Lead capture
 cluster: AI chatbots
@@ -10,7 +10,7 @@ related: ai-chatbot-lead-capture-without-annoying-visitors, custom-crm-vs-off-th
 date: 2026-10-26
 updated: 2026-10-26
 ---
-A chatbot lead is only worth something if it reaches your CRM with the context a salesperson needs, is assigned to a named person, and triggers a follow-up. The hand-off, not the bot, is where most chatbot projects lose their value.
+Chatbot lead capture to CRM only pays off if the lead reaches your CRM with the context a salesperson needs, is assigned to a named person, and triggers a follow-up. The hand-off, not the bot, is where most chatbot projects lose their value.
 
 ## What a good hand-off includes
 
@@ -24,7 +24,7 @@ A chatbot lead is only worth something if it reaches your CRM with the context a
 
 In Moonlight, our trip planner, the finished itinerary is saved as structured data alongside the contact details, so the sales team sees the plan, not just a name.
 
-## Steps to set it up
+## Chatbot lead capture to CRM: steps to set it up
 
 1. **Define the lead record.** Decide the fields before you build, and keep them to what the first call needs.
 2. **Save as structured data**, not a pasted transcript. A short summary plus the key fields is far more usable.

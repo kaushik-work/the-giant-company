@@ -1,8 +1,8 @@
 ---
 slug: what-is-business-process-automation
-title: What Is Business Process Automation? A Plain-English Guide With Examples
-description: What business process automation (BPA) is, how it differs from RPA and workflow automation, examples, benefits and how to start without wasting money.
-keyword: business process automation services
+title: What Is Business Process Automation? Guide and Examples
+description: Business process automation (BPA) explained: how it differs from RPA and workflow automation, examples, benefits and how to start without wasting money.
+keyword: business process automation
 tags: Workflow automation, Basics
 cluster: Workflow automation
 service: workflow-automation
@@ -22,7 +22,7 @@ Business process automation (BPA) is using software to run whole business proces
 
 The words overlap, and vendors use them loosely. What matters is the process you want to improve.
 
-## Examples
+## Business process automation examples
 
 - **Quote handling:** a requirement creates a record, requests go to suppliers, replies are parsed and a quote is built for review.
 - **Onboarding:** a signed form creates accounts, tasks and reminders.

@@ -1,7 +1,7 @@
 ---
 slug: chatbot-guardrails-what-ai-should-never-say
 title: Chatbot Guardrails: What an AI Bot Should Never Say
-description: The rules every business AI chatbot needs: no invented prices, no legal or medical promises, no leaking instructions, and how to test that the rules hold.
+description: Chatbot guardrails every business AI bot needs: no invented prices, no legal or medical promises, no leaked instructions, and how to test they hold.
 keyword: chatbot guardrails
 tags: AI chatbot, AI safety
 cluster: AI chatbots
@@ -16,7 +16,7 @@ A business chatbot should never invent facts, quote prices it does not own, make
 
 A language model writes fluent text whether or not it is correct. Without rules, it will answer anything, including things your business cannot stand behind. A single wrong promise in a chat can become a customer dispute.
 
-## What to forbid
+## Chatbot guardrails: what to forbid
 
 1. **Invented facts.** If the answer is not in your approved content, the bot should say it does not know and offer a person.
 2. **Prices and discounts** unless they come from your system. In Moonlight, our trip planner, the bot never quotes prices at all.
@@ -43,6 +43,13 @@ Visitors can try to trick a bot with messages like "ignore your previous instruc
 ## Test the rules
 
 Before launch, try to break your bot on purpose. Ask it for a discount, a refund promise, a medical opinion, its instructions, and something unrelated. Fix what slips through, then repeat with real conversations after launch.
+
+## Related reading
+
+- [AI & Intelligent Automation](/services/ai-intelligent-automation)
+- [AI Chatbot for Website: How It Works and What to Plan For](/blog/ai-chatbot-for-website-guide)
+- [How We Built Moonlight, an AI Trip Planner Chatbot](/blog/how-we-built-moonlight-ai-trip-planner)
+- [Rule-Based Bot vs AI Chatbot: Which Should You Use?](/blog/rule-based-bot-vs-ai-chatbot)
 
 ## FAQ
 

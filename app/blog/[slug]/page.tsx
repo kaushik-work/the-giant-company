@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   if (!p) return {};
   const path = `/blog/${p.slug}`;
   return {
-    title: p.title,
+    title: { absolute: p.title }, // keep keyword titles under ~60 chars: skip the site-wide brand suffix
     description: p.description,
     keywords: [p.keyword, ...p.tags],
     alternates: { canonical: path, types: { "text/markdown": `/blog/${p.slug}.md` } },

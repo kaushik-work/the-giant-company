@@ -1,6 +1,6 @@
 ---
 slug: lead-qualification-without-complex-software
-title: Lead Qualification: How to Score Leads Without Complex Software
+title: Lead Qualification: Score Leads Without Complex Software
 description: A simple lead qualification method for small teams: a few questions, a points system and clear rules for who to call first, with no expensive tools.
 keyword: lead qualification
 tags: Lead generation, Sales
@@ -30,7 +30,7 @@ Get them from your form, chatbot or first call:
 - Rough budget range (optional)
 - How did you hear about us?
 
-## A simple scoring sheet
+## A simple lead qualification scoring sheet
 
 | Signal | Points |
 |---|---|

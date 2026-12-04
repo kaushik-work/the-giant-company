@@ -1,7 +1,7 @@
 ---
 slug: technical-debt-from-ai-code
-title: Technical Debt From AI Code: How It Builds Up and How to Avoid It
-description: How fast AI-generated code can pile up duplication, inconsistency and unclear structure, and how to keep a codebase healthy with review, standards and refactoring.
+title: AI Technical Debt: How It Builds Up and How to Avoid It
+description: AI technical debt builds fast: duplication, inconsistency and unclear structure. How to keep a codebase healthy with review, standards and refactoring.
 keyword: ai technical debt
 tags: AI coding, Software, Best practices
 cluster: AI coding

@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 Pick lead generation tools by the stage they serve: attract visitors, capture their details, qualify them, follow up and measure results. Most small businesses need very few tools, and a clean website, a good form or chat, a CRM and basic analytics cover most of it.
 
-## Stage 1: Attract
+## Stage 1: Attract (lead generation tools for traffic)
 
 | Need | Tool type |
 |---|---|

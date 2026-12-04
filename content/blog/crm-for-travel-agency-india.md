@@ -1,7 +1,7 @@
 ---
 slug: crm-for-travel-agency-india
-title: CRM for Travel Agencies: How a Quote-to-Payment Workflow Should Work
-description: How a CRM for a travel agency should handle the daily workflow: enquiry, requirement, supplier rates, quote, itinerary, payment and follow-up, and where automation saves the most time.
+title: CRM for Travel Agency: Quote-to-Payment Workflow
+description: CRM for travel agency workflows: enquiry, requirement, supplier rates, quote, itinerary, payment and follow-up, and where automation saves the most time.
 keyword: crm for travel agency
 tags: CRM, Travel
 cluster: CRM
@@ -14,7 +14,7 @@ A CRM for a travel agency should follow the real path of a booking: an enquiry a
 
 We run travel products ourselves, and the [Trripah CRM](/projects/trripah-crm) is built around this workflow. This post describes how the workflow should run, so you can check any CRM system for travel agency use against it.
 
-## The workflow, step by step
+## CRM for travel agency workflow, step by step
 
 1. **Enquiry.** From the website, WhatsApp, calls or a chatbot. Each one becomes a lead with its source.
 2. **Requirement.** Destination, dates, group size, budget and preferences, captured once in a structured form.

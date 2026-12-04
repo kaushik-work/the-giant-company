@@ -1,7 +1,7 @@
 ---
 slug: how-google-search-works-crawling-indexing-serving
-title: How Google Search Works: Crawling, Indexing and Serving Results
-description: A plain explanation of Google's three stages, crawling, indexing and serving, what Google does not guarantee and what site owners can do at each stage.
+title: How Google Search Works: Crawling, Indexing, Serving
+description: How Google Search works in plain English: crawling, indexing and serving, what Google doesn't guarantee and what site owners can do at each stage.
 keyword: how google search works
 tags: SEO, Google Search Console, Basics
 cluster: Search Console
@@ -30,7 +30,7 @@ When someone searches, Google returns pages it judges most relevant and of highe
 
 An indexed page may still not appear for a query if it is irrelevant, low quality or limited by robots rules.
 
-## What this means for site owners
+## How Google Search works: what it means for site owners
 
 | Stage | What you control |
 |---|---|

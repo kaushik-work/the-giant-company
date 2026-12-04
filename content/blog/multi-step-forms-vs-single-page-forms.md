@@ -49,6 +49,13 @@ We do not yet have enough data to claim it converts better than a single form, a
 
 See also [which fields to ask for](/blog/lead-capture-form-fields).
 
+## Related reading
+
+- [Web Development](/services/web-development)
+- [Lead Capture Form Fields: What to Ask and What to Drop](/blog/lead-capture-form-fields)
+- [Block Gmail on Lead Forms? Work Email vs Any Email](/blog/should-you-block-gmail-on-lead-forms)
+- [What Is Lead Generation? A Plain-English Guide](/blog/what-is-lead-generation)
+
 ## FAQ
 
 ### Do multi-step forms increase conversions?

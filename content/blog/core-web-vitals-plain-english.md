@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 Core Web Vitals are three measurements of how a page feels to a real visitor: how fast the main content appears (LCP), how quickly the page responds to taps and clicks (INP), and how stable the layout is while loading (CLS). Google's Search Console reports them as Good, Needs improvement or Poor using fixed thresholds.
 
-## The three metrics and thresholds
+## The three Core Web Vitals metrics and thresholds
 
 | Metric | What it measures | Good | Needs improvement | Poor |
 |---|---|---|---|---|

@@ -1,7 +1,7 @@
 ---
 slug: website-development-cost-india
 title: Website Development Cost in India: What Drives the Price
-description: What makes website prices vary in India: scope, features, design, content, SEO, integrations and maintenance, with a way to compare quotes fairly.
+description: Website development cost in India: what makes prices vary (scope, features, design, content, SEO, integrations) and how to compare quotes fairly.
 keyword: website development cost india
 tags: Website, Pricing
 cluster: Website development
@@ -14,7 +14,7 @@ Website development cost in India depends mainly on scope: the number of pages, 
 
 We are not publishing a single price here because any universal number would be misleading. Instead, here is what moves it and how to compare quotes.
 
-## The main cost drivers
+## Website development cost in India: the main cost drivers
 
 | Driver | Why it changes the price |
 |---|---|

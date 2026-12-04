@@ -1,7 +1,7 @@
 ---
 slug: seo-vs-geo-vs-aeo
 title: SEO vs GEO vs AEO: What They Mean and How to Do All Three
-description: Plain-English guide to SEO, GEO and AEO: how they differ, what overlaps, and a practical checklist to be found on Google and cited by ChatGPT, Perplexity and AI Overviews.
+description: SEO vs GEO vs AEO in plain English: how they differ, what overlaps and a checklist to be found on Google and cited by ChatGPT, Perplexity and AI Overviews.
 keyword: seo vs geo vs aeo
 tags: SEO, GEO
 cluster: Search Console
@@ -12,7 +12,7 @@ updated: 2026-10-30
 ---
 SEO gets your pages ranked in search results. AEO shapes content so it can be used as a direct answer, such as a featured snippet or voice answer. GEO makes your content clear and trustworthy enough that AI tools like ChatGPT, Perplexity and Google AI Overviews cite it. They share most of their foundations, so you do not need three separate strategies.
 
-## The three terms
+## SEO vs GEO vs AEO: the three terms
 
 | | SEO | AEO | GEO |
 |---|---|---|---|

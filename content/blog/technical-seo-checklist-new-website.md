@@ -1,7 +1,7 @@
 ---
 slug: technical-seo-checklist-new-website
 title: Technical SEO Checklist for a New Website
-description: A practical technical SEO checklist for new sites: indexing basics, URLs, titles, sitemaps, robots, structured data, speed and Search Console, based on Google's guidance.
+description: Technical SEO checklist for a new site: indexing basics, URLs, titles, sitemaps, robots, structured data, speed and Search Console, per Google's guidance.
 keyword: technical seo checklist
 tags: SEO, Website, Technical SEO
 cluster: Website development
@@ -13,6 +13,10 @@ updated: 2026-10-26
 Technical SEO means making sure Google can find, read and understand your pages. For a new website, that means a crawlable site, clean URLs, unique titles and descriptions, a sitemap, correct use of robots rules, structured data where relevant, fast pages and a Search Console property to watch it all.
 
 This checklist follows Google's own guidance. Google also notes that it cannot guarantee any page will be crawled, indexed or ranked, so treat this as removing obstacles, not buying results.
+
+## Technical SEO checklist, step by step
+
+Work through these in order, because later steps depend on the earlier ones.
 
 ## 1. Let Google in
 

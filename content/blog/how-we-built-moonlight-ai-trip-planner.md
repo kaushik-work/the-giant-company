@@ -1,7 +1,7 @@
 ---
 slug: how-we-built-moonlight-ai-trip-planner
-title: How We Built Moonlight, an AI Trip Planner on Claude
-description: A behind-the-scenes look at Moonlight, the AI trip-planning chatbot we built for Trripah: persona, destination knowledge, lead capture, guardrails and lessons.
+title: How We Built Moonlight, an AI Trip Planner Chatbot
+description: How we built Moonlight, an AI trip planner chatbot for Trripah: persona, destination knowledge, lead capture, guardrails and lessons learned.
 keyword: ai trip planner chatbot
 tags: AI chatbot, Case study, Travel
 cluster: AI chatbots
@@ -10,13 +10,13 @@ related: ai-chatbot-for-travel-agencies, chatbot-guardrails-what-ai-should-never
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Moonlight is the AI trip planner inside Trripah's website, CRM and mobile app. It chats like a well-travelled friend, plans an itinerary with the visitor, and hands a ready lead to the sales team. This is how we built it and what we learned.
+Moonlight is an AI trip planner chatbot inside Trripah's website, CRM and mobile app. It chats like a well-travelled friend, plans an itinerary with the visitor, and hands a ready lead to the sales team. This is how we built it and what we learned.
 
 ## The goal
 
 Trripah is a travel business. Visitors arrive with a vague idea ("7 days in Japan, we love food") and leave if nobody helps them turn it into a plan. The goal was a chatbot that helps with that, collects the traveller's details at the right moment, and gives the sales team a lead with a finished plan attached.
 
-## The persona
+## The persona of our AI trip planner chatbot
 
 Moonlight is written as a 28-year-old who has travelled the world. She adapts her tone to the person she is talking to: casual and punchy for younger travellers, more structured for millennials, and warm and clear for older travellers. A written persona is what makes a bot feel consistent instead of generic.
 

@@ -1,7 +1,7 @@
 ---
 slug: automate-quote-emails-from-crm
-title: Automating Quote Emails From Your CRM
-description: How to automate quote-request and quote-delivery emails from a CRM: templates, partner routing, reply logging, AI parsing of supplier quotes and what to keep human.
+title: How to Automate Quote Emails From Your CRM
+description: How to automate quote emails from a CRM: templates, partner routing, reply logging, AI parsing of supplier quotes and what to keep human.
 keyword: automate quote emails
 tags: CRM, Workflow automation, Email
 cluster: CRM
@@ -16,7 +16,7 @@ To automate quote emails, store your requests as structured records, send templa
 
 An enquiry arrives. Someone writes the same email to three suppliers, waits, chases, copies prices from emails and PDFs into a spreadsheet, builds a quote and sends it. Hours go on copy-paste, and quotes go out late when someone forgets to chase.
 
-## The automated version
+## How to automate quote emails
 
 1. **Capture the requirement** as a structured record: what, how many, where, when.
 2. **Choose partners** by rules, such as destination or product.

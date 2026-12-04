@@ -1,7 +1,7 @@
 ---
 slug: what-is-lead-generation
-title: What Is Lead Generation? A Plain-English Guide for Indian Businesses
-description: Lead generation means attracting people who may buy and capturing their details. This guide explains it, shows the main channels and the steps to start.
+title: What Is Lead Generation? A Plain-English Guide
+description: What is lead generation? Attracting people who may buy and capturing their details. The main channels and the steps to start, for Indian businesses.
 keyword: what is lead generation
 tags: Lead generation, Marketing basics
 cluster: Lead generation

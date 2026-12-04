@@ -1,7 +1,7 @@
 ---
 slug: whatsapp-chat-link-vs-chatbot
 title: WhatsApp Chat Link vs a Real Chatbot: Which Do You Need?
-description: A simple chat link is free and enough for many businesses. A chatbot adds automation, lead capture and routing. Here is how to decide.
+description: A WhatsApp chat link is free and enough for many businesses. A chatbot adds automation, lead capture and routing. Here is how to decide which you need.
 keyword: whatsapp chat link
 tags: WhatsApp, AI chatbot, Comparison
 cluster: WhatsApp
@@ -18,7 +18,7 @@ A **chat link** (a `wa.me` URL) opens a conversation with your number. That is a
 
 A **chatbot** answers automatically, asks questions, saves details and hands off. It runs through the WhatsApp Business Platform, usually via an official provider.
 
-## Side by side
+## WhatsApp chat link vs chatbot, side by side
 
 | | Chat link | Chatbot |
 |---|---|---|
@@ -49,6 +49,13 @@ A **chatbot** answers automatically, asks questions, saves details and hands off
 3. **Move to the API and a bot** when volume and complexity justify it.
 
 See [how to create a click-to-chat link](/blog/whatsapp-click-to-chat-link), then read the [complete WhatsApp chatbot guide](/blog/whatsapp-chatbot-for-business-guide).
+
+## Related reading
+
+- [AI & Intelligent Automation](/services/ai-intelligent-automation)
+- [WhatsApp Click-to-Chat Link With a Pre-Filled Message](/blog/whatsapp-click-to-chat-link)
+- [WhatsApp Chatbot for Business: The Complete Guide](/blog/whatsapp-chatbot-for-business-guide)
+- [WhatsApp Business API vs the WhatsApp Business App](/blog/whatsapp-business-api-vs-business-app)
 
 ## FAQ
 

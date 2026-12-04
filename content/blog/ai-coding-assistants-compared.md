@@ -1,7 +1,7 @@
 ---
 slug: ai-coding-assistants-compared
 title: AI Coding Assistants Compared: What Each Type Is Good At
-description: A practical comparison of AI coding tools by type (autocomplete, chat, agents, app generators), how to pick one and what to test before standardising.
+description: AI coding assistants compared by type (autocomplete, chat, agents, app generators), how to pick one and what to test before you standardise.
 keyword: ai coding assistants
 tags: AI coding, Tools, Comparison
 cluster: AI coding
@@ -14,7 +14,7 @@ AI coding assistants fall into four types: autocomplete tools that suggest the n
 
 Tools and features change quickly, so we compare types, not product versions. Always check current capabilities and terms.
 
-## The four types
+## The four types of AI coding assistants
 
 | Type | What it does | Best for | Watch out for |
 |---|---|---|---|

@@ -1,7 +1,7 @@
 ---
 slug: rescuing-an-ai-built-mvp
-title: Rescuing an AI-Built MVP: What to Check and How to Fix It
-description: How to assess and fix an app built mostly with AI: audit security, data, tests and structure, then decide to stabilise, refactor or rebuild.
+title: Fix an AI-Generated App: Rescuing an AI-Built MVP
+description: Fix an AI-generated app: audit security, data, tests and structure, then decide whether to stabilise, refactor or rebuild your AI-built MVP.
 keyword: fix ai generated app
 tags: AI coding, MVP, Software
 cluster: AI coding
@@ -10,13 +10,13 @@ related: can-ai-build-my-whole-app, technical-debt-from-ai-code, vibe-coding-wha
 date: 2026-10-26
 updated: 2026-10-26
 ---
-To rescue an AI-built MVP, audit it before you change anything: check security, data handling, tests and structure, then decide whether to stabilise it, refactor the worst parts or rebuild the core. Most can be saved if the idea is proven, but you should fix the risky parts first and keep what users already value.
+To fix an AI-generated app (an AI-built MVP), audit it before you change anything: check security, data handling, tests and structure, then decide whether to stabilise it, refactor the worst parts or rebuild the core. Most can be saved if the idea is proven, but you should fix the risky parts first and keep what users already value.
 
 ## Why these projects need rescue
 
 An app built quickly by prompting often works well for a demo and badly under real use: security gaps, fragile data handling, no tests, and code that nobody on the team understands. When something breaks, nobody knows where to look.
 
-## Step 1: Audit
+## Step 1: Audit the AI-generated app
 
 | Area | What to look for |
 |---|---|

@@ -1,8 +1,8 @@
 ---
 slug: whatsapp-click-to-chat-link
-title: WhatsApp Click-to-Chat Link: How to Create One With a Pre-Filled Message
-description: Create a WhatsApp click-to-chat link in seconds: the wa.me format, how to add a pre-filled message, how to put it on your website, and common mistakes.
-keyword: whatsapp click to chat url
+title: WhatsApp Click-to-Chat Link With a Pre-Filled Message
+description: WhatsApp click-to-chat link in seconds: the wa.me format, how to add a pre-filled message, put it on your website and avoid common mistakes.
+keyword: whatsapp click to chat link
 tags: WhatsApp, Lead capture, Website
 cluster: WhatsApp
 service: web-development
@@ -21,7 +21,7 @@ https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20want%20a%20quote
 
 Replace the digits with your full number: country code first (91 for India), then the number, with nothing else.
 
-## Step by step
+## How to create a WhatsApp click-to-chat link, step by step
 
 1. Write your number as digits only: country code plus number. For an Indian mobile, that is 91 followed by the ten digits.
 2. Put `https://wa.me/` in front of it.
@@ -57,6 +57,13 @@ On this site, our contact page and service pages use WhatsApp links, and the con
 ## When a link is not enough
 
 A link starts a chat, but it does not automate anything. If you need to qualify leads, answer at night or route enquiries, read [WhatsApp chat link vs a chatbot](/blog/whatsapp-chat-link-vs-chatbot).
+
+## Related reading
+
+- [Web Development](/services/web-development)
+- [WhatsApp Chat Link vs a Real Chatbot: Which Do You Need?](/blog/whatsapp-chat-link-vs-chatbot)
+- [WhatsApp Chatbot for Business: The Complete Guide](/blog/whatsapp-chatbot-for-business-guide)
+- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/route-whatsapp-enquiries-to-salesperson)
 
 ## FAQ
 

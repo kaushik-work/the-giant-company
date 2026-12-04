@@ -1,7 +1,7 @@
 ---
 slug: four-types-of-crm
-title: What Are the Four Types of CRM? Operational, Analytical, Collaborative and Strategic
-description: The four types of CRM explained simply: operational, analytical, collaborative and strategic, with examples and how to know which your business needs.
+title: What Are the Four Types of CRM?
+description: Types of CRM explained simply: operational, analytical, collaborative and strategic, with examples and how to know which your business needs.
 keyword: types of crm
 tags: CRM, Basics
 cluster: CRM
@@ -14,7 +14,7 @@ The four commonly described types of CRM are operational, analytical, collaborat
 
 Different authors group CRM slightly differently, but these labels are the most common.
 
-## The four types
+## The four types of CRM
 
 | Type | What it does | Example use |
 |---|---|---|
@@ -35,6 +35,13 @@ Most products blend these types. What matters is whether the tool fits your proc
 ## A practical starting point
 
 Map your process from enquiry to payment, decide the two or three things that waste the most time, and choose or build a CRM that fixes those first. See [CRM software for small business in India](/blog/crm-software-small-business-india) and our [CRM development](/services/crm-development) service.
+
+## Related reading
+
+- [CRM Development](/services/crm-development)
+- [CRM Software for Small Business in India: How to Choose](/blog/crm-software-small-business-india)
+- [Custom CRM vs Off-the-Shelf: A Decision Framework](/blog/custom-crm-vs-off-the-shelf-decision)
+- [How Much Does a CRM Cost in India? Buy vs Build](/blog/how-much-does-a-crm-cost-in-india)
 
 ## FAQ
 

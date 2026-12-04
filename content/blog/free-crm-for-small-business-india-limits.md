@@ -1,7 +1,7 @@
 ---
 slug: free-crm-for-small-business-india-limits
-title: Free CRM for Small Business in India: What You Get and Where the Limits Are
-description: What free CRM plans usually include, the limits that matter (users, automation, reports, storage), who they suit and when to move to a paid or custom CRM.
+title: Free CRM for Small Business in India: Real Limits
+description: Free CRM for small business: what free plans include, the limits that matter (users, automation, reports), and when to move to paid or custom.
 keyword: free crm for small business
 tags: CRM, Small business, Pricing
 cluster: CRM
@@ -10,7 +10,7 @@ related: how-much-does-a-crm-cost-in-india, crm-software-small-business-india, c
 date: 2026-10-26
 updated: 2026-10-26
 ---
-Free CRM plans are real and useful for very small teams: they usually give you contact management, a basic pipeline and some email logging. The limits show up as you grow: a cap on users, restricted automation and reports, limited storage or integrations, and branding. Use one to learn your process, and plan the move before the limits slow you down.
+A free CRM for small business is real and useful for very small teams: it usually gives you contact management, a basic pipeline and some email logging. The limits show up as you grow: a cap on users, restricted automation and reports, limited storage or integrations, and branding. Use one to learn your process, and plan the move before the limits slow you down.
 
 Free plans change often, so check each vendor's current terms.
 
@@ -20,7 +20,7 @@ Free plans change often, so check each vendor's current terms.
 - Notes, tasks and simple reminders.
 - Some email integration and a mobile app.
 
-## Limits to look for
+## Free CRM for small business: limits to look for
 
 | Limit | Why it matters |
 |---|---|

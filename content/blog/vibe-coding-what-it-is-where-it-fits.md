@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 Vibe coding is building software by describing what you want to an AI, running what it produces, and steering by results rather than by reading the code. It is great for prototypes, personal tools and learning. It is risky for anything handling customers, money or sensitive data, because nobody has verified how the code works.
 
-## What it is
+## What vibe coding is
 
 The term describes a style of working: you prompt, the AI writes, you try it, you ask for changes. You focus on the idea and the behaviour, not the implementation. It lowers the barrier so people who cannot code can make working things.
 

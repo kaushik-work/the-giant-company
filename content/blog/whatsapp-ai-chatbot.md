@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 A WhatsApp AI chatbot uses a language model to hold natural conversations inside WhatsApp: understanding free-form messages, answering from your content, asking follow-up questions and collecting leads. It can feel like a quick, helpful assistant, but it needs clear limits on what it may say and a smooth hand-off to a person.
 
-## What it can do well
+## What a WhatsApp AI chatbot can do well
 
 - **Answer varied questions** about your offer, using your own content.
 - **Qualify enquiries** by asking a few questions in a natural order.
