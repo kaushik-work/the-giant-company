@@ -6,7 +6,7 @@ import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
 import Icon from "@/components/Icon";
 import ProjectCard from "@/components/ProjectCard";
-import { PhoneStrip } from "@/components/AppShowcase";
+import { AppBanner, PhoneStrip } from "@/components/AppShowcase";
 import { getProject, projects } from "@/lib/projects";
 import { SITE_URL } from "@/lib/site";
 
@@ -70,9 +70,13 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
               {p.url && <a className="btn" href={p.url} target="_blank" rel="noopener">Visit {p.url.replace("https://", "")} ↗</a>}
               <Link className="btn btn-ghost" href="/contact">Build something similar</Link>
             </div>
-            <div className={`project-banner${!p.logo || p.logoDark ? " project-banner-dark" : ""}`}>
-              {p.logo ? <img src={p.logo} alt={`${p.name} logo`} /> : <div className="pcard-icon big"><Icon name={p.icon ?? "code"} size={56} /></div>}
-            </div>
+            {p.slug === "trripah-mobile-app" ? (
+              <AppBanner />
+            ) : (
+              <div className={`project-banner${!p.logo || p.logoDark ? " project-banner-dark" : ""}`}>
+                {p.logo ? <img src={p.logo} alt={`${p.name} logo`} /> : <div className="pcard-icon big"><Icon name={p.icon ?? "code"} size={56} /></div>}
+              </div>
+            )}
           </div>
         </section>
 

@@ -67,3 +67,18 @@ export default function AppShowcase() {
     </section>
   );
 }
+
+/** Wide project banner: five screens fanned out, cropped at the bottom edge. */
+export function AppBanner() {
+  const order = [5, 3, 4, 1, 6].map((i) => trripahScreens[i]);
+  return (
+    <div className="app-banner" role="img" aria-label="Screens from the Trripah travel app">
+      <span className="app-banner-glow" aria-hidden="true" />
+      {order.map((s, i) => (
+        <div key={s.src} className={`ab-phone ab${i}`} aria-hidden="true">
+          <Phone src={s.src} alt="" priority={i === 2} />
+        </div>
+      ))}
+    </div>
+  );
+}

@@ -1677,3 +1677,16 @@ html body .faq.faq.faq p { margin: 0; padding: 0 20px 22px 64px; color: #d4d4d8;
 @media (prefers-reduced-motion: reduce) { .app-blob { animation: none; } }
 .app-gallery-sec h2 { text-align: center; }
 .app-gallery-sec .lead-c { text-align: center; max-width: 620px; margin: 8px auto 0; color: #4a4c5a; }
+
+/* ---------- App project banner ---------- */
+.app-banner { position: relative; margin-top: 40px; height: 380px; border-radius: 28px; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; gap: 22px; padding-top: 44px; background: radial-gradient(circle at 15% 0%, var(--accent) 0, transparent 55%), radial-gradient(circle at 90% 100%, #3b6fe0 0, transparent 60%), var(--dark); }
+.app-banner-glow { position: absolute; inset: auto 0 -40% 0; height: 70%; background: radial-gradient(ellipse at center, rgba(214,255,63,.35), transparent 65%); }
+.ab-phone { position: relative; flex: 0 0 auto; }
+.ab-phone .phone { width: 200px; border-color: #fff; box-shadow: 0 20px 40px -10px rgba(0,0,0,.6); }
+.ab0, .ab4 { margin-top: 44px; }
+.ab1, .ab3 { margin-top: 18px; }
+.ab0 { transform: rotate(-6deg); } .ab4 { transform: rotate(6deg); }
+.ab1 { transform: rotate(-3deg); } .ab3 { transform: rotate(3deg); }
+.ab2 .phone { width: 220px; }
+@media (max-width: 900px) { .ab0, .ab4 { display: none; } .app-banner { height: 320px; } }
+@media (max-width: 560px) { .ab1, .ab3 { display: none; } .app-banner { height: 300px; padding-top: 32px; } .ab2 .phone { width: 190px; } }
