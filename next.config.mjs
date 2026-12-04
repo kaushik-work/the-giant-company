@@ -12,7 +12,11 @@ const nextConfig = {
       r.push({ source: `/blog/${from}.md`, destination: `/blog/${to}.md`, permanent: true });
       r.push({ source: `/blog/${from}`, destination: `/blog/${to}`, permanent: true });
       r.push({ source: `/blog-cover/${from}`, destination: `/blog-cover/${to}`, permanent: true });
+      // Sub-resources of the old URL (e.g. /opengraph-image) that Google still has in its index.
+      r.push({ source: `/blog/${from}/:path+`, destination: `/blog/${to}/:path+`, permanent: true });
     }
+    // Old favicon path that Google still requests; the file-based icon is served at /icon.png.
+    r.push({ source: "/icon", destination: "/icon.png", permanent: true });
     // Pages we no longer publish (no search demand) go to the closest strong page.
     for (const s of allow.allServices) {
       if (!allow.cityServices.includes(s)) r.push({ source: `/services/${s}/:city`, destination: `/services/${s}`, permanent: true });

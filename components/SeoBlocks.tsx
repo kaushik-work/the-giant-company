@@ -33,7 +33,7 @@ export function SeoHero({ crumbs, title, sub, cta, ctaLabel = "Discuss your proj
         <h1 className="page-title">{title}</h1>
         <p className="section-sub">{sub}</p>
         <div className="hero-cta center-cta">
-          <Link className="btn btn-red" href={cta}>{ctaLabel}</Link>
+          <Link className="btn btn-red" href={cta} rel="nofollow">{ctaLabel}</Link>
           <Link className="link-arrow" href="/projects">See our work</Link>
         </div>
       </div>
@@ -113,7 +113,7 @@ export function CtaBand({ href, title = "Tell us what you need", text = "A real 
             <h2>{title}</h2>
             <p>{text}</p>
           </div>
-          <Link className="btn btn-red" href={href}>Start a project</Link>
+          <Link className="btn btn-red" href={href} rel="nofollow">Start a project</Link>
         </div>
       </div>
     </section>
