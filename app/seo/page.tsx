@@ -80,7 +80,7 @@ export default function SeoProductPage() {
                     <h3>What is included</h3>
                     <ul className="checklist">{p.includes.map((x) => <li key={x}>{x}</li>)}</ul>
                     <p className="seo-package-outcome"><strong>You get:</strong> {p.outcome}</p>
-                    <Link className="btn btn-red" href={contactHref("seo-services", `${path}#${p.slug}`)}>Ask about {p.name}</Link>
+                    <Link className="btn btn-red" href={contactHref("seo-services", `${path}#${p.slug}`)} rel="nofollow">Ask about {p.name}</Link>
                   </div>
                 </article>
               ))}

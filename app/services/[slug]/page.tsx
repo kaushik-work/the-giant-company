@@ -96,7 +96,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <h1 className="page-title">{s.title}</h1>
             <p className="section-sub">{s.intro}</p>
             <div className="hero-cta center-cta">
-              <Link className="btn btn-red" href={cta}>Discuss your project</Link>
+              <Link className="btn btn-red" href={cta} rel="nofollow">Discuss your project</Link>
               {s.slug === "seo-services" ? <Link className="link-arrow" href="/seo">See SEO packages</Link> : <Link className="link-arrow" href="/projects">See our work</Link>}
             </div>
           </div>
@@ -180,7 +180,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <h2 className="head-center">What affects the cost</h2>
               <p className="section-sub head-center-sub">We do not publish a single price, because it would mislead. These are the things that move it. We agree scope and cost in writing before any build starts.</p>
               <ul className="svc-list">{s.costFactors.map((d) => <li key={d}>{d}</li>)}</ul>
-              <div className="hero-cta center-cta mt"><Link className="btn btn-red" href={cta}>Get a scoped estimate</Link></div>
+              <div className="hero-cta center-cta mt"><Link className="btn btn-red" href={cta} rel="nofollow">Get a scoped estimate</Link></div>
             </div>
           </section>
         )}
