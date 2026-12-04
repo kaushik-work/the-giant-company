@@ -6,7 +6,7 @@ keyword: crm for real estate
 tags: CRM, Real estate
 cluster: CRM
 service: crm-development
-related: what-is-a-crm-in-real-estate, route-whatsapp-enquiries-to-salesperson, how-fast-reply-to-a-lead
+related: what-is-a-crm-in-real-estate, whatsapp-lead-routing, lead-response-time
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -15,7 +15,7 @@ The best real estate CRM in India captures enquiries from every source, assigns 
 ## The jobs a real estate CRM must do
 
 1. **Capture leads from everywhere:** property portals, your website, ads, calls and WhatsApp, with the source on each lead.
-2. **Assign fast:** by project, location or round-robin, with an instant alert. See [how fast to reply to a lead](/blog/how-fast-reply-to-a-lead).
+2. **Assign fast:** by project, location or round-robin, with an instant alert. See [how fast to reply to a lead](/blog/lead-response-time).
 3. **Schedule site visits** and send reminders to buyers and staff.
 4. **Track every follow-up** with notes and next steps.
 5. **Show inventory** or link to it: plots, units, availability.

@@ -6,7 +6,7 @@ keyword: no code ai website builder
 tags: No-code, AI, Website
 cluster: No-code
 service: web-development
-related: no-code-website-builder-enough-for-business, when-no-code-stops-working, can-ai-build-my-whole-app
+related: no-code-website-builder-enough-for-business, no-code-limitations, build-app-with-ai
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -45,7 +45,7 @@ Google's guidance asks for helpful, original, people-first content and treats ma
 
 ## When to skip it
 
-If the site must handle quotes, accounts, payments or integrations, or you want tight control of speed and SEO, start with a developer. See [when no-code stops working](/blog/when-no-code-stops-working) and [can AI build my whole app?](/blog/can-ai-build-my-whole-app).
+If the site must handle quotes, accounts, payments or integrations, or you want tight control of speed and SEO, start with a developer. See [when no-code stops working](/blog/no-code-limitations) and [can AI build my whole app?](/blog/build-app-with-ai).
 
 For the broader picture, read [is a no-code website builder enough?](/blog/no-code-website-builder-enough-for-business) and our [web development service](/services/web-development).
 

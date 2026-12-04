@@ -6,6 +6,13 @@ const allow = JSON.parse(readFileSync(new URL("./lib/seo-allow.json", import.met
 const nextConfig = {
   async redirects() {
     const r = [{ source: "/projects/moonlight-ai", destination: "/moonlight", permanent: true }];
+    // Blog posts renamed so the URL carries the target keyword (keep old links and rankings alive).
+    const renamed = {"ai-chatbot-lead-capture-without-annoying-visitors": "ai-chatbot-for-lead-generation-without-annoying-visitors", "ai-coding-dos-and-donts": "ai-coding-best-practices", "can-ai-build-my-whole-app": "build-app-with-ai", "chatbot-leads-to-crm-handoff": "chatbot-lead-capture-to-crm", "how-fast-reply-to-a-lead": "lead-response-time", "how-we-built-moonlight-ai-trip-planner": "moonlight-ai-trip-planner-chatbot", "migrate-no-code-prototype-to-custom-code": "no-code-to-code-migration", "rescuing-an-ai-built-mvp": "fix-ai-generated-app", "reviewing-ai-written-code-checklist": "review-ai-generated-code", "route-whatsapp-enquiries-to-salesperson": "whatsapp-lead-routing", "website-migration-without-losing-rankings": "website-migration-seo", "when-no-code-stops-working": "no-code-limitations"};
+    for (const [from, to] of Object.entries(renamed)) {
+      r.push({ source: `/blog/${from}.md`, destination: `/blog/${to}.md`, permanent: true });
+      r.push({ source: `/blog/${from}`, destination: `/blog/${to}`, permanent: true });
+      r.push({ source: `/blog-cover/${from}`, destination: `/blog-cover/${to}`, permanent: true });
+    }
     // Pages we no longer publish (no search demand) go to the closest strong page.
     for (const s of allow.allServices) {
       if (!allow.cityServices.includes(s)) r.push({ source: `/services/${s}/:city`, destination: `/services/${s}`, permanent: true });

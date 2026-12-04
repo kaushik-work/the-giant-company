@@ -1,5 +1,5 @@
 ---
-slug: website-migration-without-losing-rankings
+slug: website-migration-seo
 title: Website Migration SEO: Move Without Losing Rankings
 description: Website migration SEO guide: URL mapping, 301 redirects, sitemaps, Change of Address and Search Console monitoring so you keep your search visibility.
 keyword: website migration seo

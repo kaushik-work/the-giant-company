@@ -6,7 +6,7 @@ keyword: crm for hospitals
 tags: CRM, Healthcare
 cluster: CRM
 service: crm-development
-related: crm-software-small-business-india, route-whatsapp-enquiries-to-salesperson, how-much-does-a-crm-cost-in-india
+related: crm-software-small-business-india, whatsapp-lead-routing, how-much-does-a-crm-cost-in-india
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -50,7 +50,7 @@ Many clinics are well served by a ready-made healthcare CRM. Hospitals with seve
 
 - [CRM Development](/services/crm-development)
 - [CRM Software for Small Business in India: How to Choose](/blog/crm-software-small-business-india)
-- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/route-whatsapp-enquiries-to-salesperson)
+- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/whatsapp-lead-routing)
 - [How Much Does a CRM Cost in India? Buy vs Build](/blog/how-much-does-a-crm-cost-in-india)
 
 ## FAQ

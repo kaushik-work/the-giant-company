@@ -6,7 +6,7 @@ keyword: ai assistant secrets
 tags: AI coding, Security, Best practices
 cluster: AI coding
 service: custom-software-development
-related: ai-coding-dos-and-donts, security-risks-ai-generated-code, reviewing-ai-written-code-checklist
+related: ai-coding-best-practices, security-risks-ai-generated-code, review-ai-generated-code
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -54,14 +54,14 @@ Before you adopt an AI tool, check what it does with your code and prompts, whet
 
 Assume it is compromised. Revoke and replace it, check usage logs for unusual activity and update your process.
 
-We follow these habits ourselves: secrets and customer data stay out of prompts, and AI tools never get production access. See [how we use Claude for coding](/blog/claude-for-coding-real-projects) and [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts).
+We follow these habits ourselves: secrets and customer data stay out of prompts, and AI tools never get production access. See [how we use Claude for coding](/blog/claude-for-coding-real-projects) and [AI coding do's and don'ts](/blog/ai-coding-best-practices).
 
 ## Related reading
 
 - [Custom Software Development](/services/custom-software-development)
-- [AI Coding Best Practices: The Do's and Don'ts](/blog/ai-coding-dos-and-donts)
+- [AI Coding Best Practices: The Do's and Don'ts](/blog/ai-coding-best-practices)
 - [AI-Generated Code Security: Risks and How to Review](/blog/security-risks-ai-generated-code)
-- [Review AI-Generated Code: A Practical Checklist](/blog/reviewing-ai-written-code-checklist)
+- [Review AI-Generated Code: A Practical Checklist](/blog/review-ai-generated-code)
 
 ## FAQ
 

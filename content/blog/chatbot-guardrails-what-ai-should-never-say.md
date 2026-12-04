@@ -6,7 +6,7 @@ keyword: chatbot guardrails
 tags: AI chatbot, AI safety
 cluster: AI chatbots
 service: ai-intelligent-automation
-related: ai-chatbot-for-website-guide, how-we-built-moonlight-ai-trip-planner, rule-based-bot-vs-ai-chatbot
+related: ai-chatbot-for-website-guide, moonlight-ai-trip-planner-chatbot, rule-based-bot-vs-ai-chatbot
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -48,7 +48,7 @@ Before launch, try to break your bot on purpose. Ask it for a discount, a refund
 
 - [AI & Intelligent Automation](/services/ai-intelligent-automation)
 - [AI Chatbot for Website: How It Works and What to Plan For](/blog/ai-chatbot-for-website-guide)
-- [How We Built Moonlight, an AI Trip Planner Chatbot](/blog/how-we-built-moonlight-ai-trip-planner)
+- [How We Built Moonlight, an AI Trip Planner Chatbot](/blog/moonlight-ai-trip-planner-chatbot)
 - [Rule-Based Bot vs AI Chatbot: Which Should You Use?](/blog/rule-based-bot-vs-ai-chatbot)
 
 ## FAQ

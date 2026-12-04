@@ -6,7 +6,7 @@ keyword: whatsapp business api vs app
 tags: WhatsApp, Comparison
 cluster: WhatsApp
 service: ai-intelligent-automation
-related: whatsapp-chatbot-for-business-guide, whatsapp-chat-link-vs-chatbot, route-whatsapp-enquiries-to-salesperson
+related: whatsapp-chatbot-for-business-guide, whatsapp-chat-link-vs-chatbot, whatsapp-lead-routing
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -52,7 +52,7 @@ Start with the Business app and a [chat link](/blog/whatsapp-click-to-chat-link)
 - [AI & Intelligent Automation](/services/ai-intelligent-automation)
 - [WhatsApp Chatbot for Business: The Complete Guide](/blog/whatsapp-chatbot-for-business-guide)
 - [WhatsApp Chat Link vs a Real Chatbot: Which Do You Need?](/blog/whatsapp-chat-link-vs-chatbot)
-- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/route-whatsapp-enquiries-to-salesperson)
+- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/whatsapp-lead-routing)
 
 ## FAQ
 

@@ -43,7 +43,7 @@ An **AI chatbot** uses a language model to understand free-form text and write a
 
 ## The combination that usually works
 
-Put rules around the parts that must not vary, such as price, policy and legal wording, and let AI handle the open conversation. In Moonlight, our trip planner, the AI plans and chats freely, but a rule says it never quotes prices, because pricing stays with people. See [how we built Moonlight](/blog/how-we-built-moonlight-ai-trip-planner).
+Put rules around the parts that must not vary, such as price, policy and legal wording, and let AI handle the open conversation. In Moonlight, our trip planner, the AI plans and chats freely, but a rule says it never quotes prices, because pricing stays with people. See [how we built Moonlight](/blog/moonlight-ai-trip-planner-chatbot).
 
 For a deeper look at limits, read [what an AI chatbot should never say](/blog/chatbot-guardrails-what-ai-should-never-say), and see our [comparison page](/compare/ai-chatbot-vs-rule-based-bot).
 

@@ -6,7 +6,7 @@ keyword: ai technical debt
 tags: AI coding, Software, Best practices
 cluster: AI coding
 service: custom-software-development
-related: reviewing-ai-written-code-checklist, rescuing-an-ai-built-mvp, ai-coding-dos-and-donts
+related: review-ai-generated-code, fix-ai-generated-app, ai-coding-best-practices
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -45,11 +45,11 @@ Technical debt is the future cost of shortcuts taken in code today. AI makes it 
 
 ## When it is already bad
 
-You can recover. Stabilise first with tests around the behaviour that matters, then refactor in small steps, or rebuild the worst parts. See [rescuing an AI-built MVP](/blog/rescuing-an-ai-built-mvp).
+You can recover. Stabilise first with tests around the behaviour that matters, then refactor in small steps, or rebuild the worst parts. See [rescuing an AI-built MVP](/blog/fix-ai-generated-app).
 
 ## Why it matters for the business
 
-Debt shows up as slower features, more bugs and higher cost to change. A system you cannot change is a risk to the business, not just to developers. See our [custom software development service](/services/custom-software-development), and use [this review checklist](/blog/reviewing-ai-written-code-checklist) to keep quality up.
+Debt shows up as slower features, more bugs and higher cost to change. A system you cannot change is a risk to the business, not just to developers. See our [custom software development service](/services/custom-software-development), and use [this review checklist](/blog/review-ai-generated-code) to keep quality up.
 
 ## FAQ
 

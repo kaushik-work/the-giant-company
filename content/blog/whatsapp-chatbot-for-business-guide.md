@@ -50,7 +50,7 @@ Pricing and policy details change, so check the current rules from Meta or your 
 
 ## Getting leads into your CRM
 
-A WhatsApp bot without a hand-off is a toy. Connect it so every enquiry creates a record, is assigned and has a follow-up. See [how to route WhatsApp enquiries to the right salesperson](/blog/route-whatsapp-enquiries-to-salesperson).
+A WhatsApp bot without a hand-off is a toy. Connect it so every enquiry creates a record, is assigned and has a follow-up. See [how to route WhatsApp enquiries to the right salesperson](/blog/whatsapp-lead-routing).
 
 ## Start simple
 

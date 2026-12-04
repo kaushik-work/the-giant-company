@@ -6,7 +6,7 @@ keyword: website redesign checklist
 tags: Website, SEO, Checklist
 cluster: Website development
 service: website-redesign
-related: website-migration-without-losing-rankings, technical-seo-checklist-new-website, google-search-console-setup-guide
+related: website-migration-seo, technical-seo-checklist-new-website, google-search-console-setup-guide
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -52,7 +52,7 @@ A website redesign checklist starts with one rule: don't lose what already ranks
 - Leaving noindex on from staging.
 - Launching without testing forms.
 
-For the full migration process, read [website migration without losing rankings](/blog/website-migration-without-losing-rankings), and see our [website redesign service](/services/website-redesign).
+For the full migration process, read [website migration without losing rankings](/blog/website-migration-seo), and see our [website redesign service](/services/website-redesign).
 
 ## FAQ
 

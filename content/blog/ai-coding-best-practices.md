@@ -1,12 +1,12 @@
 ---
-slug: ai-coding-dos-and-donts
+slug: ai-coding-best-practices
 title: AI Coding Best Practices: The Do's and Don'ts
 description: AI coding best practices for writing code safely: review everything, keep secrets out, test, make small changes, own the result and what never to do.
 keyword: ai coding best practices
 tags: AI coding, Best practices, Security
 cluster: AI coding
 service: custom-software-development
-related: security-risks-ai-generated-code, never-paste-secrets-into-ai-assistant, reviewing-ai-written-code-checklist
+related: security-risks-ai-generated-code, never-paste-secrets-into-ai-assistant, review-ai-generated-code
 pillar: true
 date: 2026-10-26
 updated: 2026-10-26
@@ -65,4 +65,4 @@ Yes, with review, tests and human ownership. Do not ship what you have not verif
 No. Use test data and keep AI tools away from live systems.
 
 ### How do I check AI-written code?
-Use a review checklist, run tests and the type checker, and try the feature yourself. See [reviewing AI-written code](/blog/reviewing-ai-written-code-checklist).
+Use a review checklist, run tests and the type checker, and try the feature yourself. See [reviewing AI-written code](/blog/review-ai-generated-code).

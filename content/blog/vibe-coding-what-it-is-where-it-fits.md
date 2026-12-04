@@ -6,7 +6,7 @@ keyword: vibe coding
 tags: AI coding, Prototyping
 cluster: AI coding
 service: custom-software-development
-related: can-ai-build-my-whole-app, ai-coding-dos-and-donts, rescuing-an-ai-built-mvp
+related: build-app-with-ai, ai-coding-best-practices, fix-ai-generated-app
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -44,7 +44,7 @@ The term describes a style of working: you prompt, the AI writes, you try it, yo
 
 ## From vibe to product
 
-When a prototype shows promise, bring in someone to review security, data handling and structure, and to decide what to keep. See [can AI build my whole app?](/blog/can-ai-build-my-whole-app) and [rescuing an AI-built MVP](/blog/rescuing-an-ai-built-mvp). Our [custom software development service](/services/custom-software-development) takes prototypes to production.
+When a prototype shows promise, bring in someone to review security, data handling and structure, and to decide what to keep. See [can AI build my whole app?](/blog/build-app-with-ai) and [rescuing an AI-built MVP](/blog/fix-ai-generated-app). Our [custom software development service](/services/custom-software-development) takes prototypes to production.
 
 ## FAQ
 

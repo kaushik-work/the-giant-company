@@ -6,7 +6,7 @@ keyword: crm software for small business
 tags: CRM, Small business, Sales
 cluster: CRM
 service: crm-development
-related: custom-crm-vs-off-the-shelf-decision, chatbot-leads-to-crm-handoff, automate-quote-emails-from-crm
+related: custom-crm-vs-off-the-shelf-decision, chatbot-lead-capture-to-crm, automate-quote-emails-from-crm
 pillar: true
 date: 2026-10-26
 updated: 2026-10-26
@@ -68,4 +68,4 @@ Once more than one person handles leads, yes. A CRM stops enquiries being lost a
 It costs more upfront than a subscription, but it can pay off when per-user fees grow or your process needs custom steps.
 
 ### Can I connect WhatsApp to a CRM?
-Yes, through the WhatsApp Business Platform and an integration. See [routing WhatsApp enquiries](/blog/route-whatsapp-enquiries-to-salesperson).
+Yes, through the WhatsApp Business Platform and an integration. See [routing WhatsApp enquiries](/blog/whatsapp-lead-routing).

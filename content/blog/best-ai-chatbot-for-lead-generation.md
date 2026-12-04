@@ -6,7 +6,7 @@ keyword: best ai chatbot for lead generation
 tags: AI chatbot, Lead generation, Comparison
 cluster: AI chatbots
 service: ai-intelligent-automation
-related: ai-chatbot-lead-capture-without-annoying-visitors, chatbot-leads-to-crm-handoff, ai-chatbot-for-website-guide
+related: ai-chatbot-for-lead-generation-without-annoying-visitors, chatbot-lead-capture-to-crm, ai-chatbot-for-website-guide
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -35,9 +35,9 @@ The best AI chatbot for lead generation is the one that qualifies visitors in a 
 
 ## No-code tools or a custom build
 
-A no-code chatbot builder is quick for a simple site. A custom build suits you when the conversation is central to selling, the data must connect to your CRM, you need strict guardrails or the cost at volume matters. Moonlight, our AI trip planner, is a custom build on Claude with a persona, destination knowledge loaded on demand and lead capture when the itinerary is final. See [how we built it](/blog/how-we-built-moonlight-ai-trip-planner).
+A no-code chatbot builder is quick for a simple site. A custom build suits you when the conversation is central to selling, the data must connect to your CRM, you need strict guardrails or the cost at volume matters. Moonlight, our AI trip planner, is a custom build on Claude with a persona, destination knowledge loaded on demand and lead capture when the itinerary is final. See [how we built it](/blog/moonlight-ai-trip-planner-chatbot).
 
-Read [how a chatbot captures leads without annoying visitors](/blog/ai-chatbot-lead-capture-without-annoying-visitors), and see our [AI chatbot development](/services/ai-intelligent-automation) service.
+Read [how a chatbot captures leads without annoying visitors](/blog/ai-chatbot-for-lead-generation-without-annoying-visitors), and see our [AI chatbot development](/services/ai-intelligent-automation) service.
 
 ## FAQ
 

@@ -6,7 +6,7 @@ keyword: claude for coding
 tags: AI coding, Claude, Software
 cluster: AI coding
 service: ai-intelligent-automation
-related: ai-coding-dos-and-donts, ai-coding-assistants-compared, how-we-built-moonlight-ai-trip-planner
+related: ai-coding-best-practices, ai-coding-assistants-compared, moonlight-ai-trip-planner-chatbot
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -39,11 +39,11 @@ This is a description of our own practice, not a ranking of tools.
 5. **Verify claims.** If it says something works, we confirm it ran.
 6. **Keep a human owner** for every change.
 
-See the full checklist in [reviewing AI-written code](/blog/reviewing-ai-written-code-checklist).
+See the full checklist in [reviewing AI-written code](/blog/review-ai-generated-code).
 
 ## What we have built on Claude
 
-Moonlight, Trripah's AI trip planner, runs on Claude Haiku 4.5 with a custom persona, destination knowledge loaded on demand and lead capture. Read [how we built it](/blog/how-we-built-moonlight-ai-trip-planner). We also build document parsing and assistants for other workflows under our [AI and intelligent automation service](/services/ai-intelligent-automation).
+Moonlight, Trripah's AI trip planner, runs on Claude Haiku 4.5 with a custom persona, destination knowledge loaded on demand and lead capture. Read [how we built it](/blog/moonlight-ai-trip-planner-chatbot). We also build document parsing and assistants for other workflows under our [AI and intelligent automation service](/services/ai-intelligent-automation).
 
 ## FAQ
 

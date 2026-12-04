@@ -1,12 +1,12 @@
 ---
-slug: how-fast-reply-to-a-lead
+slug: lead-response-time
 title: Lead Response Time: How Fast Should You Reply?
 description: Lead response time matters. Set a target, automate the first reply, assign owners and stop leads going cold, with a simple plan for small teams.
 keyword: lead response time
 tags: Lead generation, Sales, CRM
 cluster: Lead generation
 service: crm-development
-related: route-whatsapp-enquiries-to-salesperson, lead-qualification-without-complex-software, chatbot-leads-to-crm-handoff
+related: whatsapp-lead-routing, lead-qualification-without-complex-software, chatbot-lead-capture-to-crm
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -34,7 +34,7 @@ We will not quote a precise statistic here, since figures vary by industry and s
 
 ## Quality counts too
 
-A fast, generic reply is better than silence, but a fast reply that uses what the lead told you is better still. That is why [saving the context](/blog/chatbot-leads-to-crm-handoff) matters, and why [qualification](/blog/lead-qualification-without-complex-software) helps your team choose who to call first.
+A fast, generic reply is better than silence, but a fast reply that uses what the lead told you is better still. That is why [saving the context](/blog/chatbot-lead-capture-to-crm) matters, and why [qualification](/blog/lead-qualification-without-complex-software) helps your team choose who to call first.
 
 ## Measure
 

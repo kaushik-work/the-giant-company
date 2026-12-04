@@ -6,7 +6,7 @@ keyword: ai chatbot for website
 tags: AI chatbot, Lead capture, Website
 cluster: AI chatbots
 service: ai-intelligent-automation
-related: ai-chatbot-lead-capture-without-annoying-visitors, chatbot-guardrails-what-ai-should-never-say, rule-based-bot-vs-ai-chatbot
+related: ai-chatbot-for-lead-generation-without-annoying-visitors, chatbot-guardrails-what-ai-should-never-say, rule-based-bot-vs-ai-chatbot
 pillar: true
 date: 2026-10-26
 updated: 2026-10-26
@@ -33,11 +33,11 @@ The part that decides quality is not the model. It is what surrounds it:
 - **The persona and rules**, written in plain language: tone, what to avoid, when to hand off.
 - **Your knowledge**, loaded on demand. Sending your whole business into every message makes answers vaguer and costs more. Loading only the relevant topic keeps answers accurate and prompts small.
 - **Guardrails** such as per-visitor rate limits, no price quotes unless you want them, and safe handling of off-topic requests. See [what an AI chatbot should never say](/blog/chatbot-guardrails-what-ai-should-never-say).
-- **The hand-off**, so the lead lands in your CRM or inbox in a usable form. See [how to hand chatbot leads to your CRM](/blog/chatbot-leads-to-crm-handoff).
+- **The hand-off**, so the lead lands in your CRM or inbox in a usable form. See [how to hand chatbot leads to your CRM](/blog/chatbot-lead-capture-to-crm).
 
 ## A real example: Moonlight
 
-We built Moonlight, the AI trip planner inside Trripah. It runs on Claude with a written persona, a knowledge base of 65 destinations loaded only when that destination comes up, and a lead-capture step that triggers once the itinerary is final. It deliberately never quotes prices, because pricing stays with people. You can read how we built it in [How we built Moonlight](/blog/how-we-built-moonlight-ai-trip-planner).
+We built Moonlight, the AI trip planner inside Trripah. It runs on Claude with a written persona, a knowledge base of 65 destinations loaded only when that destination comes up, and a lead-capture step that triggers once the itinerary is final. It deliberately never quotes prices, because pricing stays with people. You can read how we built it in [How we built Moonlight](/blog/moonlight-ai-trip-planner-chatbot).
 
 ## What to plan for before you build
 

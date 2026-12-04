@@ -6,7 +6,7 @@ keyword: whatsapp click to chat link
 tags: WhatsApp, Lead capture, Website
 cluster: WhatsApp
 service: web-development
-related: whatsapp-chat-link-vs-chatbot, whatsapp-chatbot-for-business-guide, route-whatsapp-enquiries-to-salesperson
+related: whatsapp-chat-link-vs-chatbot, whatsapp-chatbot-for-business-guide, whatsapp-lead-routing
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -63,7 +63,7 @@ A link starts a chat, but it does not automate anything. If you need to qualify 
 - [Web Development](/services/web-development)
 - [WhatsApp Chat Link vs a Real Chatbot: Which Do You Need?](/blog/whatsapp-chat-link-vs-chatbot)
 - [WhatsApp Chatbot for Business: The Complete Guide](/blog/whatsapp-chatbot-for-business-guide)
-- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/route-whatsapp-enquiries-to-salesperson)
+- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/whatsapp-lead-routing)
 
 ## FAQ
 

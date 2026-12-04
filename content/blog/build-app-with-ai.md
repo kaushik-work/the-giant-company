@@ -1,12 +1,12 @@
 ---
-slug: can-ai-build-my-whole-app
+slug: build-app-with-ai
 title: Build an App With AI? What It Can and Can't Do
 description: Can you build an app with AI? A prototype, yes. A production app also needs design, security, testing and upkeep. What AI does well and what needs people.
 keyword: build app with ai
 tags: AI coding, Software, Planning
 cluster: AI coding
 service: custom-software-development
-related: vibe-coding-what-it-is-where-it-fits, rescuing-an-ai-built-mvp, ai-coding-dos-and-donts
+related: vibe-coding-what-it-is-where-it-fits, fix-ai-generated-app, ai-coding-best-practices
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -52,7 +52,7 @@ You can build an app with AI as a working prototype, often in hours, from just a
 
 When the app handles customers, money or sensitive data, when it must integrate with other systems, or when it will be used by many people. Our [custom software development](/services/custom-software-development) and [SaaS product development](/services/saas-product-development) services turn prototypes into production systems.
 
-Also read [vibe coding](/blog/vibe-coding-what-it-is-where-it-fits) and [rescuing an AI-built MVP](/blog/rescuing-an-ai-built-mvp).
+Also read [vibe coding](/blog/vibe-coding-what-it-is-where-it-fits) and [rescuing an AI-built MVP](/blog/fix-ai-generated-app).
 
 ## FAQ
 

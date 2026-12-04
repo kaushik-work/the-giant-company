@@ -43,7 +43,7 @@ Give two or three tools the same real, small task from your codebase. Compare:
 
 ## Our practice
 
-We use more than one kind of tool, and we use agents only on tasks we can review. Whatever the tool, a developer reads the change, tests run, and nothing is merged on trust. See [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts), [reviewing AI-written code](/blog/reviewing-ai-written-code-checklist) and [how we use Claude](/blog/claude-for-coding-real-projects).
+We use more than one kind of tool, and we use agents only on tasks we can review. Whatever the tool, a developer reads the change, tests run, and nothing is merged on trust. See [AI coding do's and don'ts](/blog/ai-coding-best-practices), [reviewing AI-written code](/blog/review-ai-generated-code) and [how we use Claude](/blog/claude-for-coding-real-projects).
 
 ## FAQ
 

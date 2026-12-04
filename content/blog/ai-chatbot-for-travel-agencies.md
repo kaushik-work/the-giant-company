@@ -6,7 +6,7 @@ keyword: ai chatbot for travel agencies
 tags: AI chatbot, Travel, Case study
 cluster: AI chatbots
 service: ai-intelligent-automation
-related: how-we-built-moonlight-ai-trip-planner, automate-quote-emails-from-crm, ai-chatbot-lead-capture-without-annoying-visitors
+related: moonlight-ai-trip-planner-chatbot, automate-quote-emails-from-crm, ai-chatbot-for-lead-generation-without-annoying-visitors
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -29,7 +29,7 @@ An AI chatbot for travel agencies works because travel enquiries are conversatio
 
 For Trripah we built Moonlight, which plans trips by chat and hands a ready lead to the team, and we connected it to a CRM that automates the quote steps that follow. In that CRM, one click sends branded quote-request emails to the right destination partners, replies are logged against the trip, and an AI parser turns supplier quotes in email, PDF or DOCX into a structured itinerary that can be shared with the client.
 
-Read the full story in [how we built Moonlight](/blog/how-we-built-moonlight-ai-trip-planner) and see [how to automate quote emails](/blog/automate-quote-emails-from-crm).
+Read the full story in [how we built Moonlight](/blog/moonlight-ai-trip-planner-chatbot) and see [how to automate quote emails](/blog/automate-quote-emails-from-crm).
 
 ## A practical starting plan
 

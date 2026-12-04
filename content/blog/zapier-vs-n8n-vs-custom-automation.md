@@ -6,7 +6,7 @@ keyword: zapier vs n8n
 tags: No-code, Workflow automation, Comparison
 cluster: No-code
 service: workflow-automation
-related: workflow-automation-tools-how-to-choose, when-no-code-stops-working, what-is-workflow-automation-examples-indian-sme
+related: workflow-automation-tools-how-to-choose, no-code-limitations, what-is-workflow-automation-examples-indian-sme
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -61,7 +61,7 @@ In our Trripah CRM, quote-request emails, AI parsing of supplier quotes and paym
 
 - [Workflow Automation](/services/workflow-automation)
 - [Workflow Automation Tools: How to Choose](/blog/workflow-automation-tools-how-to-choose)
-- [No-Code Limitations: 7 Signs It Stops Working](/blog/when-no-code-stops-working)
+- [No-Code Limitations: 7 Signs It Stops Working](/blog/no-code-limitations)
 - [What Is Workflow Automation? Examples for Indian SMEs](/blog/what-is-workflow-automation-examples-indian-sme)
 
 ## FAQ

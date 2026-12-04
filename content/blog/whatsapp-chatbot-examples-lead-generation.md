@@ -6,7 +6,7 @@ keyword: whatsapp chatbot examples
 tags: WhatsApp, Lead generation, AI chatbot
 cluster: WhatsApp
 service: ai-intelligent-automation
-related: whatsapp-chatbot-for-business-guide, route-whatsapp-enquiries-to-salesperson, ai-chatbot-lead-capture-without-annoying-visitors
+related: whatsapp-chatbot-for-business-guide, whatsapp-lead-routing, ai-chatbot-for-lead-generation-without-annoying-visitors
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -56,14 +56,14 @@ Flow: a short, polite message to people who agreed to be contacted, referring to
 - **Save every answer as structured data.**
 - **Tag the source** so you know which flow produces the best leads.
 
-Next, make sure the leads reach the right person: [route WhatsApp enquiries to the right salesperson](/blog/route-whatsapp-enquiries-to-salesperson).
+Next, make sure the leads reach the right person: [route WhatsApp enquiries to the right salesperson](/blog/whatsapp-lead-routing).
 
 ## Related reading
 
 - [AI & Intelligent Automation](/services/ai-intelligent-automation)
 - [WhatsApp Chatbot for Business: The Complete Guide](/blog/whatsapp-chatbot-for-business-guide)
-- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/route-whatsapp-enquiries-to-salesperson)
-- [AI Chatbot for Lead Generation Without Annoying Visitors](/blog/ai-chatbot-lead-capture-without-annoying-visitors)
+- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/whatsapp-lead-routing)
+- [AI Chatbot for Lead Generation Without Annoying Visitors](/blog/ai-chatbot-for-lead-generation-without-annoying-visitors)
 
 ## FAQ
 

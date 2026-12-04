@@ -6,7 +6,7 @@ keyword: ai generated code security
 tags: AI coding, Security
 cluster: AI coding
 service: custom-software-development
-related: ai-coding-dos-and-donts, reviewing-ai-written-code-checklist, never-paste-secrets-into-ai-assistant
+related: ai-coding-best-practices, review-ai-generated-code, never-paste-secrets-into-ai-assistant
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -47,7 +47,7 @@ If your software serves many customers, such as a SaaS platform, data isolation 
 
 ## Process beats hope
 
-Keep a short security checklist in your review process. See [reviewing AI-written code](/blog/reviewing-ai-written-code-checklist) and [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts).
+Keep a short security checklist in your review process. See [reviewing AI-written code](/blog/review-ai-generated-code) and [AI coding do's and don'ts](/blog/ai-coding-best-practices).
 
 ## FAQ
 

@@ -6,7 +6,7 @@ keyword: workflow automation tools
 tags: Workflow automation, Tools, Comparison
 cluster: Workflow automation
 service: workflow-automation
-related: what-is-workflow-automation-examples-indian-sme, zapier-vs-n8n-vs-custom-automation, when-no-code-stops-working
+related: what-is-workflow-automation-examples-indian-sme, zapier-vs-n8n-vs-custom-automation, no-code-limitations
 pillar: true
 date: 2026-10-26
 updated: 2026-10-26
@@ -54,7 +54,7 @@ Automate one painful workflow first. Measure the time saved and errors avoided, 
 - The workflow is central to how you earn money.
 - You need audit trails and strict access control.
 - Volume makes per-task pricing expensive.
-- The logic keeps outgrowing the tool. See [when no-code stops working](/blog/when-no-code-stops-working).
+- The logic keeps outgrowing the tool. See [when no-code stops working](/blog/no-code-limitations).
 
 We build custom automation such as quote emails, document parsing, status tracking and scheduled reports. See our [workflow automation service](/services/workflow-automation) and [what workflow automation is](/blog/what-is-workflow-automation-examples-indian-sme).
 

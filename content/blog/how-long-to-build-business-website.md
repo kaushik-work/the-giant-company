@@ -6,7 +6,7 @@ keyword: how long to build a website
 tags: Website, Planning
 cluster: Website development
 service: web-development
-related: website-development-cost-india, how-to-choose-website-development-company-bangalore, website-migration-without-losing-rankings
+related: website-development-cost-india, how-to-choose-website-development-company-bangalore, website-migration-seo
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -32,7 +32,7 @@ We avoid quoting a single number because it would mislead. Here is what shapes t
 - **Many feedback rounds** or too many people approving.
 - **Custom features** such as quote builders, dashboards and payments.
 - **Integrations** with CRM, WhatsApp and third-party systems.
-- **Migrating an old site** and keeping its rankings. See [website migration without losing rankings](/blog/website-migration-without-losing-rankings).
+- **Migrating an old site** and keeping its rankings. See [website migration without losing rankings](/blog/website-migration-seo).
 
 ## How to launch sooner
 

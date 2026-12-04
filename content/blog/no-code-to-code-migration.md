@@ -1,12 +1,12 @@
 ---
-slug: migrate-no-code-prototype-to-custom-code
+slug: no-code-to-code-migration
 title: No-Code to Code Migration: How to Rebuild Safely
 description: No-code to code migration: rebuild a prototype as real software without losing what you learned. Audit, data export, rules, MVP scope and cutover.
 keyword: no code to code migration
 tags: No-code, Custom software, Planning
 cluster: No-code
 service: custom-software-development
-related: when-no-code-stops-working, can-ai-build-my-whole-app, rescuing-an-ai-built-mvp
+related: no-code-limitations, build-app-with-ai, fix-ai-generated-app
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -52,7 +52,7 @@ Choose a quiet time, move the latest data, switch users and keep the old system 
 
 ## Can AI do the migration?
 
-AI can speed up parts of the build, but the audit, rules and data decisions still need a person who understands the business. See [can AI build my whole app?](/blog/can-ai-build-my-whole-app) and [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts).
+AI can speed up parts of the build, but the audit, rules and data decisions still need a person who understands the business. See [can AI build my whole app?](/blog/build-app-with-ai) and [AI coding do's and don'ts](/blog/ai-coding-best-practices).
 
 We have rebuilt manual and spreadsheet-based processes into software before. See [replace Excel with software](/solutions/replace-excel-with-custom-software) and our [custom software development service](/services/custom-software-development).
 

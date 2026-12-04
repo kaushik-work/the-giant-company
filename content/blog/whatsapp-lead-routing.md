@@ -1,12 +1,12 @@
 ---
-slug: route-whatsapp-enquiries-to-salesperson
+slug: whatsapp-lead-routing
 title: WhatsApp Lead Routing: Send Enquiries to the Right Person
 description: WhatsApp lead routing stops enquiries getting lost. Set up capture, simple assignment rules, alerts and follow-up reminders so every lead has an owner.
 keyword: whatsapp lead routing
 tags: WhatsApp, CRM, Lead capture
 cluster: WhatsApp
 service: crm-development
-related: whatsapp-chatbot-for-business-guide, chatbot-leads-to-crm-handoff, how-fast-reply-to-a-lead
+related: whatsapp-chatbot-for-business-guide, chatbot-lead-capture-to-crm, lead-response-time
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -39,7 +39,7 @@ WhatsApp is where many Indian customers want to talk, so enquiries arrive there.
 
 A way to receive WhatsApp messages in software (the Business Platform through a provider), a place to store leads (a CRM), and a small amount of logic for assignment and reminders. A ready-made CRM can do this, and a custom one can add steps specific to your business. Read [custom CRM vs off-the-shelf](/blog/custom-crm-vs-off-the-shelf-decision) and see our [CRM development service](/services/crm-development).
 
-Speed also matters: see [how fast to reply to a lead](/blog/how-fast-reply-to-a-lead).
+Speed also matters: see [how fast to reply to a lead](/blog/lead-response-time).
 
 ## FAQ
 

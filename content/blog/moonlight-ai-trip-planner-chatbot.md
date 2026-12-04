@@ -1,12 +1,12 @@
 ---
-slug: how-we-built-moonlight-ai-trip-planner
+slug: moonlight-ai-trip-planner-chatbot
 title: How We Built Moonlight, an AI Trip Planner Chatbot
 description: How we built Moonlight, an AI trip planner chatbot for Trripah: persona, destination knowledge, lead capture, guardrails and lessons learned.
 keyword: ai trip planner chatbot
 tags: AI chatbot, Case study, Travel
 cluster: AI chatbots
 service: ai-intelligent-automation
-related: ai-chatbot-for-travel-agencies, chatbot-guardrails-what-ai-should-never-say, ai-chatbot-lead-capture-without-annoying-visitors
+related: ai-chatbot-for-travel-agencies, chatbot-guardrails-what-ai-should-never-say, ai-chatbot-for-lead-generation-without-annoying-visitors
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -28,7 +28,7 @@ This keeps prompts small, which keeps costs down and answers focused. Sending ev
 
 ## Lead capture at the right moment
 
-Moonlight talks through destination, dates, group and style until the itinerary is final. Then it asks for name, WhatsApp number and email so the ground team can send a quote. The itinerary is returned as structured JSON and saved to MongoDB as a lead. The ask works because the visitor has just built a plan they want to keep. More on this in [how an AI chatbot captures leads without annoying visitors](/blog/ai-chatbot-lead-capture-without-annoying-visitors).
+Moonlight talks through destination, dates, group and style until the itinerary is final. Then it asks for name, WhatsApp number and email so the ground team can send a quote. The itinerary is returned as structured JSON and saved to MongoDB as a lead. The ask works because the visitor has just built a plan they want to keep. More on this in [how an AI chatbot captures leads without annoying visitors](/blog/ai-chatbot-for-lead-generation-without-annoying-visitors).
 
 ## Guardrails
 

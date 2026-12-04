@@ -1,12 +1,12 @@
 ---
-slug: when-no-code-stops-working
+slug: no-code-limitations
 title: No-Code Limitations: 7 Signs It Stops Working
 description: No-code limitations show up as workarounds, rising costs, performance and data limits. Seven warning signs your setup is holding you back and what to do.
 keyword: no code limitations
 tags: No-code, Planning
 cluster: No-code
 service: custom-software-development
-related: no-code-website-builder-enough-for-business, migrate-no-code-prototype-to-custom-code, zapier-vs-n8n-vs-custom-automation
+related: no-code-website-builder-enough-for-business, no-code-to-code-migration, zapier-vs-n8n-vs-custom-automation
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -51,7 +51,7 @@ You cannot export your data cleanly or move your workflows, so every month you s
 4. **Export your data** regularly so you are never trapped.
 5. **Write down the rules** your process follows, because that is the specification for the custom build.
 
-Read [how to migrate a no-code prototype to custom code](/blog/migrate-no-code-prototype-to-custom-code) and [Zapier vs n8n vs custom automation](/blog/zapier-vs-n8n-vs-custom-automation). Our [custom software development](/services/custom-software-development) and [workflow automation](/services/workflow-automation) services cover the next step.
+Read [how to migrate a no-code prototype to custom code](/blog/no-code-to-code-migration) and [Zapier vs n8n vs custom automation](/blog/zapier-vs-n8n-vs-custom-automation). Our [custom software development](/services/custom-software-development) and [workflow automation](/services/workflow-automation) services cover the next step.
 
 ## FAQ
 

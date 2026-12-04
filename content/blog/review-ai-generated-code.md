@@ -1,12 +1,12 @@
 ---
-slug: reviewing-ai-written-code-checklist
+slug: review-ai-generated-code
 title: Review AI-Generated Code: A Practical Checklist
 description: Review AI-generated code with this checklist: correctness, security, tests, dependencies, performance and maintainability, plus questions to ask.
 keyword: review ai generated code
 tags: AI coding, Code review, Best practices
 cluster: AI coding
 service: custom-software-development
-related: ai-coding-dos-and-donts, security-risks-ai-generated-code, technical-debt-from-ai-code
+related: ai-coding-best-practices, security-risks-ai-generated-code, technical-debt-from-ai-code
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -64,7 +64,7 @@ Review AI-generated code as you would a new colleague's first pull request: assu
 
 ## Make it routine
 
-Add this checklist to your pull request template. Review quality is what separates fast and safe from fast and fragile. See [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts), [security risks of AI-generated code](/blog/security-risks-ai-generated-code) and [technical debt from AI code](/blog/technical-debt-from-ai-code).
+Add this checklist to your pull request template. Review quality is what separates fast and safe from fast and fragile. See [AI coding do's and don'ts](/blog/ai-coding-best-practices), [security risks of AI-generated code](/blog/security-risks-ai-generated-code) and [technical debt from AI code](/blog/technical-debt-from-ai-code).
 
 ## FAQ
 

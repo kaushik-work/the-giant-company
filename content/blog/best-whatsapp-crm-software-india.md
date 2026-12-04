@@ -6,7 +6,7 @@ keyword: whatsapp crm software
 tags: WhatsApp, CRM, Comparison
 cluster: WhatsApp
 service: whatsapp-chatbot-development
-related: route-whatsapp-enquiries-to-salesperson, whatsapp-business-api-vs-business-app, whatsapp-business-api-pricing-india
+related: whatsapp-lead-routing, whatsapp-business-api-vs-business-app, whatsapp-business-api-pricing-india
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -41,12 +41,12 @@ WhatsApp CRM software puts your WhatsApp conversations inside a lead pipeline, s
 
 ## Build or buy
 
-A ready-made tool is quick to start. If you need WhatsApp deeply tied to a custom pipeline, quotes or payments, a custom build on the official platform may fit better. See [WhatsApp chatbot development](/services/whatsapp-chatbot-development) and [routing WhatsApp enquiries](/blog/route-whatsapp-enquiries-to-salesperson).
+A ready-made tool is quick to start. If you need WhatsApp deeply tied to a custom pipeline, quotes or payments, a custom build on the official platform may fit better. See [WhatsApp chatbot development](/services/whatsapp-chatbot-development) and [routing WhatsApp enquiries](/blog/whatsapp-lead-routing).
 
 ## Related reading
 
 - [WhatsApp Chatbot Development](/services/whatsapp-chatbot-development)
-- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/route-whatsapp-enquiries-to-salesperson)
+- [WhatsApp Lead Routing: Send Enquiries to the Right Person](/blog/whatsapp-lead-routing)
 - [WhatsApp Business API vs the WhatsApp Business App](/blog/whatsapp-business-api-vs-business-app)
 - [WhatsApp Business API Pricing in India: What You Pay](/blog/whatsapp-business-api-pricing-india)
 

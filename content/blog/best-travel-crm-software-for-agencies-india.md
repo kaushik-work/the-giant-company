@@ -6,7 +6,7 @@ keyword: travel crm software india
 tags: CRM, Travel
 cluster: CRM
 service: travel-software-development
-related: automate-quote-emails-from-crm, ai-chatbot-for-travel-agencies, how-we-built-moonlight-ai-trip-planner
+related: automate-quote-emails-from-crm, ai-chatbot-for-travel-agencies, moonlight-ai-trip-planner-chatbot
 date: 2026-10-26
 updated: 2026-10-26
 ---

@@ -6,7 +6,7 @@ keyword: no code website builder
 tags: No-code, Website, Comparison
 cluster: No-code
 service: web-development
-related: when-no-code-stops-working, no-code-ai-website-builders, nextjs-vs-wordpress-business-websites
+related: no-code-limitations, no-code-ai-website-builders, nextjs-vs-wordpress-business-websites
 pillar: true
 date: 2026-10-26
 updated: 2026-10-26
@@ -56,7 +56,7 @@ We build custom websites, and we still say this plainly: if a builder does the j
 
 ## The middle path
 
-Many businesses start on a builder, validate the idea, and rebuild when the limits bite. See [when no-code stops working](/blog/when-no-code-stops-working) and [migrating from no-code to custom code](/blog/migrate-no-code-prototype-to-custom-code).
+Many businesses start on a builder, validate the idea, and rebuild when the limits bite. See [when no-code stops working](/blog/no-code-limitations) and [migrating from no-code to custom code](/blog/no-code-to-code-migration).
 
 If you are unsure, tell us what the site must do and we will say honestly whether you need custom work. See our [web development service](/services/web-development).
 

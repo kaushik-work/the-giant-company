@@ -6,7 +6,7 @@ keyword: ai coding
 tags: AI coding, Software, Planning
 cluster: AI coding
 service: custom-software-development
-related: ai-coding-dos-and-donts, can-ai-build-my-whole-app, ai-coding-assistants-compared
+related: ai-coding-best-practices, build-app-with-ai, ai-coding-assistants-compared
 pillar: true
 date: 2026-10-26
 updated: 2026-10-26
@@ -53,7 +53,7 @@ AI coding means using AI tools to help write, explain, test and fix software. Th
 5. **Who owns the code?**
 6. **Do you pass the savings on?**
 
-Good answers are specific. See [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts), [security risks of AI-generated code](/blog/security-risks-ai-generated-code) and [can AI build my whole app?](/blog/can-ai-build-my-whole-app).
+Good answers are specific. See [AI coding do's and don'ts](/blog/ai-coding-best-practices), [security risks of AI-generated code](/blog/security-risks-ai-generated-code) and [can AI build my whole app?](/blog/build-app-with-ai).
 
 ## How we use it
 

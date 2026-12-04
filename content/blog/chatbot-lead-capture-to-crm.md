@@ -1,12 +1,12 @@
 ---
-slug: chatbot-leads-to-crm-handoff
+slug: chatbot-lead-capture-to-crm
 title: Chatbot Lead Capture to CRM: How to Hand Off Properly
 description: Chatbot lead capture to CRM done right: fields to capture, source tracking, assignment, follow-up reminders and the mistakes sales teams hit.
 keyword: chatbot lead capture to crm
 tags: AI chatbot, CRM, Lead capture
 cluster: AI chatbots
 service: crm-development
-related: ai-chatbot-lead-capture-without-annoying-visitors, custom-crm-vs-off-the-shelf-decision, automate-quote-emails-from-crm
+related: ai-chatbot-for-lead-generation-without-annoying-visitors, custom-crm-vs-off-the-shelf-decision, automate-quote-emails-from-crm
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -56,4 +56,4 @@ Name, a way to contact them, a short summary of the conversation, what they aske
 For very low volume, yes. Once several people handle leads, a CRM with ownership, status and reminders prevents leads being missed.
 
 ### How fast should we follow up?
-As quickly as you can. See [how fast to reply to a lead](/blog/how-fast-reply-to-a-lead).
+As quickly as you can. See [how fast to reply to a lead](/blog/lead-response-time).

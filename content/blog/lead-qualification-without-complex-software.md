@@ -6,7 +6,7 @@ keyword: lead qualification
 tags: Lead generation, Sales
 cluster: Lead generation
 service: crm-development
-related: lead-capture-form-fields, how-fast-reply-to-a-lead, chatbot-leads-to-crm-handoff
+related: lead-capture-form-fields, lead-response-time, chatbot-lead-capture-to-crm
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -51,7 +51,7 @@ Add the points. Set rules, for example: 6 or more is called today, 3-5 is called
 
 ## Where it lives
 
-A spreadsheet works to start. A CRM lets you automate scoring, assignment and reminders. See [chatbot leads to your CRM](/blog/chatbot-leads-to-crm-handoff) and [how fast to reply](/blog/how-fast-reply-to-a-lead). If you want scoring built into your own system, see our [CRM development service](/services/crm-development).
+A spreadsheet works to start. A CRM lets you automate scoring, assignment and reminders. See [chatbot leads to your CRM](/blog/chatbot-lead-capture-to-crm) and [how fast to reply](/blog/lead-response-time). If you want scoring built into your own system, see our [CRM development service](/services/crm-development).
 
 ## FAQ
 

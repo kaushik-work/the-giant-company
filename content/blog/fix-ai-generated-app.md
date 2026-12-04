@@ -1,12 +1,12 @@
 ---
-slug: rescuing-an-ai-built-mvp
+slug: fix-ai-generated-app
 title: Fix an AI-Generated App: Rescuing an AI-Built MVP
 description: Fix an AI-generated app: audit security, data, tests and structure, then decide whether to stabilise, refactor or rebuild your AI-built MVP.
 keyword: fix ai generated app
 tags: AI coding, MVP, Software
 cluster: AI coding
 service: custom-software-development
-related: can-ai-build-my-whole-app, technical-debt-from-ai-code, vibe-coding-what-it-is-where-it-fits
+related: build-app-with-ai, technical-debt-from-ai-code, vibe-coding-what-it-is-where-it-fits
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -50,9 +50,9 @@ Keep what users liked. The screens, flows and feedback are valuable, even if the
 
 ## Step 5: Prevent a repeat
 
-Adopt review, testing and small changes from now on. See [AI coding do's and don'ts](/blog/ai-coding-dos-and-donts), [reviewing AI-written code](/blog/reviewing-ai-written-code-checklist) and [technical debt from AI code](/blog/technical-debt-from-ai-code).
+Adopt review, testing and small changes from now on. See [AI coding do's and don'ts](/blog/ai-coding-best-practices), [reviewing AI-written code](/blog/review-ai-generated-code) and [technical debt from AI code](/blog/technical-debt-from-ai-code).
 
-If you have an AI-built prototype that needs to become a real product, we can audit it and recommend a path. See our [custom software development service](/services/custom-software-development) and [contact us](/contact?need=Custom%20software&from=%2Fblog%2Frescuing-an-ai-built-mvp).
+If you have an AI-built prototype that needs to become a real product, we can audit it and recommend a path. See our [custom software development service](/services/custom-software-development) and [contact us](/contact?need=Custom%20software&from=%2Fblog%2Ffix-ai-generated-app).
 
 ## FAQ
 

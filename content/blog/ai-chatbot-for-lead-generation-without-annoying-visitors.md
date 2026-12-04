@@ -1,12 +1,12 @@
 ---
-slug: ai-chatbot-lead-capture-without-annoying-visitors
+slug: ai-chatbot-for-lead-generation-without-annoying-visitors
 title: AI Chatbot for Lead Generation Without Annoying Visitors
 description: AI chatbot for lead generation done right: when to ask for contact details, what to ask, how to stay helpful and avoid the pop-up that makes visitors leave.
 keyword: ai chatbot for lead generation
 tags: AI chatbot, Lead capture, Lead generation
 cluster: AI chatbots
 service: ai-intelligent-automation
-related: ai-chatbot-for-website-guide, chatbot-leads-to-crm-handoff, what-is-lead-generation
+related: ai-chatbot-for-website-guide, chatbot-lead-capture-to-crm, what-is-lead-generation
 date: 2026-10-26
 updated: 2026-10-26
 ---
@@ -36,7 +36,7 @@ The conversation itself is valuable data. Store a short summary of what the visi
 
 ## How Moonlight does it
 
-In Moonlight, our AI trip planner, the bot talks through destination, dates, group and style until the itinerary is final. Only then does it ask for name, WhatsApp number and email so the sales team can follow up with a quote. The ask feels natural because the visitor has just built something they want to keep. See [How we built Moonlight](/blog/how-we-built-moonlight-ai-trip-planner).
+In Moonlight, our AI trip planner, the bot talks through destination, dates, group and style until the itinerary is final. Only then does it ask for name, WhatsApp number and email so the sales team can follow up with a quote. The ask feels natural because the visitor has just built something they want to keep. See [How we built Moonlight](/blog/moonlight-ai-trip-planner-chatbot).
 
 ## Measure it
 
@@ -46,7 +46,7 @@ Track three numbers: conversations started, conversations that reached the ask, 
 
 - [AI & Intelligent Automation](/services/ai-intelligent-automation)
 - [AI Chatbot for Website: How It Works and What to Plan For](/blog/ai-chatbot-for-website-guide)
-- [Chatbot Lead Capture to CRM: How to Hand Off Properly](/blog/chatbot-leads-to-crm-handoff)
+- [Chatbot Lead Capture to CRM: How to Hand Off Properly](/blog/chatbot-lead-capture-to-crm)
 - [What Is Lead Generation? A Plain-English Guide](/blog/what-is-lead-generation)
 
 ## FAQ

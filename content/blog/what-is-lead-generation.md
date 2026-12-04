@@ -6,7 +6,7 @@ keyword: what is lead generation
 tags: Lead generation, Marketing basics
 cluster: Lead generation
 service: web-development
-related: lead-generation-tools-by-stage, lead-capture-form-fields, ai-chatbot-lead-capture-without-annoying-visitors
+related: lead-generation-tools-by-stage, lead-capture-form-fields, ai-chatbot-for-lead-generation-without-annoying-visitors
 pillar: true
 date: 2026-10-26
 updated: 2026-10-26
@@ -44,7 +44,7 @@ Lead generation is the process of attracting people who may want what you sell a
 - **A clear offer.** Visitors must know what you do and why to contact you.
 - **Easy ways to contact you.** Forms, [WhatsApp](/blog/whatsapp-click-to-chat-link), phone and chat.
 - **Short forms.** See [lead capture form fields](/blog/lead-capture-form-fields).
-- **Fast follow-up.** See [how fast to reply to a lead](/blog/how-fast-reply-to-a-lead).
+- **Fast follow-up.** See [how fast to reply to a lead](/blog/lead-response-time).
 - **Tracking.** Know where leads come from and which become customers.
 
 ## Where to begin
