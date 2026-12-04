@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import { Crumbs, CtaBand } from "@/components/SeoBlocks";
 import BlogCard from "@/components/BlogCard";
+import { brandTitle } from "@/lib/site";
 import { getAllPosts, getAllTags, tagSlug } from "@/lib/blog";
 import { accentFor } from "@/lib/blog-theme";
 
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const t = (await getAllTags()).find((x) => x.slug === tag);
   if (!t) return {};
   return {
-    title: `${t.label}: guides and articles`,
+    title: { absolute: brandTitle(`${t.label}: guides and articles`) },
     description: `${t.count} practical ${t.count === 1 ? "guide" : "guides"} on ${t.label.toLowerCase()} from The Gaint Company: plain-English advice for growing businesses in India, with real examples.`,
     alternates: { canonical: `/blog/tag/${tag}` },
     // Thin topic pages stay out of the index until they have enough posts to be useful.

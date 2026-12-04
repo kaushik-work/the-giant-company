@@ -6,16 +6,16 @@ import { CtaBand, FaqBlock, LinkChips, SeoHero, Tiles } from "@/components/SeoBl
 import { contactHref } from "@/lib/seo";
 import { disciplines } from "@/lib/seo-disciplines";
 import { matrix, measures, roadmap, seoPackages, seoProductFaqs } from "@/lib/seo-packages";
-import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc, brandTitle } from "@/lib/site";
 
 const path = "/seo";
-const title = "SEO and AI Search Packages | Audit, Technical SEO, Content and GEO";
+const title = "SEO and AI Search Packages: Audit, Technical, GEO";
 const description =
   "Four SEO packages from a Bangalore software studio: an SEO and AI-search audit, technical foundation, monthly growth retainer and AI search (GEO and AEO). Clear scope, monthly reporting, no ranking promises.";
 
 export const metadata: Metadata = {
-  title,
-  description,
+  title: { absolute: brandTitle(title) },
+  description: fitDesc(description),
   alternates: { canonical: path },
   openGraph: { images: OG_IMAGES, url: path, title: `${title} | The Gaint Company`, description },
 };

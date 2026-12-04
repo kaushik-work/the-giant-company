@@ -1,6 +1,6 @@
 ---
 slug: url-inspection-tool-request-indexing
-title: URL Inspection Tool: How to Check a Page and Request Indexing
+title: URL Inspection Tool: Check a Page and Request Indexing
 description: What Search Console's URL Inspection tool shows, how to test a live URL, when Request indexing works, and its limits.
 keyword: url inspection tool
 tags: SEO, Google Search Console, Indexing

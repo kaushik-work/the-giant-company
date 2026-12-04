@@ -6,7 +6,7 @@ import { cities, hasCityPage } from "@/lib/seo";
 import { allServices } from "@/lib/services";
 
 export const metadata: Metadata = {
-  title: "Where we work: software development across India",
+  title: "Software development across India",
   description: "A Bengaluru software studio working with businesses in Bengaluru, Mumbai, Delhi NCR, Hyderabad, Chennai, Pune and more, remotely and worldwide.",
   alternates: { canonical: "/locations" },
 };

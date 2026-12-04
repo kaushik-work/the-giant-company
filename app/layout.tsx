@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import { services } from "@/lib/services";
 import Spotlight from "@/components/Spotlight";
 import { contact } from "@/lib/data";
-import { site, SITE_URL } from "@/lib/site";
+import { site, SITE_URL, fitDesc } from "@/lib/site";
 import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
@@ -15,10 +15,10 @@ const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["nor
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Website & Software Development Company in Bangalore | The Gaint Company",
+    default: "Software & Website Company in Bangalore | The Gaint Company",
     template: "%s | The Gaint Company",
   },
-  description: site.description,
+  description: fitDesc(site.description),
   keywords: site.keywords,
   applicationName: site.name,
   authors: [{ name: site.name, url: SITE_URL }],

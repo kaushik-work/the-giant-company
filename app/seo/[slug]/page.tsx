@@ -7,7 +7,7 @@ import { CtaBand, FaqBlock, LinkChips, SeoHero, Tiles } from "@/components/SeoBl
 import { contactHref } from "@/lib/seo";
 import { disciplines, getDiscipline } from "@/lib/seo-disciplines";
 import { seoPackages } from "@/lib/seo-packages";
-import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc, brandTitle } from "@/lib/site";
 
 export function generateStaticParams() {
   return disciplines.map((d) => ({ slug: d.slug }));
@@ -17,7 +17,7 @@ type P = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const d = getDiscipline((await params).slug);
   if (!d) return {};
-  return { title: d.title, description: d.description, alternates: { canonical: `/seo/${d.slug}` }, openGraph: { images: OG_IMAGES, url: `/seo/${d.slug}`, title: `${d.title} | The Gaint Company`, description: d.description } };
+  return { title: { absolute: brandTitle(d.title) }, description: fitDesc(d.description), alternates: { canonical: `/seo/${d.slug}` }, openGraph: { images: OG_IMAGES, url: `/seo/${d.slug}`, title: `${d.title} | The Gaint Company`, description: d.description } };
 }
 
 export default async function DisciplinePage({ params }: P) {

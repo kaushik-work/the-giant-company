@@ -96,6 +96,15 @@ export const faqs = [
 /** Default social image for pages that override openGraph (Next drops the file-based image otherwise). */
 export const OG_IMAGES = [{ url: "/opengraph-image", width: 1200, height: 630, alt: "The Gaint Company — Software that automates your business" }];
 
+/** Page title with the brand suffix only when the whole thing stays within 60 characters. */
+export function brandTitle(t: string, max = 60) {
+  const full = `${t} | The Gaint Company`;
+  if (full.length <= max) return full;
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(" ")) + "…";
+}
+
 /** Trim a meta description to ~158 characters on a sentence or word boundary so Google doesn't cut it mid-thought. */
 export function fitDesc(text: string, max = 158) {
   const s = text.replace(/\s+/g, " ").trim();

@@ -10,7 +10,7 @@ import { allServices, services } from "@/lib/services";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services — Custom software, CRM, web, AI & automation",
+  title: "Services: Software, CRM, Web and AI",
   description: "Custom software, CRM development, web development, workflow automation, SaaS and AI chatbots from a Bengaluru software studio.",
   alternates: { canonical: "/services" },
 };

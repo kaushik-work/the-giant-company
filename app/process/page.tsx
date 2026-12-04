@@ -7,7 +7,7 @@ import Icon from "@/components/Icon";
 import { steps } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "How we work — our software development process",
+  title: "How we work: our development process",
   description: "Discover, design, build, launch and support: how The Gaint Company takes a software project from idea to production.",
   alternates: { canonical: "/process" },
 };

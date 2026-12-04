@@ -10,9 +10,9 @@ import { caseStudyFor } from "@/lib/case-studies";
 import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Moonlight — AI trip planner chatbot built on Claude",
+  title: "Moonlight: AI trip planner chatbot",
   description:
-    "Moonlight is a Claude-powered AI travel planner with a personality. It plans itineraries in conversation, knows 65 destinations and captures leads straight into a CRM — without ever quoting a price.",
+    fitDesc("Moonlight is a Claude-powered AI travel planner with a personality. It plans itineraries in conversation, knows 65 destinations and captures leads straight into a CRM, without ever quoting a price."),
   alternates: { canonical: "/moonlight" },
   openGraph: { images: OG_IMAGES, url: "/moonlight", title: "Moonlight — AI trip planner | The Gaint Company", description: "A Claude-powered travel chatbot that plans trips and captures leads." },
 };

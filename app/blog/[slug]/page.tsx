@@ -9,7 +9,7 @@ import { accentFor } from "@/lib/blog-theme";
 import { getAllPosts, getPost, renderMarkdown, tagSlug } from "@/lib/blog";
 import { contactHref } from "@/lib/seo";
 import { getService } from "@/lib/services";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, fitDesc } from "@/lib/site";
 
 export async function generateStaticParams() {
   return (await getAllPosts()).map((p) => ({ slug: p.slug }));
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const path = `/blog/${p.slug}`;
   return {
     title: { absolute: p.title }, // keep keyword titles under ~60 chars: skip the site-wide brand suffix
-    description: p.description,
+    description: fitDesc(p.description),
     keywords: [p.keyword, ...p.tags],
     alternates: { canonical: path, types: { "text/markdown": `/blog/${p.slug}.md` } },
     openGraph: { type: "article", url: path, title: `${p.title} | The Gaint Company`, description: p.description, publishedTime: p.date, modifiedTime: p.updated },

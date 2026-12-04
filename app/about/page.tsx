@@ -7,11 +7,11 @@ import { Crumbs } from "@/components/SeoBlocks";
 import ProjectCard from "@/components/ProjectCard";
 import { contact } from "@/lib/data";
 import { projects } from "@/lib/projects";
-import { SITE_URL, OG_IMAGES } from "@/lib/site";
+import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "About The Gaint Company: Software Studio in Bengaluru" },
-  description: "The Gaint Company is the software company of Trripah Enterprises in Bengaluru, building websites, CRMs, Flutter apps and AI and WhatsApp chatbots. See who we are, what we build and how to reach us.",
+  title: { absolute: "About The Gaint Company: Software by Trripah Enterprises" },
+  description: fitDesc("The Gaint Company is the software company of Trripah Enterprises in Bengaluru, building websites, CRMs, Flutter apps and AI and WhatsApp chatbots. See who we are and what we build."),
   alternates: { canonical: "/about" },
   openGraph: { images: OG_IMAGES, type: "website", url: "/about", title: "About The Gaint Company", description: "A Bengaluru software studio for websites, CRMs, mobile apps and chatbots." },
   twitter: { card: "summary_large_image", title: "About The Gaint Company", description: "A Bengaluru software studio for websites, CRMs, mobile apps and chatbots." },
