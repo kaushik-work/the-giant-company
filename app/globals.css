@@ -1679,14 +1679,18 @@ html body .faq.faq.faq p { margin: 0; padding: 0 20px 22px 64px; color: #d4d4d8;
 .app-gallery-sec .lead-c { text-align: center; max-width: 620px; margin: 8px auto 0; color: #4a4c5a; }
 
 /* ---------- App project banner ---------- */
-.app-banner { position: relative; margin-top: 40px; height: 380px; border-radius: 28px; overflow: hidden; display: flex; justify-content: center; align-items: flex-start; gap: 22px; padding-top: 44px; background: radial-gradient(circle at 15% 0%, var(--accent) 0, transparent 55%), radial-gradient(circle at 90% 100%, #3b6fe0 0, transparent 60%), var(--dark); }
-.app-banner-glow { position: absolute; inset: auto 0 -40% 0; height: 70%; background: radial-gradient(ellipse at center, rgba(214,255,63,.35), transparent 65%); }
-.ab-phone { position: relative; flex: 0 0 auto; }
-.ab-phone .phone { width: 200px; border-color: #fff; box-shadow: 0 20px 40px -10px rgba(0,0,0,.6); }
-.ab0, .ab4 { margin-top: 44px; }
-.ab1, .ab3 { margin-top: 18px; }
-.ab0 { transform: rotate(-6deg); } .ab4 { transform: rotate(6deg); }
-.ab1 { transform: rotate(-3deg); } .ab3 { transform: rotate(3deg); }
-.ab2 .phone { width: 220px; }
-@media (max-width: 900px) { .ab0, .ab4 { display: none; } .app-banner { height: 320px; } }
-@media (max-width: 560px) { .ab1, .ab3 { display: none; } .app-banner { height: 300px; padding-top: 32px; } .ab2 .phone { width: 190px; } }
+.app-banner { position: relative; margin-top: 40px; height: 380px; border-radius: 28px; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding: 0 56px; background: #2f6fde; border: 3px solid #0e0e12; box-shadow: 8px 8px 0 #0e0e12; color: #fff; }
+.app-banner::before { content: ""; position: absolute; width: 520px; height: 520px; right: -80px; top: -120px; border-radius: 50%; background: var(--lime); border: 3px solid #0e0e12; }
+.app-banner::after { content: ""; position: absolute; width: 220px; height: 220px; left: -70px; bottom: -90px; border-radius: 50%; background: var(--pink); border: 3px solid #0e0e12; }
+.ab-left { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.ab-icon { width: 84px; height: 84px; border-radius: 22px; border: 3px solid #0e0e12; box-shadow: 4px 4px 0 #0e0e12; background: #fff; }
+.ab-name { font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 800; letter-spacing: -.025em; line-height: 1; margin-top: 8px; }
+.ab-tag { font-size: 1.1rem; font-weight: 600; opacity: .95; }
+.ab-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 8px 0 0; }
+.ab-chips li { background: #fff; color: #0e0e12; font-weight: 800; font-size: .85rem; padding: 5px 14px; border: 2px solid #0e0e12; border-radius: 999px; box-shadow: 3px 3px 0 #0e0e12; }
+.ab-right { position: relative; z-index: 2; height: 100%; }
+.ab-phone { position: absolute; }
+.ab-phone .phone { width: 210px; }
+.abA { left: 14%; top: 48px; transform: rotate(-5deg); }
+.abB { left: 44%; top: 84px; transform: rotate(5deg); }
+@media (max-width: 760px) { .app-banner { grid-template-columns: 1fr; height: 360px; padding: 0 28px; align-items: start; padding-top: 32px; } .ab-right { display: none; } .app-banner::before { right: -200px; } }

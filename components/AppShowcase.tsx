@@ -68,17 +68,22 @@ export default function AppShowcase() {
   );
 }
 
-/** Wide project banner: five screens fanned out, cropped at the bottom edge. */
+/** Split project banner: brand block on the left, two overlapping screens on the right. */
 export function AppBanner() {
-  const order = [5, 3, 4, 1, 6].map((i) => trripahScreens[i]);
   return (
-    <div className="app-banner" role="img" aria-label="Screens from the Trripah travel app">
-      <span className="app-banner-glow" aria-hidden="true" />
-      {order.map((s, i) => (
-        <div key={s.src} className={`ab-phone ab${i}`} aria-hidden="true">
-          <Phone src={s.src} alt="" priority={i === 2} />
-        </div>
-      ))}
+    <div className="app-banner">
+      <div className="ab-left">
+        <img className="ab-icon" src="/logos/trripah-app.png" alt="Trripah app icon" width={96} height={96} />
+        <b className="ab-name">Trripah</b>
+        <span className="ab-tag">India&apos;s travel companion app</span>
+        <ul className="ab-chips" aria-label="Platforms and tech">
+          <li>Android</li><li>iOS</li><li>Flutter</li><li>Live data</li>
+        </ul>
+      </div>
+      <div className="ab-right" aria-hidden="true">
+        <div className="ab-phone abA"><Phone src={trripahScreens[4].src} alt="" priority /></div>
+        <div className="ab-phone abB"><Phone src={trripahScreens[3].src} alt="" priority /></div>
+      </div>
     </div>
   );
 }
