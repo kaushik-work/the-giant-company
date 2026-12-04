@@ -11,7 +11,7 @@ import { SITE_URL, OG_IMAGES } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "About The Gaint Company: Software Studio in Bengaluru" },
-  description: "The Gaint Company is a Bengaluru software studio building websites, CRMs, Flutter apps and AI and WhatsApp chatbots. See who we are, what we build and how to reach us.",
+  description: "The Gaint Company is the software company of Trripah Enterprises in Bengaluru, building websites, CRMs, Flutter apps and AI and WhatsApp chatbots. See who we are, what we build and how to reach us.",
   alternates: { canonical: "/about" },
   openGraph: { images: OG_IMAGES, type: "website", url: "/about", title: "About The Gaint Company", description: "A Bengaluru software studio for websites, CRMs, mobile apps and chatbots." },
   twitter: { card: "summary_large_image", title: "About The Gaint Company", description: "A Bengaluru software studio for websites, CRMs, mobile apps and chatbots." },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 const facts = [
   { k: "What we do", v: "Custom websites, CRMs, Flutter mobile apps, AI chatbots and WhatsApp bots" },
   { k: "Based in", v: "Rajajinagar, Bengaluru, Karnataka, India" },
-  { k: "Registered entity", v: `${contact.legalName} (GSTIN ${contact.gstin})` },
+  { k: "Parent company", v: `${contact.legalName} (GSTIN ${contact.gstin})` },
   { k: "Works with", v: "Travel, education, real estate and trade businesses across India" },
   { k: "Reply time", v: "Within one business day" },
 ];
@@ -39,6 +39,7 @@ export default function AboutPage() {
     name: "About The Gaint Company",
     url: `${SITE_URL}/about`,
     mainEntity: { "@id": `${SITE_URL}/#organization` },
+    about: { "@type": "Organization", name: "The Gaint Company", parentOrganization: { "@type": "Organization", name: contact.legalName } },
   };
   return (
     <>
@@ -60,11 +61,11 @@ export default function AboutPage() {
           <div className="container narrow">
             <h2>Who we are</h2>
             <p className="prose">
-              The Gaint Company is a software development studio in Rajajinagar, Bengaluru. We help travel, education, real estate and trade businesses replace spreadsheets
+              The Gaint Company is the software company of {contact.legalName}, based in Rajajinagar, Bengaluru. {contact.legalName} also runs the Trripah travel brand, and we are the team that builds its technology and takes on software projects for other businesses. We help travel, education, real estate and trade businesses replace spreadsheets
               and missed follow-ups with software that works every day: a website that brings in enquiries, a CRM that routes them, a WhatsApp bot that answers instantly and a mobile app when customers need one.
             </p>
             <p className="prose">
-              We also build and run our own products. Moonlight is our AI trip-planner chatbot, and Trripah is our travel app on Android and iOS. Working on live products keeps our client work practical.
+              Because we build and run our own products, our client work stays practical. Moonlight is our AI trip-planner chatbot, and Trripah is our travel app on Android and iOS.
             </p>
             <dl className="checklist" style={{ listStyle: "none", padding: 0 }}>
               {facts.map((f) => (
