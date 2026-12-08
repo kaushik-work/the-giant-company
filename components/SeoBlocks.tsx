@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import JsonLd from "./JsonLd";
 import ProjectCard from "./ProjectCard";
 import { getProject } from "@/lib/projects";
@@ -70,11 +71,27 @@ export function Proof({ slugs, heading = "Related work" }: { slugs: string[]; he
   );
 }
 
+// Blog FAQ answers are written in markdown. Turn [text](/path) into a real internal link on the page
+// and into plain text in the FAQPage schema, instead of printing the raw brackets.
+const MD_LINK = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+const plainAnswer = (text: string) => text.replace(MD_LINK, "$1");
+function renderAnswer(text: string) {
+  const out: ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(MD_LINK)) {
+    out.push(text.slice(last, m.index));
+    out.push(<Link key={m.index} href={m[2]}>{m[1]}</Link>);
+    last = m.index + m[0].length;
+  }
+  out.push(text.slice(last));
+  return out;
+}
+
 export function FaqBlock({ items }: { items: { q: string; a: string }[] }) {
   const data = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    mainEntity: items.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plainAnswer(f.a) } })),
   };
   return (
     <section className="section">
@@ -83,7 +100,7 @@ export function FaqBlock({ items }: { items: { q: string; a: string }[] }) {
         <JsonLd data={data} />
         <div className="faq mt">
           {items.map((f) => (
-            <details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>
+            <details key={f.q}><summary>{f.q}</summary><p>{renderAnswer(f.a)}</p></details>
           ))}
         </div>
       </div>
