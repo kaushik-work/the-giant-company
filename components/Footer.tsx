@@ -2,7 +2,7 @@ import Link from "next/link";
 import Logo from "./Logo";
 import { contact } from "@/lib/data";
 import { services } from "@/lib/services";
-import { projects } from "@/lib/projects";
+import { projects, projectHref } from "@/lib/projects";
 
 export default function Footer() {
   return (
@@ -27,7 +27,7 @@ export default function Footer() {
         </nav>
         <nav aria-label="Projects">
           <h4>Projects</h4>
-          <ul>{projects.map((p) => <li key={p.slug}><Link href={`/projects/${p.slug}`}>{p.name}</Link></li>)}</ul>
+          <ul>{projects.map((p) => <li key={p.slug}><Link href={projectHref(p.slug)}>{p.name}</Link></li>)}</ul>
         </nav>
         <nav aria-label="Company">
           <h4>Company</h4>

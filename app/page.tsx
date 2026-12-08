@@ -9,7 +9,7 @@ import Reveal from "@/components/home/Reveal";
 import AppShowcase from "@/components/AppShowcase";
 import BotShowcase from "@/components/BotShowcase";
 import { contact, steps } from "@/lib/data";
-import { projects } from "@/lib/projects";
+import { projects, projectHref } from "@/lib/projects";
 import { allServices, services } from "@/lib/services";
 import { SITE_URL } from "@/lib/site";
 
@@ -34,7 +34,7 @@ export default function Home() {
     itemListElement: projects.map((p, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      url: `${SITE_URL}${p.slug === "moonlight-ai" ? "/moonlight" : `/projects/${p.slug}`}`,
+      url: `${SITE_URL}${projectHref(p.slug)}`,
       name: p.name,
     })),
   };
@@ -171,7 +171,7 @@ export default function Home() {
           </div>
           <div className="hx-work" tabIndex={0} aria-label="Our projects, scroll sideways">
             {projects.map((p) => (
-              <Link key={p.slug} href={p.slug === "moonlight-ai" ? "/moonlight" : `/projects/${p.slug}`} className="hx-work-card">
+              <Link key={p.slug} href={projectHref(p.slug)} className="hx-work-card">
                 <span className={`hx-work-logo${p.logoDark || !p.logo ? " dark" : ""}`}>
                   {p.logo ? <img src={p.logo} alt={`${p.name} logo`} loading="lazy" /> : <Icon name={p.icon ?? "code"} size={28} />}
                 </span>

@@ -1,13 +1,13 @@
 import Link from "next/link";
 import Icon from "./Icon";
-import type { Project } from "@/lib/projects";
+import { projectHref, type Project } from "@/lib/projects";
 
 export default function ProjectCard({ p, span = 2 }: { p: Project; span?: number }) {
   const wide = span >= 4;
   const dark = !p.logo || p.logoDark;
   return (
     <Link
-      href={p.slug === "moonlight-ai" ? "/moonlight" : `/projects/${p.slug}`}
+      href={projectHref(p.slug)}
       className={`pcard${wide ? " pcard-wide" : ""}${dark ? " pcard-dark" : ""}`}
       style={{ "--span": span } as React.CSSProperties}
     >

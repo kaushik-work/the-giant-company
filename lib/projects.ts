@@ -239,3 +239,6 @@ export const projects: Project[] = [
 ];
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
+
+/** Public path for a project. Moonlight lives at /moonlight; /projects/moonlight-ai only exists as a 301, so never link to it. */
+export const projectHref = (slug: string) => (slug === "moonlight-ai" ? "/moonlight" : `/projects/${slug}`);

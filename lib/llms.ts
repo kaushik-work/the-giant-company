@@ -1,13 +1,13 @@
 import { disciplines } from "./seo-disciplines";
 import { seoPackages, seoProductFaqs } from "./seo-packages";
 import { contact } from "./data";
-import { projects } from "./projects";
+import { projects, projectHref } from "./projects";
 import { allServices, services } from "./services";
 import { cities, cityServiceSlugs, comparisons, industries, industryHubs, industryPairs, problems } from "./seo";
 import { faqs, site, SITE_URL } from "./site";
 import { getAllPosts, type Post } from "./blog";
 
-const projectPath = (slug: string) => (slug === "moonlight-ai" ? "/moonlight" : `/projects/${slug}`);
+const projectPath = projectHref;
 
 export function postToMarkdown(p: Post) {
   const faq = p.faqs.length ? `\n\n## FAQ\n\n${p.faqs.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}` : "";

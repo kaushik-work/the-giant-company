@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Icon from "./Icon";
-import type { Project } from "@/lib/projects";
+import { projectHref, type Project } from "@/lib/projects";
 
-const href = (p: Project) => (p.slug === "moonlight-ai" ? "/moonlight" : `/projects/${p.slug}`);
+const href = (p: Project) => projectHref(p.slug);
 
 export default function ProjectsGrid({ projects }: { projects: Project[] }) {
   const featured = projects.find((p) => p.slug === "moonlight-ai");

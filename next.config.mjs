@@ -33,6 +33,17 @@ const nextConfig = {
     }
     return r;
   },
+  async headers() {
+    // Generated images are resources, not pages. Google discovers them via og:image and lists them in the
+    // Page indexing report as "crawled - currently not indexed", so mark them noindex on purpose.
+    // (Markdown copies at /blog/<slug>.md already send this header from their route.)
+    const noindex = [{ key: "X-Robots-Tag", value: "noindex" }];
+    return [
+      { source: "/blog-cover/:path*", headers: noindex },
+      { source: "/opengraph-image", headers: noindex },
+      { source: "/:path*/opengraph-image", headers: noindex },
+    ];
+  },
   async rewrites() {
     // Markdown copy of every blog post at /blog/<slug>.md, for AI tools.
     return [{ source: "/blog/:slug.md", destination: "/md/blog/:slug" }];
