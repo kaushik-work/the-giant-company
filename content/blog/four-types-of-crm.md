@@ -56,3 +56,6 @@ No. It also supports marketing, service and account management, though sales is 
 
 ### Do small businesses need analytical CRM?
 Basic reports on lead sources and conversion are useful early. Advanced analytics can wait.
+
+### Will AI replace CRM?
+No. AI changes how the record is filled and used, but a team still needs a system of record. See [what AI is actually changing in CRM](/blog/will-ai-replace-crm).

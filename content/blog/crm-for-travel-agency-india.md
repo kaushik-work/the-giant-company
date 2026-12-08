@@ -64,3 +64,6 @@ When your workflow depends on supplier emails, parsing quotes and branded itiner
 
 ### Can AI help a travel agency CRM?
 Yes: reading supplier quotes, summarising conversations and planning trips in chat, with a person reviewing the result.
+
+### Will AI replace the CRM?
+Unlikely. AI reads and drafts, while the CRM stays the record your team owns. See [will AI replace CRM](/blog/will-ai-replace-crm).

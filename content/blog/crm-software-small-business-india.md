@@ -69,3 +69,6 @@ It costs more upfront than a subscription, but it can pay off when per-user fees
 
 ### Can I connect WhatsApp to a CRM?
 Yes, through the WhatsApp Business Platform and an integration. See [routing WhatsApp enquiries](/blog/whatsapp-lead-routing).
+
+### Is there a CRM for clinics and hospitals?
+Yes, but privacy and consent need more care than in most industries. See [CRM for hospitals and clinics](/blog/crm-for-hospitals-and-clinics-india).

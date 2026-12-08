@@ -64,3 +64,6 @@ Often add-ons, higher tiers for features you need, implementation and admin time
 
 ### How do I get a quote for a custom CRM?
 Describe your sales process and the steps that waste time. We reply with a written scope and cost.
+
+### Does a CRM for a clinic or hospital cost more?
+The price drivers are the same, but consent, access control and hosting add work. See [how to choose a CRM for a clinic](/blog/crm-for-hospitals-and-clinics-india).
