@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import BlogIndex from "@/components/BlogIndex";
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   title: { absolute: "Blog: AI Chatbots, WhatsApp, CRM and SEO Guides" },
   description: "Practical guides on AI chatbots, WhatsApp bots, lead generation, website development, no-code tools, AI coding and automation from a Bangalore software company.",
   alternates: { canonical: "/blog" },
+  openGraph: { images: ogImages("/blog"), url: "/blog" },
 };
 
 export default async function BlogPage() {

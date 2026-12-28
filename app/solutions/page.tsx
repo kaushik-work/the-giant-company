@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import { Crumbs, CtaBand, Tiles } from "@/components/SeoBlocks";
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   title: "Solutions: problems we fix with software",
   description: "Automate quote emails, capture WhatsApp leads, replace Excel, parse documents and more. Practical software solutions from a Bengaluru studio.",
   alternates: { canonical: "/solutions" },
+  openGraph: { images: ogImages("/solutions"), url: "/solutions" },
 };
 
 export default function SolutionsPage() {

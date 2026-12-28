@@ -48,7 +48,7 @@ export const coreContent: Record<string, Partial<Service>> = {
     industries: ["real-estate", "retail-ecommerce", "travel-tourism", "education", "healthcare"],
     faqs: [
       { q: "What does a website development company in Bangalore actually deliver?", a: "Design, development, technical SEO set-up, enquiry capture, testing, launch and support. We also connect the site to your CRM or WhatsApp so enquiries do not get lost." },
-      { q: "How much does a website cost?", a: "It depends mainly on scope: pages, custom features, content and integrations. We do not publish a single price because it would mislead. Tell us what you need and we will send a written scope and cost. Our guide explains what drives the price." },
+      { q: "How much does a website cost?", a: "Basic business websites start at ₹15,000 and custom business websites at ₹35,000, plus GST. Pages, custom features, content and integrations move the price. We confirm it in writing before starting." },
       { q: "Will my website rank on Google?", a: "We build the technical foundations and the search structure properly, but Google does not guarantee any ranking. Rankings depend on competition, content and links over time." },
       { q: "Do you build on WordPress?", a: "We build with Next.js. If WordPress or a no-code builder suits your needs better, we will say so. See our comparison of Next.js and WordPress." },
       { q: "Can you redesign my existing website without losing traffic?", a: "Yes. We map every old URL to the new one, set up permanent redirects, keep content that already ranks and monitor Search Console after launch." },

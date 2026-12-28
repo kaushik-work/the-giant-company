@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import { CtaBand, Crumbs, Tiles } from "@/components/SeoBlocks";
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   title: "Industries we build software for",
   description: "Custom software, CRMs, websites and automation for travel, education, real estate, export-import, manufacturing, healthcare, retail, logistics and more.",
   alternates: { canonical: "/industries" },
+  openGraph: { images: ogImages("/industries"), url: "/industries" },
 };
 
 export default function IndustriesPage() {

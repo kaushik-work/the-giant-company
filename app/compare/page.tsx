@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import { Crumbs, CtaBand, Tiles } from "@/components/SeoBlocks";
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   title: "Comparisons: build vs buy and more",
   description: "Honest comparisons to help you choose: custom vs off-the-shelf CRM, build vs buy, WordPress vs custom, in-house vs studio, AI vs rule-based bots.",
   alternates: { canonical: "/compare" },
+  openGraph: { images: ogImages("/compare"), url: "/compare" },
 };
 
 export default function ComparePage() {

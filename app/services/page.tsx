@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Skin from "@/components/Skin";
 import Link from "next/link";
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   title: "Services: Software, CRM, Web and AI",
   description: "Custom software, CRM development, web development, workflow automation, SaaS and AI chatbots from a Bengaluru software studio.",
   alternates: { canonical: "/services" },
+  openGraph: { images: ogImages("/services"), url: "/services" },
 };
 
 const stack = ["TypeScript", "React", "Next.js", "Node.js", "NestJS", "Java / Spring Boot", "Flutter", "Python", "PostgreSQL", "MongoDB", "Claude API", "Razorpay", "Docker", "AWS", "Vercel"];

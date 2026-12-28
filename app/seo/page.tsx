@@ -6,7 +6,7 @@ import { CtaBand, FaqBlock, LinkChips, SeoHero, Tiles } from "@/components/SeoBl
 import { contactHref } from "@/lib/seo";
 import { disciplines } from "@/lib/seo-disciplines";
 import { matrix, measures, roadmap, seoPackages, seoProductFaqs } from "@/lib/seo-packages";
-import { SITE_URL, OG_IMAGES, fitDesc, brandTitle } from "@/lib/site";
+import { SITE_URL, ogImages, fitDesc, brandTitle } from "@/lib/site";
 
 const path = "/seo";
 const title = "SEO and AI Search Packages: Audit, Technical, GEO";
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   title: { absolute: brandTitle(title) },
   description: fitDesc(description),
   alternates: { canonical: path },
-  openGraph: { images: OG_IMAGES, url: path, title: `${title} | The Gaint Company`, description },
+  openGraph: { images: ogImages(path), url: path, title: `${title} | The Gaint Company`, description },
 };
 
 export default function SeoProductPage() {

@@ -11,6 +11,7 @@ const links = [
   { href: "/services/mobile-app-development", label: "App Development", icon: "phone" },
   { href: "/services/whatsapp-chatbot-development", label: "Chatbots", icon: "bot" },
   { href: "/projects", label: "Projects", icon: "rocket" },
+  { href: "/pricing", label: "Pricing", icon: "doc" },
   { href: "/blog", label: "Blog", icon: "doc" },
   { href: "/faq", label: "FAQ", icon: "chat" },
 ];

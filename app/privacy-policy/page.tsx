@@ -1,11 +1,13 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
 import { contact } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "How The Gaint Company collects, uses and protects your personal information.",
+  description: "How The Gaint Company collects, uses and protects your personal information when you visit this website, send an enquiry or work with us.",
   alternates: { canonical: "/privacy-policy" },
+  openGraph: { images: ogImages("/privacy-policy"), url: "/privacy-policy" },
 };
 
 const sections: LegalSection[] = [

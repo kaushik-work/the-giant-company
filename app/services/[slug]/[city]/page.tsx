@@ -6,7 +6,10 @@ import JsonLd from "@/components/JsonLd";
 import { CtaBand, FaqBlock, LinkChips, Proof, SeoHero, Tiles } from "@/components/SeoBlocks";
 import { cityFaqs, cityPagesFor, contactHref, getCity, getIndustry, hasCityPage, hasIndustryPage, useCase } from "@/lib/seo";
 import { allServices, getService } from "@/lib/services";
-import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
+import PriceBlock from "@/components/PriceBlock";
+import QuickEnquiry from "@/components/QuickEnquiry";
+import { pricesFor } from "@/lib/pricing";
+import { SITE_URL, ogImages, fitDesc } from "@/lib/site";
 
 export function generateStaticParams() {
   return allServices.flatMap((s) => cityPagesFor(s.slug).map((c) => ({ slug: s.slug, city: c.slug })));
@@ -21,9 +24,10 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const s = getService(slug), c = getCity(city);
   if (!s || !c || !hasCityPage(s.slug, c.slug)) return {};
   const path = `/services/${s.slug}/${c.slug}`;
-  const title = `${s.title} in ${c.name}${c.slug === "bengaluru" ? " (Bangalore)" : ""}`;
+  const base = `${s.title} in ${c.name}${c.slug === "bengaluru" ? " (Bangalore)" : ""}`;
+  const title = base.length < 30 ? `${base} | The Gaint Company` : base;
   const description = `${s.title} for ${c.name} businesses. ${s.text} Built by a Bengaluru studio working with clients across India and worldwide.`;
-  return { title: { absolute: title }, description: fitDesc(description), alternates: { canonical: path }, openGraph: { images: OG_IMAGES, url: path, title: `${title} | The Gaint Company`, description } };
+  return { title: { absolute: title }, description: fitDesc(description), alternates: { canonical: path }, openGraph: { images: ogImages(path), url: path, title: `${title} | The Gaint Company`, description } };
 }
 
 export default async function ServiceCityPage({ params }: P) {
@@ -88,7 +92,9 @@ export default async function ServiceCityPage({ params }: P) {
           </div>
         </section>
 
+        <PriceBlock items={pricesFor(s.slug)} />
         <Proof slugs={proof} heading="Work that applies" />
+        <QuickEnquiry source={path} need={`${s.title} in ${c.name}`} />
         <FaqBlock items={cityFaqs(s, c)} />
 
         {cityPagesFor(s.slug).length > 1 && (

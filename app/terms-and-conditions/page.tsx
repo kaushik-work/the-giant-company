@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import LegalPage, { type LegalSection } from "@/components/LegalPage";
 import { contact } from "@/lib/data";
@@ -6,6 +7,7 @@ export const metadata: Metadata = {
   title: "Terms & Conditions",
   description: "Terms for using the website and for engaging The Gaint Company for software development services.",
   alternates: { canonical: "/terms-and-conditions" },
+  openGraph: { images: ogImages("/terms-and-conditions"), url: "/terms-and-conditions" },
 };
 
 const sections: LegalSection[] = [

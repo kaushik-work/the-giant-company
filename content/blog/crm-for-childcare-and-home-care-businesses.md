@@ -43,7 +43,7 @@ The reason for losing a lead is often the most useful field. If many are lost be
 
 ## What we built for Little Heaven
 
-![CRM leads screen with sample data](/projects/little-heaven/crm-leads.jpg)
+![CRM leads screen with sample data](/projects/little-heaven/crm-leads.webp)
 
 For [Little Heaven](/projects/little-heaven), a parenthood company in Bengaluru, the website booking form saves the lead to the CRM before the parent continues to WhatsApp. Each lead carries the plan, care group, area, start date and the source of the visit. A second enquiry from the same number within ten minutes updates the first one instead of creating a duplicate. The screenshot uses sample data. The [case study](/blog/childcare-website-crm-case-study) covers the rest.
 

@@ -1,7 +1,7 @@
 ---
 slug: robots-txt-vs-noindex-vs-sitemaps
 title: robots.txt vs noindex vs Sitemaps: What Each One Does
-description: robots.txt controls crawling, noindex controls indexing and sitemaps help discovery. Learn the differences and the mistakes that keep pages out of Google.
+description: Robots txt vs noindex vs sitemaps: what each one controls, when to use it, and the mistake that keeps blocked pages showing in Google.
 keyword: robots txt vs noindex
 tags: SEO, Technical SEO, Indexing
 cluster: Search Console
@@ -10,6 +10,8 @@ related: page-indexing-report-crawled-currently-not-indexed, technical-seo-check
 date: 2026-10-26
 updated: 2026-10-26
 ---
+**Robots txt vs noindex, in short:** robots.txt controls crawling, noindex controls what appears in results, and a sitemap suggests pages to crawl.
+
 robots.txt tells crawlers which URLs not to crawl, `noindex` tells Google not to include a page in search results, and a sitemap tells Google which pages you want it to find. They do different jobs, and mixing them up is a common reason pages stay out of Google or appear when they should not.
 
 ## The three tools

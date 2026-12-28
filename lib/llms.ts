@@ -1,3 +1,4 @@
+import { inr, priceNote, prices } from "./pricing";
 import { disciplines } from "./seo-disciplines";
 import { seoPackages, seoProductFaqs } from "./seo-packages";
 import { contact } from "./data";
@@ -32,6 +33,10 @@ Last updated: ${updated}. Full text of the key content is at ${SITE_URL}/llms-fu
 - [Process](${SITE_URL}/process): how a project runs, from discovery to launch
 - [FAQ](${SITE_URL}/faq): common questions about working with us
 - Address: ${contact.address}
+
+## Pricing
+${priceNote} Details: ${SITE_URL}/pricing
+${prices.map((p) => `- ${p.name}: from ${inr(p.from)}`).join("\n")}
 
 ## Services
 ${allServices.map((s) => `- [${s.title}](${SITE_URL}/services/${s.slug}): ${s.text}`).join("\n")}

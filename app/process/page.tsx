@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Skin from "@/components/Skin";
 import Link from "next/link";
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
   title: "How we work: our development process",
   description: "Discover, design, build, launch and support: how The Gaint Company takes a software project from idea to production.",
   alternates: { canonical: "/process" },
+  openGraph: { images: ogImages("/process"), url: "/process" },
 };
 
 const models = [

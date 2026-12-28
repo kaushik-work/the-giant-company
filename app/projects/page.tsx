@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Skin from "@/components/Skin";
 import Header from "@/components/Header";
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
   title: "Projects — The Gaint Company",
   description: "Websites, CRMs, AI products and SaaS platforms built by The Gaint Company for travel, education, real estate and trade businesses.",
   alternates: { canonical: "/projects" },
+  openGraph: { images: ogImages("/projects"), url: "/projects" },
 };
 
 export default async function ProjectsPage() {

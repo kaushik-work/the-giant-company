@@ -11,7 +11,7 @@ pillar: false
 date: 2026-12-29
 updated: 2026-12-29
 ---
-Website and CRM cost for a service business in Bangalore depends on how much the two have to do together. A few pages with a form that emails you is a small job. A site with local pages, an editable price list and a CRM that records every enquiry is a much larger one. We do not print a single figure, because it would be wrong for most readers. This guide helps you work out which size you need.
+Website and CRM cost for a service business in Bangalore depends on how much the two have to do together. A few pages with a form that emails you is a small job. A site with local pages, an editable price list and a CRM that records every enquiry is a much larger one. Our custom business websites start at ₹35,000 and custom CRMs at ₹3,00,000, plus GST ([all prices](/pricing)). This guide helps you work out which size you need.
 
 ## Three sizes of the same project
 
@@ -37,7 +37,7 @@ Domain renewal, website and database hosting, email sending, WhatsApp message ch
 
 ## An example of the integrated size
 
-![Little Heaven care packages page](/projects/little-heaven/web-packages.jpg)
+![Little Heaven care packages page](/projects/little-heaven/web-packages.webp)
 
 [Little Heaven](/projects/little-heaven), a Bengaluru parenthood company, has a website with more than 1,100 pages in its sitemaps and a custom CRM. The team edits plans and prices in the CRM, booking forms save leads there, and a traffic screen shows where visits come from. That is far more than a new business needs on day one. Read the [case study](/blog/childcare-website-crm-case-study).
 

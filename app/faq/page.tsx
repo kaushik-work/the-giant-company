@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Skin from "@/components/Skin";
 import Link from "next/link";
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   title: "FAQ — questions about working with us",
   description: "Answers about what The Gaint Company builds, how long projects take, automation, AI chatbots and how to get started.",
   alternates: { canonical: "/faq" },
+  openGraph: { images: ogImages("/faq"), url: "/faq" },
 };
 
 export default function FaqPage() {

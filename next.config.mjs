@@ -41,6 +41,7 @@ const nextConfig = {
     return [
       { source: "/blog-cover/:path*", headers: noindex },
       { source: "/opengraph-image", headers: noindex },
+      { source: "/og/:path*", headers: noindex },
       { source: "/:path*/opengraph-image", headers: noindex },
     ];
   },

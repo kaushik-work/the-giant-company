@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import { OG_IMAGES, fitDesc } from "@/lib/site";
+import PriceBlock from "@/components/PriceBlock";
+import QuickEnquiry from "@/components/QuickEnquiry";
+import { pricesFor } from "@/lib/pricing";
+import { ogImages, fitDesc } from "@/lib/site";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import { CtaBand, FaqBlock, LinkChips, Proof, SeoHero, Tiles } from "@/components/SeoBlocks";
@@ -14,7 +17,7 @@ type P = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const p = getProblem((await params).slug);
   if (!p) return {};
-  return { title: p.title, description: fitDesc(`${p.problem} ${p.cost}`), alternates: { canonical: `/solutions/${p.slug}` }, openGraph: { images: OG_IMAGES, url: `/solutions/${p.slug}`, title: `${p.title} | The Gaint Company`, description: p.problem } };
+  return { title: p.title, description: fitDesc(`${p.problem} ${p.cost}`), alternates: { canonical: `/solutions/${p.slug}` }, openGraph: { images: ogImages(`/solutions/${p.slug}`), url: `/solutions/${p.slug}`, title: `${p.title} | The Gaint Company`, description: p.problem } };
 }
 
 export default async function SolutionPage({ params }: P) {
@@ -41,6 +44,8 @@ export default async function SolutionPage({ params }: P) {
           </div>
         </section>
         <Proof slugs={p.proof} heading="Where we have done this" />
+        <PriceBlock items={pricesFor(p.service)} />
+        <QuickEnquiry source={path} need={p.title} />
         <FaqBlock items={p.faqs} />
         <LinkChips heading="Related" links={[{ label: s.title, href: `/services/${s.slug}` }, ...problems.filter((x) => x.slug !== p.slug).slice(0, 4).map((x) => ({ label: x.title, href: `/solutions/${x.slug}` }))]} />
         <CtaBand href={cta} />

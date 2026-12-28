@@ -12,7 +12,10 @@ import { getAllPosts } from "@/lib/blog";
 import { Crumbs } from "@/components/SeoBlocks";
 import { allServices, getService } from "@/lib/services";
 import { getProject } from "@/lib/projects";
-import { SITE_URL, OG_IMAGES, fitDesc } from "@/lib/site";
+import PriceBlock from "@/components/PriceBlock";
+import QuickEnquiry from "@/components/QuickEnquiry";
+import { offerSchema, pricesFor } from "@/lib/pricing";
+import { SITE_URL, ogImages, fitDesc } from "@/lib/site";
 import { cityPagesFor, contactHref, getIndustry, hasCityPage, hasIndustryHub } from "@/lib/seo";
 import { CtaBand } from "@/components/SeoBlocks";
 
@@ -27,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: s.seoTitle ?? `${s.title} in Bengaluru | The Gaint Company` }, // seoTitle is written to fit ~60 chars, so skip the brand suffix
     description: fitDesc(`${s.text} ${s.intro}`),
     alternates: { canonical: `/services/${s.slug}` },
-    openGraph: { images: OG_IMAGES, url: `/services/${s.slug}`, title: `${s.title} | The Gaint Company`, description: s.text },
+    openGraph: { images: ogImages(`/services/${s.slug}`), url: `/services/${s.slug}`, title: `${s.title} | The Gaint Company`, description: s.text },
   };
 }
 
@@ -75,6 +78,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         url: `${SITE_URL}/services/${s.slug}`,
         provider: { "@id": `${SITE_URL}/#organization` },
         areaServed: { "@type": "Country", name: "India" },
+        ...(pricesFor(s.slug).length ? { offers: offerSchema(pricesFor(s.slug)) } : {}),
         ...(s.slug === "mobile-app-development" ? { serviceType: ["Mobile app development", "Flutter app development", "Android app development", "iOS app development"], areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }] } : {}),
         ...(s.slug === "whatsapp-chatbot-development" || s.slug === "ai-intelligent-automation" ? { serviceType: ["Chatbot development", "WhatsApp chatbot development", "AI chatbot development", "WhatsApp Business API integration"], areaServed: [{ "@type": "City", name: "Bengaluru" }, { "@type": "Country", name: "India" }] } : {}),
         ...(s.slug === "seo-services" ? { serviceType: ["Search engine optimization", "Generative engine optimization", "Answer engine optimization", "Technical SEO", "Local SEO"] } : {}),
@@ -174,11 +178,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </section>
         )}
 
+        <PriceBlock items={pricesFor(s.slug)} />
+
         {s.costFactors && (
           <section className="section alt">
             <div className="container narrow">
               <h2 className="head-center">What affects the cost</h2>
-              <p className="section-sub head-center-sub">We do not publish a single price, because it would mislead. These are the things that move it. We agree scope and cost in writing before any build starts.</p>
+              <p className="section-sub head-center-sub">These are the things that move the price. We agree scope and cost in writing before any build starts.</p>
               <ul className="svc-list">{s.costFactors.map((d) => <li key={d}>{d}</li>)}</ul>
               <div className="hero-cta center-cta mt"><Link className="btn btn-red" href={cta} rel="nofollow">Get a scoped estimate</Link></div>
             </div>
@@ -196,6 +202,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             </div>
           </section>
         )}
+
+        <QuickEnquiry source={`/services/${s.slug}`} need={s.title} />
 
         {s.faqs && <FaqBlock items={s.faqs} />}
 

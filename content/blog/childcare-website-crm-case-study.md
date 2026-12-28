@@ -19,7 +19,7 @@ Parents looking for care at home compare services, prices and who covers their n
 
 ## The website
 
-![Little Heaven home page with its three care groups](/projects/little-heaven/web-home.jpg)
+![Little Heaven home page with its three care groups](/projects/little-heaven/web-home.webp)
 
 - **Three care groups** (Baby Care, Mom Care, Baby & Mom Care), with each service living on exactly one page.
 - **Published prices** on packages and services.
@@ -29,7 +29,7 @@ Parents looking for care at home compare services, prices and who covers their n
 
 ## The CRM
 
-![CRM leads screen with sample data](/projects/little-heaven/crm-leads.jpg)
+![CRM leads screen with sample data](/projects/little-heaven/crm-leads.webp)
 
 The team sees each enquiry with its plan, area, start date and notes, and moves it from new to contacted, qualified, booked or lost. Reports break leads down by status, area and source, with CSV export. Plans and prices are edited in the same place and appear on the website. Screenshots here use sample data, not real parents.
 

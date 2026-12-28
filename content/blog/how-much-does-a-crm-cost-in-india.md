@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 CRM cost in India is more than the monthly price suggests. Ready-made CRMs charge per user per month, with higher tiers for automation, reports and integrations, plus setup, training and add-ons. A custom CRM costs more up front but has no per-user fee. The fair comparison is the total over three years for your team size.
 
-We do not quote a fixed rupee figure because plans and exchange rates change. Check each vendor's current pricing page.
+Our custom CRM projects start at ₹3,00,000 plus GST ([see prices](/pricing)). Ready-made plans and exchange rates change, so check each vendor's current pricing page.
 
 ## What you pay for with a ready-made CRM
 

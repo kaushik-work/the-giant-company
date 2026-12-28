@@ -1,3 +1,4 @@
+import { ogImages } from "@/lib/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
   title: "Software development across India",
   description: "A Bengaluru software studio working with businesses in Bengaluru, Mumbai, Delhi NCR, Hyderabad, Chennai, Pune and more, remotely and worldwide.",
   alternates: { canonical: "/locations" },
+  openGraph: { images: ogImages("/locations"), url: "/locations" },
 };
 
 export default function LocationsPage() {

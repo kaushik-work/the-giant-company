@@ -12,7 +12,7 @@ updated: 2026-10-26
 ---
 Website development cost in India depends mainly on scope: the number of pages, the features behind them, the amount of custom design and who writes the content. A simple brochure site and a platform with logins, payments and an admin panel are different projects, so the same word "website" can mean a very wide price range.
 
-We are not publishing a single price here because any universal number would be misleading. Instead, here is what moves it and how to compare quotes.
+Our basic business websites start at ₹15,000 and custom business websites at ₹35,000, plus GST. See [our prices](/pricing). Here is what moves the figure and how to compare quotes.
 
 ## Website development cost in India: the main cost drivers
 

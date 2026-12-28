@@ -18,7 +18,7 @@ export default function Footer() {
           <p className="footer-legal">{contact.legalName} · GSTIN: {contact.gstin}</p>
         </div>
         <nav aria-label="Services">
-          <h4>Services</h4>
+          <h2>Services</h2>
           <ul>
             <li><Link href="/services/mobile-app-development"><b>Mobile App Development</b></Link></li>
             <li><Link href="/services/whatsapp-chatbot-development"><b>Chatbot &amp; WhatsApp Bots</b></Link></li>
@@ -26,14 +26,15 @@ export default function Footer() {
           </ul>
         </nav>
         <nav aria-label="Projects">
-          <h4>Projects</h4>
+          <h2>Projects</h2>
           <ul>{projects.map((p) => <li key={p.slug}><Link href={projectHref(p.slug)}>{p.name}</Link></li>)}</ul>
         </nav>
         <nav aria-label="Company">
-          <h4>Company</h4>
+          <h2>Company</h2>
           <ul>
             <li><Link href="/">Home</Link></li>
             <li><Link href="/services">All services</Link></li>
+            <li><Link href="/pricing">Pricing</Link></li>
             <li><Link href="/moonlight">Moonlight AI</Link></li>
             <li><Link href="/seo">SEO packages</Link></li>
             <li><Link href="/projects">All projects</Link></li>
