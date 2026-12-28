@@ -14,6 +14,7 @@ export type Project = {
   built: string[];
   features: { title: string; text: string }[];
   stack: string[];
+  screens?: { src: string; alt: string; caption: string; mobile?: boolean }[];
 };
 
 export const projects: Project[] = [
@@ -74,6 +75,46 @@ export const projects: Project[] = [
       { title: "Group trips published to the website", text: "Group-trip packages edited in the CRM refresh the public site instantly through a cache-revalidation hook." },
     ],
     stack: ["Next.js", "TypeScript", "MongoDB Atlas", "Razorpay", "Firebase OTP", "Gmail OAuth2", "Resend", "Tailwind CSS", "Vercel"],
+  },
+  {
+    slug: "little-heaven",
+    name: "Little Heaven",
+    industry: "Parenthood & Child Care",
+    tagline: "A website with 1,100+ pages and a custom CRM for a Bengaluru parenthood company.",
+    summary: "Baby and mother care services with published prices, local area pages, and a CRM that shows where every enquiry came from.",
+    overview:
+      "Little Heaven is a parenthood company in Bengaluru offering baby care, mother care and expert consultations at home. We built its public website, littleheaven.in, and the CRM its team uses to handle enquiries and manage plans and prices. The two are connected: the booking form saves a lead to the CRM before the parent continues to WhatsApp.",
+    logo: "/logos/little-heaven.png",
+    url: "https://www.littleheaven.in",
+    cls: "t2",
+    featured: true,
+    built: [
+      "Statically rendered Next.js website with more than 1,100 pages in its sitemaps: services, Bengaluru areas, age stages and articles",
+      "Unique title and meta description for every package, service and guide page, with structured data and split sitemaps",
+      "Booking form that captures the lead in the CRM and hands the parent to WhatsApp",
+      "CRM with lead pipeline, reports, CSV export, custom fields and a plan and price catalogue that updates the website",
+      "First-party website traffic dashboard that identifies search, social and AI assistant visits",
+    ],
+    features: [
+      { title: "Every enquiry kept", text: "The lead is saved with its plan, area and preferred start date, then worked from new to contacted, qualified, booked or lost." },
+      { title: "Source on every lead", text: "Each lead shows the channel, source and first page of the visit, including ChatGPT, Claude and Perplexity referrals." },
+      { title: "Prices managed by the team", text: "Plans can be edited, enabled or disabled in the CRM without a developer." },
+      { title: "Local pages", text: "Area and service pages for Bengaluru neighbourhoods such as Indiranagar, Koramangala, HSR Layout and Whitefield." },
+    ],
+    stack: ["Next.js 15", "React", "TypeScript", "MongoDB", "Tailwind CSS", "Vercel"],
+    screens: [
+      { src: "/projects/little-heaven/web-home.jpg", alt: "Little Heaven website home page with baby care, mom care and baby and mom care", caption: "Home page" },
+      { src: "/projects/little-heaven/web-packages.jpg", alt: "Care packages and prices on littleheaven.in", caption: "Packages and prices" },
+      { src: "/projects/little-heaven/web-baby-care.jpg", alt: "Baby care services page on littleheaven.in", caption: "Baby care" },
+      { src: "/projects/little-heaven/web-area.jpg", alt: "Indiranagar area page on littleheaven.in", caption: "Area page (Indiranagar)" },
+      { src: "/projects/little-heaven/crm-leads.jpg", alt: "Little Heaven CRM leads screen showing enquiry details and traffic source, with sample data", caption: "CRM: leads (sample data)" },
+      { src: "/projects/little-heaven/crm-reports.jpg", alt: "Little Heaven CRM reports by status, area and source, with sample data", caption: "CRM: reports (sample data)" },
+      { src: "/projects/little-heaven/crm-traffic.jpg", alt: "Little Heaven CRM website traffic dashboard, with sample data", caption: "CRM: website traffic (sample data)" },
+      { src: "/projects/little-heaven/crm-catalogue.jpg", alt: "Little Heaven CRM plans and services catalogue with prices", caption: "CRM: plans and services" },
+      { src: "/projects/little-heaven/mobile-home.jpg", alt: "Little Heaven home page on a phone", caption: "Home", mobile: true },
+      { src: "/projects/little-heaven/mobile-packages.jpg", alt: "Little Heaven packages page on a phone", caption: "Packages", mobile: true },
+      { src: "/projects/little-heaven/mobile-area.jpg", alt: "Little Heaven Indiranagar area page on a phone", caption: "Area page", mobile: true },
+    ],
   },
   {
     slug: "trripah-travel",

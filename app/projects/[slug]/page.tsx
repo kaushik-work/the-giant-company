@@ -85,6 +85,23 @@ export default async function ProjectPage({ params }: { params: Promise<{ slug: 
           </section>
         )}
 
+        {p.screens && (
+          <section className="section app-gallery-sec">
+            <div className="container">
+              <h2>Screenshots</h2>
+              <div className="shot-grid">
+                {p.screens.filter((s) => !s.mobile).map((s) => (
+                  <figure key={s.src}>
+                    <img src={s.src} alt={s.alt} width={1280} height={800} loading="lazy" />
+                    <figcaption>{s.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+              <PhoneStrip screens={p.screens.filter((s) => s.mobile).map((s) => ({ src: s.src, alt: s.alt, label: s.caption }))} />
+            </div>
+          </section>
+        )}
+
         <section className="section">
           <div className="container narrow">
             <h2>Overview</h2>

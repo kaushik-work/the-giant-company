@@ -55,7 +55,7 @@ const baseServices: Service[] = [
       { q: "Do you work with businesses outside Bangalore?", a: "Yes. We work with clients across India and worldwide over video calls, WhatsApp and a shared progress board, with a demo at the end of each short sprint." },
     ],
     stack: ["Next.js", "MongoDB", "Razorpay", "Gmail OAuth2", "Resend", "Firebase OTP"],
-    related: ["trripah-crm", "fido-exim"],
+    related: ["trripah-crm", "little-heaven", "fido-exim"],
   },
   {
     slug: "web-development",
@@ -71,7 +71,7 @@ const baseServices: Service[] = [
       { title: "Easy to grow", text: "Blogs, catalogues and landing pages driven by data, not copy-pasted HTML." },
     ],
     stack: ["Next.js", "React", "Vite", "Tailwind CSS", "Vercel"],
-    related: ["keerthi-builders", "trripah-travel", "fido-exim"],
+    related: ["little-heaven", "keerthi-builders", "trripah-travel"],
   },
   {
     slug: "workflow-automation",
