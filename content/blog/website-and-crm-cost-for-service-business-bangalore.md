@@ -56,6 +56,8 @@ Buy when your sales steps are ordinary and your team is small. Build when the CR
 
 Want a written scope and cost? [Send us your brief](/contact?need=Website&from=%2Fblog%2Fwebsite-and-crm-cost-for-service-business-bangalore).
 
+See how we approach [software to run a service business](/solutions/software-to-run-a-service-business) and [an SEO and AEO ready website](/solutions/seo-aeo-ready-website).
+
 ## FAQ
 
 ### Can I build the website first and add a CRM later?

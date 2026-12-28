@@ -64,6 +64,8 @@ Start with a spreadsheet or a ready-made CRM if your services are few and one pe
 
 If you want one built around how your team works, see our [CRM development service](/services/crm-development) or [tell us about your business](/contact?need=CRM&from=%2Fblog%2Fcrm-for-childcare-and-home-care-businesses).
 
+More on our [custom CRM for home care businesses](/solutions/custom-crm-for-home-care-businesses) and [lead source tracking](/solutions/lead-source-tracking).
+
 ## FAQ
 
 ### Which CRM is best for a small home care business?
